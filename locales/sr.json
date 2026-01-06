@@ -1,0 +1,468 @@
+{
+    "app": {
+        "name": "Kalkulator trudnoće",
+        "description": "Pratite svoje putovanje trudnoće sa našim sveobuhvatnim kalkulatorom trudnoće"
+    },
+    "nav": {
+        "home": "Početna",
+        "calculator": "Kalkulator",
+        "weeklyGuide": "Nedeljni vodič",
+        "nutrition": "Ishrana",
+        "tools": "Alati",
+        "forum": "Forum"
+    },
+    "hero": {
+        "title": "Pratite svoje putovanje trudnoće",
+        "subtitle": "Izračunajte datum porođaja, pratite nedeljni napredak i dobijte personalizovane savete za zdravu trudnoću",
+        "calculateBtn": "Izračunaj datum porođaja",
+        "weeklyBtn": "Nedeljni vodič"
+    },
+    "quickCalc": {
+        "title": "Brzi kalkulator trudnoće",
+        "subtitle": "Unesite datum poslednje menstruacije",
+        "lmpLabel": "Poslednja menstruacija",
+        "calculateBtn": "Izračunaj",
+        "enterDate": "Molimo unesite datum poslednje menstruacije",
+        "invalidDate": "Molimo unesite važeći datum"
+    },
+    "results": {
+        "dueDate": "Datum porođaja",
+        "currentWeek": "Trenutna nedelja",
+        "daysRemaining": "Preostalo dana",
+        "trimester": "Tromesečje"
+    },
+    "common": {
+        "week": "Nedelja",
+        "weeks": "nedelja",
+        "days": "dana",
+        "day": "Dan"
+    },
+    "features": {
+        "title": "Karakteristike",
+        "calculator": {
+            "title": "Kalkulator datuma porođaja",
+            "desc": "Izračunajte očekivani datum porođaja na osnovu poslednje menstruacije"
+        },
+        "weeklyGuide": {
+            "title": "Nedeljni vodič",
+            "desc": "Pratite razvoj svoje bebe nedelju po nedelju sa detaljnim informacijama"
+        },
+        "nutrition": {
+            "title": "Saveti o ishrani",
+            "desc": "Dobijte personalizovane savete o ishrani za svaki tromesečje"
+        },
+        "tools": {
+            "title": "Alati za trudnoću",
+            "desc": "Merač kontrakcija, brojač udaraca, praćenje težine i još mnogo toga"
+        },
+        "forum": {
+            "title": "Forum zajednice",
+            "desc": "Povežite se sa drugim majkama i podelite svoja iskustva"
+        },
+        "multilang": {
+            "title": "Višejezični",
+            "desc": "Dostupno na 38 jezika za majke širom sveta"
+        }
+    },
+    "trimester": {
+        "title": "Faze trudnoće",
+        "first": "Prvo tromesečje",
+        "second": "Drugo tromesečje",
+        "third": "Treće tromesečje",
+        "firstDesc": "Glavni organi vaše bebe počinju da se formiraju. Možete osetiti jutarnju mučninu i umor.",
+        "secondDesc": "Vaša beba brzo raste i možete osetiti prve pokrete. Nivoi energije često se poboljšavaju.",
+        "thirdDesc": "Vaša beba se priprema za rođenje. Možete osetiti više nelagodnosti kako se približava datum porođaja."
+    },
+    "download": {
+        "title": "Preuzmite mobilnu aplikaciju",
+        "subtitle": "Pratite svoju trudnoću u pokretu sa našom mobilnom aplikacijom",
+        "downloadOn": "Preuzmite na",
+        "getItOn": "Preuzmite na"
+    },
+    "footer": {
+        "description": "Vaš pouzdan pratilac tokom vašeg putovanja trudnoće.",
+        "quickLinks": "Brze veze",
+        "community": "Zajednica",
+        "legal": "Pravno",
+        "blog": "Blog",
+        "faq": "Često postavljana pitanja",
+        "privacy": "Politika privatnosti",
+        "terms": "Uslovi korišćenja",
+        "contact": "Kontaktirajte nas",
+        "rights": "Sva prava zadržana."
+    },
+    "calculator": {
+        "title": "Kalkulator trudnoće",
+        "subtitle": "Izračunajte datum porođaja i pratite svoju trudnoću",
+        "lmpMethod": "Poslednja menstruacija",
+        "conceptionMethod": "Datum začeća",
+        "ivfMethod": "Datum IVF transfera",
+        "ultrasoundMethod": "Datum ultrazvuka",
+        "cycleLength": "Dužina ciklusa (dani)",
+        "selectMethod": "Odaberite metod izračunavanja",
+        "results": "Vaši rezultati",
+        "conception": "Datum začeća",
+        "firstTrimesterEnd": "Kraj prvog tromesečja",
+        "secondTrimesterEnd": "Kraj drugog tromesečja",
+        "weekByWeek": "Napredak nedelju po nedelju"
+    },
+    "weeklyGuide": {
+        "title": "Nedeljni vodič trudnoće",
+        "subtitle": "Saznajte o razvoju svoje bebe svake nedelje",
+        "babySize": "Veličina bebe",
+        "babyDevelopment": "Razvoj bebe",
+        "motherChanges": "Promene u vašem telu",
+        "tips": "Saveti za ovu nedelju",
+        "selectWeek": "Odaberite nedelju"
+    },
+    "nutrition": {
+        "title": "Ishrana u trudnoći",
+        "subtitle": "Vodič za zdravu ishranu tokom trudnoće",
+        "recommended": "Preporučena hrana",
+        "avoid": "Hrana koju treba izbegavati",
+        "supplements": "Dodaci ishrani",
+        "mealPlan": "Planiranje obroka",
+        "hydration": "Ostanite hidrirani"
+    },
+    "tools": {
+        "title": "Alati za trudnoću",
+        "subtitle": "Korisni alati za vaše putovanje trudnoće",
+        "contractionTimer": "Merač kontrakcija",
+        "kickCounter": "Brojač udaraca",
+        "weightTracker": "Praćenje težine",
+        "appointmentTracker": "Praćenje termina",
+        "babyNames": "Imena za bebe",
+        "hospitalBag": "Lista za bolničku torbu"
+    },
+    "forum": {
+        "title": "Forum zajednice",
+        "subtitle": "Povežite se sa drugim trudnicama",
+        "categories": "Kategorije",
+        "recentPosts": "Nedavne objave",
+        "newPost": "Nova objava",
+        "replies": "odgovora",
+        "views": "pregleda",
+        "login": "Prijava",
+        "register": "Registracija",
+        "postTitle": "Naslov objave",
+        "postContent": "Napišite svoju poruku...",
+        "submit": "Pošalji",
+        "cancel": "Otkaži",
+        "allCategories": "Sve kategorije",
+        "firstTrimester": "Prvo tromesečje",
+        "secondTrimester": "Drugo tromesečje",
+        "thirdTrimester": "Treće tromesečje",
+        "laborDelivery": "Trudovi i porođaj",
+        "babyNames": "Imena za bebe",
+        "nutrition": "Ishrana i zdravlje",
+        "relationships": "Odnosi",
+        "workLife": "Posao i karijera",
+        "general": "Opšta diskusija"
+    },
+    "privacy": {
+        "subtitle": "Kako štitimo i rukujemo vašim informacijama",
+        "lastUpdated": "Poslednje ažuriranje: Decembar 2025",
+        "intro": "U Kalkulatoru trudnoće ozbiljno shvatamo vašu privatnost. Ova Politika privatnosti objašnjava kako prikupljamo, koristimo i štitimo vaše lične podatke kada koristite našu veb stranicu i usluge.",
+        "infoCollect": "Informacije koje prikupljamo",
+        "personalInfo": "Lični podaci",
+        "personalInfoDesc": "Možemo prikupiti sledeće informacije kada koristite naše usluge:",
+        "info1": "Datumi vezani za trudnoću (poslednja menstruacija, datum porođaja)",
+        "info2": "Podaci o praćenju zdravlja (težina, brojanje udaraca, kontrakcije)",
+        "info3": "Jezičke preferencije",
+        "info4": "Objave i komentari na forumu (ako koristite funkcije zajednice)",
+        "autoInfo": "Automatski prikupljene informacije",
+        "auto1": "Vrsta i verzija pretraživača",
+        "auto2": "Informacije o uređaju",
+        "auto3": "IP adresa",
+        "auto4": "Posećene stranice i provedeno vreme",
+        "howUse": "Kako koristimo vaše informacije",
+        "useDesc": "Informacije koje prikupljamo koristimo za:",
+        "use1": "Pružanje i poboljšanje naših usluga praćenja trudnoće",
+        "use2": "Personalizaciju vašeg iskustva na osnovu faze trudnoće",
+        "use3": "Lokalno čuvanje vaših preferencija i napretka na vašem uređaju",
+        "use4": "Analizu obrazaca korišćenja radi poboljšanja naše veb stranice",
+        "use5": "Odgovaranje na vaše upite i zahteve za podršku",
+        "dataStorage": "Čuvanje podataka",
+        "localStorage": "Lokalno čuvanje",
+        "localStorageDesc": "Većina vaših podataka o trudnoći čuva se lokalno na vašem uređaju pomoću localStorage pretraživača. To znači da vaši osetljivi zdravstveni podaci ostaju na vašem uređaju i ne prenose se na naše servere.",
+        "security": "Bezbednost podataka",
+        "securityDesc": "Sprovodimo odgovarajuće bezbednosne mere za zaštitu vaših informacija, uključujući:",
+        "security1": "SSL enkripciju za sav prenos podataka",
+        "security2": "Redovne bezbednosne revizije",
+        "security3": "Ograničen pristup ličnim podacima",
+        "security4": "Bezbedne prakse čuvanja podataka",
+        "cookies": "Kolačići",
+        "cookiesDesc": "Koristimo kolačiće i slične tehnologije za:",
+        "cookie1": "Pamćenje vaše jezičke preferencije",
+        "cookie2": "Održavanje prijave (ako je primenljivo)",
+        "cookie3": "Analizu prometa na veb stranici",
+        "rights": "Vaša prava",
+        "rightsDesc": "Imate pravo da:",
+        "right1": "Pristupite svojim ličnim podacima",
+        "right2": "Izbrišete svoje podatke (očistite skladište pretraživača)",
+        "right3": "Odustanete od praćenja analitike",
+        "right4": "Zatražite informacije o podacima koje čuvamo",
+        "children": "Privatnost dece",
+        "childrenDesc": "Naše usluge namenjene su odraslima. Svesno ne prikupljamo informacije od dece mlađe od 13 godina.",
+        "changes": "Promene ove politike",
+        "changesDesc": "Možemo s vremena na vreme ažurirati ovu Politiku privatnosti. O svim promenama obavestićemo vas objavljivanjem nove politike na ovoj stranici i ažuriranjem datuma 'Poslednje ažuriranje'.",
+        "contact": "Kontaktirajte nas",
+        "contactDesc": "Ako imate bilo kakvih pitanja o ovoj Politici privatnosti, molimo kontaktirajte nas na:",
+        "contactPage": "Ili posetite našu"
+    },
+    "terms": {
+        "subtitle": "Molimo pažljivo pročitajte ove uslove pre korišćenja naših usluga",
+        "lastUpdated": "Poslednje ažuriranje: Decembar 2025",
+        "intro": "Dobrodošli u Kalkulator trudnoće. Pristupom ili korišćenjem naše veb stranice i usluga, slažete se da ćete biti vezani ovim Uslovima korišćenja. Ako se ne slažete sa ovim uslovima, molimo ne koristite naše usluge.",
+        "medicalDisclaimer": "Medicinska izjava o odricanju odgovornosti",
+        "medicalDisclaimerDesc": "Informacije koje pruža Kalkulator trudnoće namenjene su samo za opšte informativne svrhe i ne nameravaju se kao zamena za profesionalne medicinske savete, dijagnozu ili lečenje. Uvek potražite savet svog lekara ili drugog kvalifikovanog pružaoca zdravstvenih usluga sa bilo kakvim pitanjima u vezi sa medicinskim stanjem.",
+        "acceptance": "Prihvatanje uslova",
+        "acceptanceDesc": "Korišćenjem naših usluga potvrđujete da:",
+        "accept1": "Imate najmanje 18 godina ili koristite uslugu pod nadzorom roditelja",
+        "accept2": "Pročitali ste i razumeli ove Uslove korišćenja",
+        "accept3": "Slažete se biti vezani ovim uslovima i našom Politikom privatnosti",
+        "accept4": "Koristićete uslugu samo u zakonite svrhe",
+        "useOfService": "Korišćenje usluge",
+        "permitted": "Dozvoljeno korišćenje",
+        "permittedDesc": "Možete koristiti naše usluge za:",
+        "perm1": "Izračunavanje i praćenje napretka trudnoće",
+        "perm2": "Pristup edukativnom sadržaju o trudnoći",
+        "perm3": "Korišćenje alata za trudnoću (brojač udaraca, merač kontrakcija itd.)",
+        "perm4": "Učestvovanje na forumima zajednice (uz pridržavanje smernica zajednice)",
+        "prohibited": "Zabranjeno korišćenje",
+        "prohibitedDesc": "Ne smete:",
+        "prohib1": "Koristiti uslugu u bilo koju nezakonitu svrhu",
+        "prohib2": "Objavljivati štetan, uvredljiv ili neprikladan sadržaj",
+        "prohib3": "Pokušavati dobiti neovlašćeni pristup našim sistemima",
+        "prohib4": "Ometati ili poremetiti uslugu",
+        "prohib5": "Kopirati, menjati ili distribuirati naš sadržaj bez dozvole",
+        "prohib6": "Koristiti automatizovane sisteme za pristup usluzi",
+        "accuracy": "Tačnost informacija",
+        "accuracyDesc": "Iako nastojimo da pružimo tačne izračune i informacije o trudnoći:",
+        "acc1": "Izračuni datuma porođaja su procene zasnovane na standardnom trajanju trudnoće (40 nedelja)",
+        "acc2": "Svaka trudnoća je jedinstvena i može se razlikovati od naših izračuna",
+        "acc3": "Medicinske informacije pružene su samo u edukativne svrhe",
+        "acc4": "Uvek potvrdite važne datume i informacije sa svojim pružaocem zdravstvenih usluga",
+        "community": "Smernice zajednice",
+        "communityDesc": "Kada koristite naš forum i funkcije zajednice:",
+        "comm1": "Budite poštovani i podrška prema drugim korisnicima",
+        "comm2": "Ne davajte medicinske savete - podstičite traženje profesionalne pomoći",
+        "comm3": "Ne delite lične podatke drugih",
+        "comm4": "Prijavite neprikladan sadržaj moderatorima",
+        "comm5": "Ne šaljite neželjene poruke ili promotivni sadržaj",
+        "intellectual": "Intelektualna svojina",
+        "intellectualDesc": "Sav sadržaj na Kalkulatoru trudnoće, uključujući ali ne ograničavajući se na tekst, grafiku, logotipe, ikone, slike i softver, vlasništvo je Kalkulatora trudnoće i zaštićen je zakonima o intelektualnoj svojini.",
+        "liability": "Ograničenje odgovornosti",
+        "liabilityDesc": "U najvećoj meri dozvoljenoj zakonom, Kalkulator trudnoće neće biti odgovoran za:",
+        "liab1": "Bilo kakvu indirektnu, slučajnu ili posledičnu štetu",
+        "liab2": "Greške ili netačnosti u izračunima ili sadržaju",
+        "liab3": "Odluke donesene na osnovu informacija iz naše usluge",
+        "liab4": "Prekide usluge ili tehničke probleme",
+        "liab5": "Gubitak podataka sačuvanih lokalno na vašem uređaju",
+        "changes": "Promene uslova",
+        "changesDesc": "Zadržavamo pravo izmene ovih Uslova korišćenja u bilo kom trenutku. Promene će stupiti na snagu odmah nakon objavljivanja na veb stranici. Vaše nastavno korišćenje usluge nakon bilo kakvih promena predstavlja prihvatanje novih uslova.",
+        "governing": "Merodavno pravo",
+        "governingDesc": "Ovi Uslovi korišćenja biće regulisani i tumačeni u skladu sa primenjivim zakonima, bez obzira na načela sukoba zakona.",
+        "contact": "Kontaktirajte nas",
+        "contactDesc": "Ako imate bilo kakvih pitanja o ovim Uslovima korišćenja, molimo kontaktirajte nas:",
+        "contactPage": "Ili posetite našu"
+    },
+    "contact": {
+        "subtitle": "Rado bismo čuli od vas. Kontaktirajte nas!",
+        "getInTouch": "Stupite u kontakt",
+        "description": "Imate pitanja, povratne informacije ili predloge? Tu smo da pomognemo! Popunite obrazac ili nam se obratite direktno putem kanala u nastavku.",
+        "email": "E-pošta",
+        "responseTime": "Vreme odgovora",
+        "responseTimeDesc": "Obično odgovaramo u roku od 24-48 sati",
+        "community": "Zajednica",
+        "communityDesc": "Pridružite se našem forumu zajednice kako biste se povezali sa drugim majkama",
+        "sendMessage": "Pošaljite nam poruku",
+        "name": "Vaše ime",
+        "emailLabel": "Email adresa",
+        "subject": "Predmet",
+        "selectSubject": "Odaberite predmet",
+        "generalInquiry": "Opšti upit",
+        "feedback": "Povratna informacija",
+        "bugReport": "Prijava greške",
+        "featureRequest": "Zahtev za funkcijom",
+        "partnership": "Partnerstvo",
+        "other": "Ostalo",
+        "message": "Vaša poruka",
+        "messagePlaceholder": "Recite nam kako vam možemo pomoći...",
+        "send": "Pošalji poruku",
+        "thankYou": "Hvala vam!",
+        "thankYouDesc": "Vaša poruka je uspešno poslata. Uskoro ćemo vam se javiti!"
+    },
+    "faq": {
+        "q1": "Koliko je tačan kalkulator datuma porođaja?",
+        "a1": "Naš kalkulator koristi standardno Naegele-ovo pravilo (poslednja menstruacija + 280 dana). Daje procenu, ali samo oko 5% beba rodi se na tačan datum porođaja. Vaš pružalac zdravstvenih usluga može prilagoditi vaš datum porođaja na osnovu ultrazvučnih merenja.",
+        "q2": "Da li su moji podaci bezbedni?",
+        "a2": "Da! Većina vaših podataka o trudnoći čuva se lokalno na vašem uređaju pomoću localStorage pretraživača. To znači da vaši osetljivi zdravstveni podaci ostaju na vašem uređaju i ne prenose se na naše servere.",
+        "q3": "Da li je ova aplikacija zamena za medicinske savete?",
+        "a3": "Ne. Kalkulator trudnoće namenjen je samo u informativne svrhe. Uvek se savetujte sa svojim pružaocem zdravstvenih usluga za medicinske savete, dijagnozu ili lečenje u vezi sa vašom trudnoćom.",
+        "q4": "Kako mogu predložiti novu funkciju?",
+        "a4": "Volimo da čujemo od naših korisnika! Koristite gornji obrazac za kontakt i odaberite 'Zahtev za funkcijom' kao predmet. Pregledavamo sve predloge i dajemo prioritet funkcijama na osnovu potražnje korisnika."
+    },
+    "weeks": {
+        "4": {
+            "sizeName": "Semenka maka",
+            "development": [
+                "Blastocista se implantira u sluzokožu materice",
+                "Posteljica počinje da se formira",
+                "Amnionska kesa počinje da se razvija",
+                "Nervna cev počinje da se formira"
+            ],
+            "changes": [
+                "Može se pojaviti lagano krvarenje (implantaciono krvarenje)",
+                "Osetljivost grudi može početi",
+                "Umor je čest",
+                "Izostanak menstruacije"
+            ],
+            "tip": "Počnite da uzimate prenatalne vitamine ako to već niste učinili. Usredsredite se na dovoljan unos folne kiseline (400-800 mcg dnevno)."
+        },
+        "8": {
+            "sizeName": "Malina",
+            "development": [
+                "Formiraju se crte lica (oči, nos, usta)",
+                "Razvijaju se ruke i noge",
+                "Srce kuca oko 150-170 otkucaja u minuti",
+                "Mozak se brzo razvija"
+            ],
+            "changes": [
+                "Jutarnja mučnina se može pojačati",
+                "Često mokrenje",
+                "Promene raspoloženja su česte",
+                "Mogu se javiti averzije ili žudnje za hranom"
+            ],
+            "tip": "Jedite male, česte obroke kako biste pomogli kod mučnine. Đumbir i vitamin B6 mogu pomoći u smanjenju jutarnje mučnine."
+        },
+        "12": {
+            "sizeName": "Limeta",
+            "development": [
+                "Beba može praviti pokrete sisanja",
+                "Nokti se formiraju",
+                "Svi glavni organi su formirani",
+                "Beba počinje da proizvodi urin"
+            ],
+            "changes": [
+                "Mučnina može početi da opada",
+                "Vraća se više energije",
+                "Materica se diže iznad stidne kosti",
+                "Rizik od pobačaja se smanjuje"
+            ],
+            "tip": "Dobro vreme za stomatološki pregled. Zakažite pregled prvog tromesečja ako to još niste učinili."
+        },
+        "16": {
+            "sizeName": "Avokado",
+            "development": [
+                "Beba može čuti zvukove",
+                "Kosti se učvršćuju",
+                "Oči se pomeraju",
+                "Krvožilni sistem radi"
+            ],
+            "changes": [
+                "Možete početi da osećate pokrete bebe",
+                "Može se pojaviti bol okruglog ligamenta",
+                "Trudnički sjaj od povećanog protoka krvi",
+                "Začepljen nos je čest"
+            ],
+            "tip": "Počnite da spavate na strani za bolji protok krvi prema bebi. Koristite jastuke za podršku."
+        },
+        "20": {
+            "sizeName": "Banana",
+            "development": [
+                "Beba razvija ukusne pupoljke",
+                "Može prepoznati vaš glas",
+                "Kosa raste na glavi",
+                "Razvijaju se redovni obrasci spavanja"
+            ],
+            "changes": [
+                "Polovina trudnoće!",
+                "Bolovi u leđima mogu se pojačati",
+                "Mogu početi grčevi u nogama",
+                "Trbuh vidljivo raste"
+            ],
+            "tip": "Ostanite hidrirani i radite lagano rastezanje. Ovo je obično kada se radi anatomski ultrazvuk."
+        },
+        "24": {
+            "sizeName": "Klip kukuruza",
+            "development": [
+                "Pluća bebe se razvijaju",
+                "Može reagovati na zvukove",
+                "Lice je potpuno formirano",
+                "Formiraju se otisci prstiju na rukama i nogama"
+            ],
+            "changes": [
+                "Mogu početi Braxton Hicks kontrakcije",
+                "Mogu se pojaviti strije",
+                "Oteklina stopala i gležnjeva",
+                "Žgaravica može se pojačati"
+            ],
+            "tip": "Napravite test tolerancije glukoze. Pratite pokrete bebe - trebali biste osećati redovne udarce."
+        },
+        "28": {
+            "sizeName": "Patlidžan",
+            "development": [
+                "Oči bebe se mogu otvarati i zatvarati",
+                "Mozak brzo raste",
+                "Može sanjati tokom spavanja",
+                "Vežba disanje"
+            ],
+            "changes": [
+                "Nedostatak daha je čest",
+                "Problemi sa spavanjem",
+                "Češće posete toaletu",
+                "Živopisni snovi"
+            ],
+            "tip": "Počnite dnevno da brojite udarce. Ako primetite smanjene pokrete, kontaktirajte svog pružaoca zdravstvenih usluga."
+        },
+        "32": {
+            "sizeName": "Kokos",
+            "development": [
+                "Beba brzo dobija na težini",
+                "Vežba pokrete disanja",
+                "Kosti se učvršćuju",
+                "Beba može biti u položaju glavom prema dole"
+            ],
+            "changes": [
+                "Vraća se često mokrenje",
+                "Žgaravica može se pojačati",
+                "Braxton Hicks kontrakcije postaju primetnije",
+                "Teško je pronaći udoban položaj"
+            ],
+            "tip": "Spakirajte bolničku torbu. Počnite da pohađate kurseve za porođaj ako to još niste učinili."
+        },
+        "36": {
+            "sizeName": "Romaine salata",
+            "development": [
+                "Pluća bebe su gotovo zrela",
+                "Glava se može spustiti u karlicu",
+                "Dobija oko četvrt kilograma nedeljno",
+                "Većina lanugo dlačica je otpala"
+            ],
+            "changes": [
+                "Povećan pritisak na karlicu",
+                "Pojavljuje se instinkt gnežđenja",
+                "Možete osetiti kako se beba \"spušta\"",
+                "Moguće olakšanje (lakše disanje)"
+            ],
+            "tip": "Upoznajte znakove porođaja. Dovršite plan porođaja i posetite bolnicu ako je moguće."
+        },
+        "40": {
+            "sizeName": "Bundeva",
+            "development": [
+                "Beba je donošena!",
+                "Prosečna težina: 3,4 kg",
+                "Prosečna dužina: 51 cm",
+                "Spremna za rođenje!"
+            ],
+            "changes": [
+                "Mogući gubitak sluznog čepa",
+                "Vodenjak se može probiti",
+                "Redovne kontrakcije signalizuju porođaj",
+                "Izrazito jak nagon gnežđenja"
+            ],
+            "tip": "Odmarajte se koliko god možete. Kontaktirajte svog pružaoca zdravstvenih usluga ako počne porođaj ili imate bilo kakve brige."
+        }
+    }
+}

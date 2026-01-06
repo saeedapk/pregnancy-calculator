@@ -1,0 +1,468 @@
+{
+    "app": {
+        "name": "Grūtniecības kalkulators",
+        "description": "Sekojiet līdzi savam grūtniecības ceļojumam ar mūsu visaptverošo grūtniecības kalkulatoru"
+    },
+    "nav": {
+        "home": "Sākums",
+        "calculator": "Kalkulators",
+        "weeklyGuide": "Nedēļas ceļvedis",
+        "nutrition": "Uzturs",
+        "tools": "Rīki",
+        "forum": "Forums"
+    },
+    "hero": {
+        "title": "Sekojiet līdzi savam grūtniecības ceļojumam",
+        "subtitle": "Aprēķiniet dzemdību datumu, sekojiet līdzi nedēļas progresam un saņemiet personalizētus padomus veselīgai grūtniecībai",
+        "calculateBtn": "Aprēķināt dzemdību datumu",
+        "weeklyBtn": "Nedēļas ceļvedis"
+    },
+    "quickCalc": {
+        "title": "Ātrais grūtniecības kalkulators",
+        "subtitle": "Ievadiet pēdējo mēnešreižu datumu",
+        "lmpLabel": "Pēdējās mēnešreizes",
+        "calculateBtn": "Aprēķināt",
+        "enterDate": "Lūdzu, ievadiet pēdējo mēnešreižu datumu",
+        "invalidDate": "Lūdzu, ievadiet derīgu datumu"
+    },
+    "results": {
+        "dueDate": "Dzemdību datums",
+        "currentWeek": "Pašreizējā nedēļa",
+        "daysRemaining": "Atlikušās dienas",
+        "trimester": "Trimestris"
+    },
+    "common": {
+        "week": "Nedēļa",
+        "weeks": "nedēļas",
+        "days": "dienas",
+        "day": "Diena"
+    },
+    "features": {
+        "title": "Funkcijas",
+        "calculator": {
+            "title": "Dzemdību datuma kalkulators",
+            "desc": "Aprēķiniet paredzamo dzemdību datumu, pamatojoties uz pēdējām mēnešreizēm"
+        },
+        "weeklyGuide": {
+            "title": "Nedēļas ceļvedis",
+            "desc": "Sekojiet līdzi sava bērna attīstībai nedēļu pēc nedēļas ar detalizētu informāciju"
+        },
+        "nutrition": {
+            "title": "Uztura padomi",
+            "desc": "Saņemiet personalizētus uztura padomus katram trimestrim"
+        },
+        "tools": {
+            "title": "Grūtniecības rīki",
+            "desc": "Kontrakciju taimeris, spērienu skaitītājs, svara izsekošana un vēl vairāk"
+        },
+        "forum": {
+            "title": "Kopienas forums",
+            "desc": "Sazinieties ar citām māmiņām un dalieties pieredzē"
+        },
+        "multilang": {
+            "title": "Daudzvalodu",
+            "desc": "Pieejams 38 valodās māmiņām visā pasaulē"
+        }
+    },
+    "trimester": {
+        "title": "Grūtniecības posmi",
+        "first": "Pirmais trimestris",
+        "second": "Otrais trimestris",
+        "third": "Trešais trimestris",
+        "firstDesc": "Jūsu bērna galvenie orgāni sāk veidoties. Jūs varat izjust rīta nelabumu un nogurumu.",
+        "secondDesc": "Jūsu bērns strauji aug, un jūs varat sajust pirmās kustības. Enerģijas līmenis bieži uzlabojas.",
+        "thirdDesc": "Jūsu bērns gatavojas dzimšanai. Jūs varat izjust vairāk neērtību, tuvojoties dzemdību datumam."
+    },
+    "download": {
+        "title": "Lejupielādējiet mobilo lietotni",
+        "subtitle": "Sekojiet līdzi savai grūtniecībai ceļā ar mūsu mobilo lietotni",
+        "downloadOn": "Lejupielādējiet no",
+        "getItOn": "Iegūstiet to"
+    },
+    "footer": {
+        "description": "Jūsu uzticamais pavadonis visā grūtniecības ceļojumā.",
+        "quickLinks": "Ātrās saites",
+        "community": "Kopiena",
+        "legal": "Juridiskā informācija",
+        "blog": "Emuārs",
+        "faq": "BUJ",
+        "privacy": "Privātuma politika",
+        "terms": "Lietošanas noteikumi",
+        "contact": "Sazinieties ar mums",
+        "rights": "Visas tiesības aizsargātas."
+    },
+    "calculator": {
+        "title": "Grūtniecības kalkulators",
+        "subtitle": "Aprēķiniet dzemdību datumu un sekojiet līdzi savai grūtniecībai",
+        "lmpMethod": "Pēdējās mēnešreizes",
+        "conceptionMethod": "Ieņemšanas datums",
+        "ivfMethod": "IVF pārvietošanas datums",
+        "ultrasoundMethod": "Ultrasonogrāfijas datums",
+        "cycleLength": "Cikla ilgums (dienas)",
+        "selectMethod": "Izvēlieties aprēķina metodi",
+        "results": "Jūsu rezultāti",
+        "conception": "Ieņemšanas datums",
+        "firstTrimesterEnd": "Pirmā trimestra beigas",
+        "secondTrimesterEnd": "Otrā trimestra beigas",
+        "weekByWeek": "Progress nedēļu pēc nedēļas"
+    },
+    "weeklyGuide": {
+        "title": "Nedēļas grūtniecības ceļvedis",
+        "subtitle": "Uzziniet par sava bērna attīstību katru nedēļu",
+        "babySize": "Bērna izmērs",
+        "babyDevelopment": "Bērna attīstība",
+        "motherChanges": "Izmaiņas jūsu ķermenī",
+        "tips": "Padomi šai nedēļai",
+        "selectWeek": "Izvēlieties nedēļu"
+    },
+    "nutrition": {
+        "title": "Uzturs grūtniecības laikā",
+        "subtitle": "Veselīga uztura ceļvedis grūtniecības laikā",
+        "recommended": "Ieteicamie produkti",
+        "avoid": "Produkti, no kuriem jāizvairās",
+        "supplements": "Uztura bagātinātāji",
+        "mealPlan": "Ēdienreižu plānošana",
+        "hydration": "Palieciet hidratēti"
+    },
+    "tools": {
+        "title": "Grūtniecības rīki",
+        "subtitle": "Noderīgi rīki jūsu grūtniecības ceļojumam",
+        "contractionTimer": "Kontrakciju taimeris",
+        "kickCounter": "Spērienu skaitītājs",
+        "weightTracker": "Svara izsekošana",
+        "appointmentTracker": "Vizīšu izsekošana",
+        "babyNames": "Bērnu vārdi",
+        "hospitalBag": "Slimnīcas somas saraksts"
+    },
+    "forum": {
+        "title": "Kopienas forums",
+        "subtitle": "Sazinieties ar citām topošajām māmiņām",
+        "categories": "Kategorijas",
+        "recentPosts": "Jaunākie ieraksti",
+        "newPost": "Jauns ieraksts",
+        "replies": "atbildes",
+        "views": "skatījumi",
+        "login": "Pieslēgties",
+        "register": "Reģistrēties",
+        "postTitle": "Ieraksta nosaukums",
+        "postContent": "Uzrakstiet savu ziņojumu...",
+        "submit": "Iesniegt",
+        "cancel": "Atcelt",
+        "allCategories": "Visas kategorijas",
+        "firstTrimester": "Pirmais trimestris",
+        "secondTrimester": "Otrais trimestris",
+        "thirdTrimester": "Trešais trimestris",
+        "laborDelivery": "Dzemdības",
+        "babyNames": "Bērnu vārdi",
+        "nutrition": "Uzturs un veselība",
+        "relationships": "Attiecības",
+        "workLife": "Darbs un karjera",
+        "general": "Vispārīga diskusija"
+    },
+    "privacy": {
+        "subtitle": "Kā mēs aizsargājam un apstrādājam jūsu informāciju",
+        "lastUpdated": "Pēdējo reizi atjaunināts: 2025. gada decembris",
+        "intro": "Grūtniecības kalkulatorā mēs nopietni izturamies pret jūsu privātumu. Šī Privātuma politika paskaidro, kā mēs vācam, izmantojam un aizsargājam jūsu personisko informāciju, kad izmantojat mūsu vietni un pakalpojumus.",
+        "infoCollect": "Informācija, ko mēs vācam",
+        "personalInfo": "Personiskā informācija",
+        "personalInfoDesc": "Kad izmantojat mūsu pakalpojumus, mēs varam vākt šādu informāciju:",
+        "info1": "Ar grūtniecību saistīti datumi (pēdējās mēnešreizes, dzemdību datums)",
+        "info2": "Veselības izsekošanas dati (svars, spērienu skaitīšana, kontrakcijas)",
+        "info3": "Valodas preferences",
+        "info4": "Foruma ieraksti un komentāri (ja izmantojat kopienas funkcijas)",
+        "autoInfo": "Automātiski vāktā informācija",
+        "auto1": "Pārlūkprogrammas veids un versija",
+        "auto2": "Ierīces informācija",
+        "auto3": "IP adrese",
+        "auto4": "Apmeklētās lapas un pavadītais laiks",
+        "howUse": "Kā mēs izmantojam jūsu informāciju",
+        "useDesc": "Mēs izmantojam vākto informāciju, lai:",
+        "use1": "Sniegtu un uzlabotu mūsu grūtniecības izsekošanas pakalpojumus",
+        "use2": "Personalizētu jūsu pieredzi, pamatojoties uz grūtniecības posmu",
+        "use3": "Saglabātu jūsu preferences un progresu lokāli jūsu ierīcē",
+        "use4": "Analizētu lietošanas modeļus, lai uzlabotu mūsu vietni",
+        "use5": "Atbildētu uz jūsu jautājumiem un atbalsta pieprasījumiem",
+        "dataStorage": "Datu glabāšana",
+        "localStorage": "Lokālā glabāšana",
+        "localStorageDesc": "Lielākā daļa jūsu grūtniecības datu tiek glabāti lokāli jūsu ierīcē, izmantojot pārlūkprogrammas localStorage. Tas nozīmē, ka jūsu jutīgie veselības dati paliek jūsu ierīcē un netiek pārsūtīti uz mūsu serveriem.",
+        "security": "Datu drošība",
+        "securityDesc": "Mēs īstenojam atbilstošus drošības pasākumus, lai aizsargātu jūsu informāciju, tostarp:",
+        "security1": "SSL šifrēšanu visai datu pārsūtīšanai",
+        "security2": "Regulārus drošības auditus",
+        "security3": "Ierobežotu piekļuvi personiskiem datiem",
+        "security4": "Drošas datu glabāšanas prakses",
+        "cookies": "Sīkdatnes",
+        "cookiesDesc": "Mēs izmantojam sīkdatnes un līdzīgas tehnoloģijas, lai:",
+        "cookie1": "Atcerētos jūsu valodas preferenci",
+        "cookie2": "Saglabātu jūs pieslēgtu (ja piemērojams)",
+        "cookie3": "Analizētu vietnes trafiku",
+        "rights": "Jūsu tiesības",
+        "rightsDesc": "Jums ir tiesības:",
+        "right1": "Piekļūt saviem personiskajiem datiem",
+        "right2": "Dzēst savus datus (notīrīt pārlūkprogrammas krātuvi)",
+        "right3": "Atteikties no analītikas izsekošanas",
+        "right4": "Pieprasīt informāciju par glabātajiem datiem",
+        "children": "Bērnu privātums",
+        "childrenDesc": "Mūsu pakalpojumi ir paredzēti pieaugušajiem. Mēs apzināti nevācam informāciju no bērniem, kas jaunāki par 13 gadiem.",
+        "changes": "Šīs politikas izmaiņas",
+        "changesDesc": "Mēs varam laiku pa laikam atjaunināt šo Privātuma politiku. Mēs jūs informēsim par jebkādām izmaiņām, publicējot jauno politiku šajā lapā un atjauninot datumu 'Pēdējo reizi atjaunināts'.",
+        "contact": "Sazinieties ar mums",
+        "contactDesc": "Ja jums ir jautājumi par šo Privātuma politiku, lūdzu, sazinieties ar mums:",
+        "contactPage": "Vai apmeklējiet mūsu"
+    },
+    "terms": {
+        "subtitle": "Lūdzu, rūpīgi izlasiet šos noteikumus pirms mūsu pakalpojumu izmantošanas",
+        "lastUpdated": "Pēdējo reizi atjaunināts: 2025. gada decembris",
+        "intro": "Laipni lūdzam Grūtniecības kalkulatorā. Piekļūstot vai izmantojot mūsu vietni un pakalpojumus, jūs piekrītat ievērot šos Lietošanas noteikumus. Ja jūs nepiekrītat šiem noteikumiem, lūdzu, neizmantojiet mūsu pakalpojumus.",
+        "medicalDisclaimer": "Medicīniskā atbildības ierobežojuma klauzula",
+        "medicalDisclaimerDesc": "Grūtniecības kalkulatora sniegtā informācija ir paredzēta tikai vispārīgiem informatīviem nolūkiem un nav paredzēta kā profesionālu medicīnisku padomu, diagnožu vai ārstēšanas aizstājējs. Vienmēr meklējiet sava ārsta vai cita kvalificēta veselības aprūpes sniedzēja padomu ar jebkādiem jautājumiem par medicīnisku stāvokli.",
+        "acceptance": "Noteikumu pieņemšana",
+        "acceptanceDesc": "Izmantojot mūsu pakalpojumus, jūs apstiprināt, ka:",
+        "accept1": "Jums ir vismaz 18 gadu vai izmantojat pakalpojumu vecāku uzraudzībā",
+        "accept2": "Esat izlasījis un sapratis šos Lietošanas noteikumus",
+        "accept3": "Piekrītat ievērot šos noteikumus un mūsu Privātuma politiku",
+        "accept4": "Izmantosiet pakalpojumu tikai likumīgiem nolūkiem",
+        "useOfService": "Pakalpojuma izmantošana",
+        "permitted": "Atļautā izmantošana",
+        "permittedDesc": "Jūs varat izmantot mūsu pakalpojumus, lai:",
+        "perm1": "Aprēķinātu un izsekotu grūtniecības progresu",
+        "perm2": "Piekļūtu izglītojošam saturam par grūtniecību",
+        "perm3": "Izmantotu grūtniecības rīkus (spērienu skaitītāju, kontrakciju taimeri utt.)",
+        "perm4": "Piedalītos kopienas forumos (ievērojot kopienas vadlīnijas)",
+        "prohibited": "Aizliegtā izmantošana",
+        "prohibitedDesc": "Jūs nedrīkstat:",
+        "prohib1": "Izmantot pakalpojumu nelikumīgiem nolūkiem",
+        "prohib2": "Publicēt kaitīgu, aizskarošu vai nepiemērotu saturu",
+        "prohib3": "Mēģināt iegūt neatļautu piekļuvi mūsu sistēmām",
+        "prohib4": "Traucēt vai pārtraukt pakalpojumu",
+        "prohib5": "Kopēt, modificēt vai izplatīt mūsu saturu bez atļaujas",
+        "prohib6": "Izmantot automatizētas sistēmas pakalpojuma piekļuvei",
+        "accuracy": "Informācijas precizitāte",
+        "accuracyDesc": "Lai gan mēs cenšamies sniegt precīzus grūtniecības aprēķinus un informāciju:",
+        "acc1": "Dzemdību datuma aprēķini ir aplēses, kas balstītas uz standarta grūtniecības ilgumu (40 nedēļas)",
+        "acc2": "Katra grūtniecība ir unikāla un var atšķirties no mūsu aprēķiniem",
+        "acc3": "Medicīniskā informācija ir sniegta tikai izglītošanas nolūkiem",
+        "acc4": "Vienmēr apstipriniet svarīgus datumus un informāciju ar savu veselības aprūpes sniedzēju",
+        "community": "Kopienas vadlīnijas",
+        "communityDesc": "Izmantojot mūsu forumu un kopienas funkcijas:",
+        "comm1": "Esiet cienīgi un atbalstiet citus lietotājus",
+        "comm2": "Nesniedz medicīniskus padomus - mudiniet meklēt profesionālu palīdzību",
+        "comm3": "Nedalieties ar citu personisku informāciju",
+        "comm4": "Ziņojiet moderatoriem par nepiemērotu saturu",
+        "comm5": "Nesūtiet mēstules vai reklāmas saturu",
+        "intellectual": "Intelektuālais īpašums",
+        "intellectualDesc": "Viss Grūtniecības kalkulatora saturs, ieskaitot, bet neierobežojoties ar tekstu, grafiku, logotipiem, ikonām, attēliem un programmatūru, ir Grūtniecības kalkulatora īpašums un ir aizsargāts ar intelektuālā īpašuma likumiem.",
+        "liability": "Atbildības ierobežojums",
+        "liabilityDesc": "Pilnā likumā atļautā mērā Grūtniecības kalkulators neuzņemas atbildību par:",
+        "liab1": "Jebkādiem netiešiem, nejaušiem vai izrietošiem zaudējumiem",
+        "liab2": "Kļūdām vai neprecizitātēm aprēķinos vai saturā",
+        "liab3": "Lēmumiem, kas pieņemti, pamatojoties uz mūsu pakalpojuma informāciju",
+        "liab4": "Pakalpojuma pārtraukumiem vai tehniskām problēmām",
+        "liab5": "Datu zaudēšanu, kas glabāti lokāli jūsu ierīcē",
+        "changes": "Noteikumu izmaiņas",
+        "changesDesc": "Mēs paturam tiesības jebkurā laikā mainīt šos Lietošanas noteikumus. Izmaiņas stāsies spēkā uzreiz pēc publicēšanas vietnē. Jūsu turpmākā pakalpojuma izmantošana pēc jebkādām izmaiņām nozīmē jauno noteikumu pieņemšanu.",
+        "governing": "Piemērojamie tiesību akti",
+        "governingDesc": "Šie Lietošanas noteikumi tiks reglamentēti un interpretēti saskaņā ar piemērojamiem likumiem, neņemot vērā likumu kolīziju principus.",
+        "contact": "Sazinieties ar mums",
+        "contactDesc": "Ja jums ir jautājumi par šiem Lietošanas noteikumiem, lūdzu, sazinieties ar mums:",
+        "contactPage": "Vai apmeklējiet mūsu"
+    },
+    "contact": {
+        "subtitle": "Mēs labprāt dzirdētu no jums. Sazinieties ar mums!",
+        "getInTouch": "Sazinaties",
+        "description": "Vai jums ir jautājumi, atsauksmes vai ieteikumi? Mēs esam šeit, lai palīdzētu! Aizpildiet veidlapu vai sazinieties ar mums tieši, izmantojot tālāk norādītos kanālus.",
+        "email": "E-pasts",
+        "responseTime": "Atbildes laiks",
+        "responseTimeDesc": "Mēs parasti atbildam 24-48 stundu laikā",
+        "community": "Kopiena",
+        "communityDesc": "Pievienojieties mūsu kopienas forumam, lai sazinātos ar citām māmiņām",
+        "sendMessage": "Sūtiet mums ziņojumu",
+        "name": "Jūsu vārds",
+        "emailLabel": "E-pasta adrese",
+        "subject": "Tēma",
+        "selectSubject": "Izvēlieties tēmu",
+        "generalInquiry": "Vispārīgs jautājums",
+        "feedback": "Atsauksmes",
+        "bugReport": "Kļūdas ziņojums",
+        "featureRequest": "Funkcijas pieprasījums",
+        "partnership": "Partnerība",
+        "other": "Cits",
+        "message": "Jūsu ziņojums",
+        "messagePlaceholder": "Pastāstiet mums, kā mēs varam jums palīdzēt...",
+        "send": "Sūtīt ziņojumu",
+        "thankYou": "Paldies!",
+        "thankYouDesc": "Jūsu ziņojums ir veiksmīgi nosūtīts. Mēs drīzumā ar jums sazināsimies!"
+    },
+    "faq": {
+        "q1": "Cik precīzs ir dzemdību datuma kalkulators?",
+        "a1": "Mūsu kalkulators izmanto standarta Naegele likumu (pēdējās mēnešreizes + 280 dienas). Tas sniedz aplēsi, bet tikai aptuveni 5% bērnu piedzimst precīzi paredzētajā dzemdību datumā. Jūsu veselības aprūpes sniedzējs var pielāgot jūsu dzemdību datumu, pamatojoties uz ultrasonogrāfijas mērījumiem.",
+        "q2": "Vai mani dati ir drošībā?",
+        "a2": "Jā! Lielākā daļa jūsu grūtniecības datu tiek glabāti lokāli jūsu ierīcē, izmantojot pārlūkprogrammas localStorage. Tas nozīmē, ka jūsu jutīgie veselības dati paliek jūsu ierīcē un netiek pārsūtīti uz mūsu serveriem.",
+        "q3": "Vai šī lietotne aizstāj medicīniskos padomus?",
+        "a3": "Nē. Grūtniecības kalkulators ir paredzēts tikai informatīviem nolūkiem. Vienmēr konsultējieties ar savu veselības aprūpes sniedzēju par medicīniskiem padomiem, diagnozi vai ārstēšanu saistībā ar jūsu grūtniecību.",
+        "q4": "Kā es varu ieteikt jaunu funkciju?",
+        "a4": "Mēs labprāt dzirdam no saviem lietotājiem! Izmantojiet iepriekš norādīto kontaktformu un izvēlieties 'Funkcijas pieprasījums' kā tēmu. Mēs pārskatām visus ieteikumus un piešķiram prioritāti funkcijām, pamatojoties uz lietotāju pieprasījumu."
+    },
+    "weeks": {
+        "4": {
+            "sizeName": "Magones sēkla",
+            "development": [
+                "Blastocista implantējas dzemdes sienā",
+                "Placenta sāk veidoties",
+                "Attīstās amnija maisiņš",
+                "Nervu caurule sāk veidoties"
+            ],
+            "changes": [
+                "Var rasties viegla plankumošana",
+                "Krūšu jutīgums",
+                "Nogurums un palielināta miega vajadzība",
+                "Kavēta menstruācija"
+            ],
+            "tip": "Sāciet lietot preneātālus vitamīnus, īpaši tos, kas satur folijskābi. Tas ir ļoti svarīgi jūsu mazuļa nervu sistēmas attīstībai."
+        },
+        "8": {
+            "sizeName": "Avene",
+            "development": [
+                "Veidojas sejas iezīmes - acis, deguns, mute",
+                "Attīstās rokas un kājas",
+                "Sirdsdarbība ir 150-170 sitienu minūtē",
+                "Smadzenes strauji attīstās"
+            ],
+            "changes": [
+                "Palielināta rīta slikta dūša",
+                "Biežāka urinēšana",
+                "Garastāvokļa svārstības",
+                "Pārtikas iegribas un nepatika"
+            ],
+            "tip": "Ēdiet mazus, bieži ēdienus, lai pārvaldītu sliktu dūšu. Palieciet hidratēti visu dienu un rezervējiet pirmo preneātālo vizīti, ja vēl neesat to izdarījuši."
+        },
+        "12": {
+            "sizeName": "Laims",
+            "development": [
+                "Sākas sūkšanas kustības",
+                "Nagu gultas sāk veidoties",
+                "Visi galvenie orgāni ir izveidojušies",
+                "Jūsu mazulis sāk ražot urīnu"
+            ],
+            "changes": [
+                "Slikta dūša sāk samazināties",
+                "Enerģijas līmenis sāk atgriezties",
+                "Jūsu dzemde paceļas virs iegurņa kaula",
+                "Spontānā aborta risks ievērojami samazinās"
+            ],
+            "tip": "Rezervējiet pirmo ultrasonogrāfiju pirms otrā trimestra sākuma. Tas palīdz apstiprināt attīstību un pielāgot dzemdību datumu."
+        },
+        "16": {
+            "sizeName": "Avokado",
+            "development": [
+                "Jūsu mazulis var dzirdēt skaņas",
+                "Kauli kļūst cietāki",
+                "Acis sāk kustēties",
+                "Asinsrites sistēma darbojas"
+            ],
+            "changes": [
+                "Varat sajust pirmās mazuļa kustības",
+                "Sāpes no dzemdi atbalstošajiem saišķiem",
+                "Grūtniecības mirdzums - spīdoša āda hormonu dēļ",
+                "Deguna aizlikums"
+            ],
+            "tip": "Sāciet grūtniecībai drošas vingrinājumus, piemēram, staigāšanu vai grūtniecības jogu. Tas palīdz ar komfortu un muskuļu stiprumu."
+        },
+        "20": {
+            "sizeName": "Banāns",
+            "development": [
+                "Garšas kārpiņas veidojas",
+                "Jūsu mazulis sāk atpazīt jūsu balsi",
+                "Mati aug uz galvas ādas",
+                "Veidojas miega un nomodas modeļi"
+            ],
+            "changes": [
+                "Jūsu grūtniecības puse ceļa punkts!",
+                "Muguras sāpes no papildu svara",
+                "Kāju krampji",
+                "Jūsu vēders tagad acīmredzami aug"
+            ],
+            "tip": "Parasti šis ir jūsu otrā trimestra anatomijas ultrasonogrāfijas laiks. Ieteicams ņemt līdzi partneri uz vizīti."
+        },
+        "24": {
+            "sizeName": "Kukurūzas vārpa",
+            "development": [
+                "Plaušas attīstās",
+                "Jūsu mazulis sāk reaģēt uz skaņām",
+                "Seja ir pilnībā izveidojusies",
+                "Veidojas pirkstu un kāju nospiedumi"
+            ],
+            "changes": [
+                "Braxton Hicks kontrakcijas - 'treniņu' kontrakcijas",
+                "Var parādīties strijas",
+                "Roku un kāju pietūkums",
+                "Dedzināšana un skābes atvilnis"
+            ],
+            "tip": "Guliet uz kreisās puses optimālajai asins plūsmai jūsu mazulim. Sāciet mitrināt ādu, lai izvairītos no strijām."
+        },
+        "28": {
+            "sizeName": "Baklažāns",
+            "development": [
+                "Acis sāk atvērt un aizvērt",
+                "Smadzenes strauji attīstās",
+                "Jūsu mazulis var sapņot",
+                "Praktizē elpošanas kustības"
+            ],
+            "changes": [
+                "Elpas trūkums, kad dzemde spiež jūsu diafragmu",
+                "Miega grūtības",
+                "Vairāk tualetes apmeklējumu",
+                "Spilgti sapņi"
+            ],
+            "tip": "Šī ir jūsu pirmā trešā trimestra pārbaude. Jūs pārbaudīs gestācijas diabētu ar glikozes testu."
+        },
+        "32": {
+            "sizeName": "Kokosrieksts",
+            "development": [
+                "Jūsu mazulis pievienojiet svaru",
+                "Praktizē elpošanas kustības",
+                "Kauli ir pilnībā izveidojušies, bet joprojām mīksti",
+                "Lielākā daļa mazuļu tagad ir ar galvu uz leju pozīcijā"
+            ],
+            "changes": [
+                "Biežāka urinēšana palielinās",
+                "Dedzināšana biežāka",
+                "Braxton Hicks kontrakcijas izplatītas",
+                "Grūti atrast ērtas pozas"
+            ],
+            "tip": "Sāciet skaitīt mazuļa kustības vismaz reizi nedēļā. Sāciet sagatavot slimnīcas somas sarakstu."
+        },
+        "36": {
+            "sizeName": "Romāņu salāti",
+            "development": [
+                "Plaušas ir pilnībā nobriedušas",
+                "Galva nolaižas iegurnī",
+                "Jūsu mazulis pievienojiet puskailu nedēļā",
+                "Lanugo (spalvu apmatojums) nokrīt"
+            ],
+            "changes": [
+                "Iegurņa spiediens, kad mazulis nolaižas",
+                "Ligzdošanas instinkts - vēlme sakārtot lietas",
+                "Mazulis var sākt 'nolaist' iegurnī",
+                "Elpošana var kļūt vieglāka, kad mazulis nolaižas"
+            ],
+            "tip": "No šī brīža sākas iknedēļas ārsta vizītes. Apspriediet dzemdību pazīmes un kad doties uz slimnīcu ar savu veselības aprūpes sniedzēju."
+        },
+        "40": {
+            "sizeName": "Ķirbis",
+            "development": [
+                "Pilns termiņš - jūsu mazulis ir gatavs piedzimt",
+                "Vidējais svars 3,4 kg",
+                "Vidējais garums 51 cm",
+                "Visas sistēmas ir gatavas neatkarīgai dzīvei"
+            ],
+            "changes": [
+                "Gļotu korķa zudums - dzemdes kakla korķa atdalīšanās",
+                "Ūdens var saplīst",
+                "Kontrakcijas biežākas un spēcīgākas katras 5-10 minūtes",
+                "Spēcīgs ligzdošanas instinkts un gatavošanās dzemdībām"
+            ],
+            "tip": "Iepazīstiet īstās dzemdību pazīmes - regulāras kontrakcijas, ūdens saplīšana vai vagināla asiņošana. Nekavējoties zvaniet slimnīcai ar jebkuru no šīm pazīmēm."
+        }
+    }
+}

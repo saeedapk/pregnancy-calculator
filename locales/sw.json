@@ -1,0 +1,468 @@
+{
+    "app": {
+        "name": "Kikokotoo cha Uja Uzito",
+        "description": "Fuatilia safari yako ya uja uzito na kikokotoo chetu cha kina cha uja uzito"
+    },
+    "nav": {
+        "home": "Nyumbani",
+        "calculator": "Kikokotoo",
+        "weeklyGuide": "Mwongozo wa Wiki",
+        "nutrition": "Lishe",
+        "tools": "Zana",
+        "forum": "Jukwaa"
+    },
+    "hero": {
+        "title": "Fuatilia Safari Yako ya Uja Uzito",
+        "subtitle": "Kokotoa tarehe ya kujifungua, fuatilia maendeleo ya kila wiki, na upate ushauri wa kibinafsi kwa uja uzito wenye afya",
+        "calculateBtn": "Kokotoa Tarehe ya Kujifungua",
+        "weeklyBtn": "Mwongozo wa Wiki"
+    },
+    "quickCalc": {
+        "title": "Kikokotoo cha Haraka cha Uja Uzito",
+        "subtitle": "Ingiza tarehe ya hedhi yako ya mwisho",
+        "lmpLabel": "Hedhi ya Mwisho",
+        "calculateBtn": "Kokotoa",
+        "enterDate": "Tafadhali ingiza tarehe ya hedhi yako ya mwisho",
+        "invalidDate": "Tafadhali ingiza tarehe sahihi"
+    },
+    "results": {
+        "dueDate": "Tarehe ya Kujifungua",
+        "currentWeek": "Wiki ya Sasa",
+        "daysRemaining": "Siku Zilizobaki",
+        "trimester": "Kipindi cha Miezi Mitatu"
+    },
+    "common": {
+        "week": "Wiki",
+        "weeks": "wiki",
+        "days": "siku",
+        "day": "Siku"
+    },
+    "features": {
+        "title": "Vipengele",
+        "calculator": {
+            "title": "Kikokotoo cha Tarehe ya Kujifungua",
+            "desc": "Kokotoa tarehe yako inayotarajiwa ya kujifungua kulingana na hedhi yako ya mwisho"
+        },
+        "weeklyGuide": {
+            "title": "Mwongozo wa Wiki",
+            "desc": "Fuatilia ukuaji wa mtoto wako wiki baada ya wiki na maelezo ya kina"
+        },
+        "nutrition": {
+            "title": "Vidokezo vya Lishe",
+            "desc": "Pata ushauri wa kibinafsi wa lishe kwa kila kipindi cha miezi mitatu"
+        },
+        "tools": {
+            "title": "Zana za Uja Uzito",
+            "desc": "Kipima muda wa uchungu, kihesabu mapigo, kufuatilia uzito na zaidi"
+        },
+        "forum": {
+            "title": "Jukwaa la Jumuiya",
+            "desc": "Unganisha na mama wengine na ushiriki uzoefu wako"
+        },
+        "multilang": {
+            "title": "Lugha Nyingi",
+            "desc": "Inapatikana kwa lugha 38 kwa mama duniani kote"
+        }
+    },
+    "trimester": {
+        "title": "Hatua za Uja Uzito",
+        "first": "Kipindi cha Kwanza cha Miezi Mitatu",
+        "second": "Kipindi cha Pili cha Miezi Mitatu",
+        "third": "Kipindi cha Tatu cha Miezi Mitatu",
+        "firstDesc": "Viungo vikuu vya mtoto wako vinaanza kuunda. Unaweza kupata kichefuchefu cha asubuhi na uchovu.",
+        "secondDesc": "Mtoto wako anakua kwa kasi na unaweza kuhisi mwendo wa kwanza. Viwango vya nishati mara nyingi huboreeka.",
+        "thirdDesc": "Mtoto wako anajiandaa kuzaliwa. Unaweza kupata usumbufu zaidi tarehe ya kujifungua inapokaribia."
+    },
+    "download": {
+        "title": "Pakua Programu ya Simu",
+        "subtitle": "Fuatilia uja uzito wako unapokuwa njiani na programu yetu ya simu",
+        "downloadOn": "Pakua kwenye",
+        "getItOn": "Ipate kwenye"
+    },
+    "footer": {
+        "description": "Mwenzi wako wa kuaminika katika safari yako yote ya uja uzito.",
+        "quickLinks": "Viungo vya Haraka",
+        "community": "Jumuiya",
+        "legal": "Kisheria",
+        "blog": "Blogu",
+        "faq": "Maswali Yanayoulizwa Mara kwa Mara",
+        "privacy": "Sera ya Faragha",
+        "terms": "Masharti ya Huduma",
+        "contact": "Wasiliana Nasi",
+        "rights": "Haki zote zimehifadhiwa."
+    },
+    "calculator": {
+        "title": "Kikokotoo cha Uja Uzito",
+        "subtitle": "Kokotoa tarehe yako ya kujifungua na ufuatilie uja uzito wako",
+        "lmpMethod": "Hedhi ya Mwisho",
+        "conceptionMethod": "Tarehe ya Kuchukua Mimba",
+        "ivfMethod": "Tarehe ya Uhamishaji wa IVF",
+        "ultrasoundMethod": "Tarehe ya Ultrasound",
+        "cycleLength": "Urefu wa Mzunguko (siku)",
+        "selectMethod": "Chagua njia ya kukokotoa",
+        "results": "Matokeo Yako",
+        "conception": "Tarehe ya Kuchukua Mimba",
+        "firstTrimesterEnd": "Mwisho wa Kipindi cha Kwanza cha Miezi Mitatu",
+        "secondTrimesterEnd": "Mwisho wa Kipindi cha Pili cha Miezi Mitatu",
+        "weekByWeek": "Maendeleo ya Wiki kwa Wiki"
+    },
+    "weeklyGuide": {
+        "title": "Mwongozo wa Wiki wa Uja Uzito",
+        "subtitle": "Jifunze kuhusu ukuaji wa mtoto wako kila wiki",
+        "babySize": "Ukubwa wa Mtoto",
+        "babyDevelopment": "Ukuaji wa Mtoto",
+        "motherChanges": "Mabadiliko katika Mwili Wako",
+        "tips": "Vidokezo vya Wiki Hii",
+        "selectWeek": "Chagua Wiki"
+    },
+    "nutrition": {
+        "title": "Lishe ya Uja Uzito",
+        "subtitle": "Mwongozo wa kula vizuri wakati wa uja uzito",
+        "recommended": "Vyakula Vinavyopendekezwa",
+        "avoid": "Vyakula vya Kuepuka",
+        "supplements": "Virutubisho",
+        "mealPlan": "Kupanga Milo",
+        "hydration": "Baki na Maji ya Kutosha"
+    },
+    "tools": {
+        "title": "Zana za Uja Uzito",
+        "subtitle": "Zana za kusaidia kwa safari yako ya uja uzito",
+        "contractionTimer": "Kipima Muda wa Uchungu",
+        "kickCounter": "Kihesabu Mapigo",
+        "weightTracker": "Kufuatilia Uzito",
+        "appointmentTracker": "Kufuatilia Miadi",
+        "babyNames": "Majina ya Watoto",
+        "hospitalBag": "Orodha ya Mfuko wa Hospitali"
+    },
+    "forum": {
+        "title": "Jukwaa la Jumuiya",
+        "subtitle": "Unganisha na mama wengine wanaotarajia",
+        "categories": "Vikundi",
+        "recentPosts": "Machapisho ya Hivi Karibuni",
+        "newPost": "Chapisho Jipya",
+        "replies": "majibu",
+        "views": "maoni",
+        "login": "Ingia",
+        "register": "Jisajili",
+        "postTitle": "Kichwa cha Chapisho",
+        "postContent": "Andika ujumbe wako...",
+        "submit": "Wasilisha",
+        "cancel": "Ghairi",
+        "allCategories": "Vikundi Vyote",
+        "firstTrimester": "Kipindi cha Kwanza cha Miezi Mitatu",
+        "secondTrimester": "Kipindi cha Pili cha Miezi Mitatu",
+        "thirdTrimester": "Kipindi cha Tatu cha Miezi Mitatu",
+        "laborDelivery": "Uchungu na Kujifungua",
+        "babyNames": "Majina ya Watoto",
+        "nutrition": "Lishe na Afya",
+        "relationships": "Mahusiano",
+        "workLife": "Kazi na Kazi",
+        "general": "Majadiliano ya Jumla"
+    },
+    "privacy": {
+        "subtitle": "Jinsi tunavyolinda na kushughulikia taarifa zako",
+        "lastUpdated": "Imesasishwa Mwisho: Desemba 2025",
+        "intro": "Kwenye Kikokotoo cha Uja Uzito, tunazingatia faragha yako kwa uzito. Sera hii ya Faragha inaelezea jinsi tunavyokusanya, kutumia, na kulinda taarifa zako binafsi unapotumia tovuti yetu na huduma.",
+        "infoCollect": "Taarifa Tunazokusanya",
+        "personalInfo": "Taarifa Binafsi",
+        "personalInfoDesc": "Tunaweza kukusanya taarifa zifuatazo unapotumia huduma zetu:",
+        "info1": "Tarehe zinazohusiana na uja uzito (hedhi ya mwisho, tarehe ya kujifungua)",
+        "info2": "Data ya kufuatilia afya (uzito, kuhesabu mapigo, uchungu)",
+        "info3": "Mapendeleo ya lugha",
+        "info4": "Machapisho na maoni ya jukwaa (ikiwa unatumia vipengele vya jumuiya)",
+        "autoInfo": "Taarifa Zinazokusanywa Kiotomatiki",
+        "auto1": "Aina na toleo la kivinjari",
+        "auto2": "Taarifa za kifaa",
+        "auto3": "Anwani ya IP",
+        "auto4": "Kurasa zilizotembeleewa na muda uliotumika",
+        "howUse": "Jinsi Tunavyotumia Taarifa Zako",
+        "useDesc": "Tunatumia taarifa tunazokusanya ili:",
+        "use1": "Kutoa na kuboresha huduma zetu za kufuatilia uja uzito",
+        "use2": "Kufanya uzoefu wako kuwa wa kibinafsi kulingana na hatua ya uja uzito",
+        "use3": "Kuhifadhi mapendeleo yako na maendeleo kifaa chako",
+        "use4": "Kuchanganua mifumo ya matumizi ili kuboresha tovuti yetu",
+        "use5": "Kujibu maswali yako na maombi ya msaada",
+        "dataStorage": "Uhifadhi wa Data",
+        "localStorage": "Uhifadhi wa Ndani",
+        "localStorageDesc": "Data nyingi ya uja uzito wako inahifadhiwa ndani ya kifaa chako kwa kutumia localStorage ya kivinjari. Hii inamaanisha kwamba data yako nyeti ya afya inabaki kwenye kifaa chako na haisambazwi kwa seva zetu.",
+        "security": "Usalama wa Data",
+        "securityDesc": "Tunatekeleza hatua za usalama zinazofaa kulinda taarifa zako, ikijumuisha:",
+        "security1": "Usimbaji wa SSL kwa usambazaji wote wa data",
+        "security2": "Ukaguzi wa kawaida wa usalama",
+        "security3": "Ufikiaji mdogo kwa data binafsi",
+        "security4": "Mazoea salama ya kuhifadhi data",
+        "cookies": "Vidakuzi",
+        "cookiesDesc": "Tunatumia vidakuzi na teknolojia zinazofanana ili:",
+        "cookie1": "Kukumbuka upendeleo wako wa lugha",
+        "cookie2": "Kukuweka umeingia (ikiwa inatekelezwa)",
+        "cookie3": "Kuchanganua trafiki ya tovuti",
+        "rights": "Haki Zako",
+        "rightsDesc": "Una haki ya:",
+        "right1": "Kufikia data yako binafsi",
+        "right2": "Kufuta data yako (futa hifadhi ya kivinjari)",
+        "right3": "Kukataa kufuatiliwa kwa takwimu",
+        "right4": "Kuomba taarifa kuhusu data tunayoshikilia",
+        "children": "Faragha ya Watoto",
+        "childrenDesc": "Huduma zetu zimelenga watu wazima. Hatukusanyi kwa makusudi taarifa kutoka kwa watoto chini ya umri wa miaka 13.",
+        "changes": "Mabadiliko ya Sera Hii",
+        "changesDesc": "Tunaweza kusasisha Sera hii ya Faragha mara kwa mara. Tutakujulisha kuhusu mabadiliko yoyote kwa kuchapisha sera mpya kwenye ukurasa huu na kusasisha tarehe ya 'Imesasishwa Mwisho'.",
+        "contact": "Wasiliana Nasi",
+        "contactDesc": "Ikiwa una maswali yoyote kuhusu Sera hii ya Faragha, tafadhali wasiliana nasi kwa:",
+        "contactPage": "Au tembelea"
+    },
+    "terms": {
+        "subtitle": "Tafadhali soma masharti haya kwa makini kabla ya kutumia huduma zetu",
+        "lastUpdated": "Imesasishwa Mwisho: Desemba 2025",
+        "intro": "Karibu kwenye Kikokotoo cha Uja Uzito. Kwa kufikia au kutumia tovuti yetu na huduma, unakubali kufungwa na Masharti haya ya Huduma. Ikiwa hukubaliani na masharti haya, tafadhali usitumie huduma zetu.",
+        "medicalDisclaimer": "Kanusho la Kimatibabu",
+        "medicalDisclaimerDesc": "Taarifa inayotolewa na Kikokotoo cha Uja Uzito ni kwa madhumuni ya taarifa za jumla tu na haikusudiwi kuwa mbadala wa ushauri wa kitaalamu wa kimatibabu, utambuzi, au matibabu. Tafuta ushauri wa daktari wako au mtoa huduma mwingine wa afya mwenye sifa na maswali yoyote unayoweza kuwa nayo kuhusu hali ya kimatibabu.",
+        "acceptance": "Kukubali Masharti",
+        "acceptanceDesc": "Kwa kutumia huduma zetu, unathibitisha kwamba:",
+        "accept1": "Una umri wa angalau miaka 18 au unatumia huduma chini ya usimamizi wa wazazi",
+        "accept2": "Umesoma na kuelewa Masharti haya ya Huduma",
+        "accept3": "Unakubali kufungwa na masharti haya na Sera yetu ya Faragha",
+        "accept4": "Utatumia huduma kwa madhumuni ya kisheria tu",
+        "useOfService": "Matumizi ya Huduma",
+        "permitted": "Matumizi Yaliyoruhusiwa",
+        "permittedDesc": "Unaweza kutumia huduma zetu ili:",
+        "perm1": "Kukokotoa na kufuatilia maendeleo ya uja uzito",
+        "perm2": "Kufikia maudhui ya kielimu kuhusu uja uzito",
+        "perm3": "Kutumia zana za uja uzito (kihesabu mapigo, kipima muda wa uchungu, n.k.)",
+        "perm4": "Kushiriki katika majukwaa ya jumuiya (kwa kuzingatia miongozo ya jumuiya)",
+        "prohibited": "Matumizi Yaliyokatazwa",
+        "prohibitedDesc": "Huwezi:",
+        "prohib1": "Kutumia huduma kwa madhumuni yoyote yasiyo halali",
+        "prohib2": "Kuchapisha maudhui yenye madhara, ya kukera, au yasiyofaa",
+        "prohib3": "Kujaribu kupata ufikiaji usioidhinishwa kwa mifumo yetu",
+        "prohib4": "Kusumbua au kutatanisha huduma",
+        "prohib5": "Kunakili, kurekebisha, au kusambaza maudhui yetu bila ruhusa",
+        "prohib6": "Kutumia mifumo iliyojengwa moja kwa moja kufikia huduma",
+        "accuracy": "Usahihi wa Taarifa",
+        "accuracyDesc": "Ingawa tunajitahidi kutoa mahesabu sahihi ya uja uzito na taarifa:",
+        "acc1": "Mahesabu ya tarehe ya kujifungua ni makadirio kulingana na muda wa kawaida wa uja uzito (wiki 40)",
+        "acc2": "Kila uja uzito ni wa kipekee na unaweza kutofautiana na mahesabu yetu",
+        "acc3": "Taarifa za kimatibabu zinatolewa kwa madhumuni ya kielimu tu",
+        "acc4": "Thibitisha tarehe muhimu na taarifa na mtoa huduma wako wa afya",
+        "community": "Miongozo ya Jumuiya",
+        "communityDesc": "Unapotumia jukwaa letu na vipengele vya jumuiya:",
+        "comm1": "Kuwa na heshima na kusaidia watumiaji wengine",
+        "comm2": "Usitoe ushauri wa kimatibabu - hamasisha kutafuta msaada wa kitaalamu",
+        "comm3": "Usishiriki taarifa binafsi za wengine",
+        "comm4": "Ripoti maudhui yasiyofaa kwa wasimamizi",
+        "comm5": "Usitume barua taka au maudhui ya matangazo",
+        "intellectual": "Mali ya Kiakili",
+        "intellectualDesc": "Maudhui yote kwenye Kikokotoo cha Uja Uzito, ikijumuisha lakini isiyozuiwa na maandishi, michoro, nembo, ikoni, picha, na programu, ni mali ya Kikokotoo cha Uja Uzito na inalindwa na sheria za mali ya kiakili.",
+        "liability": "Kikomo cha Dhima",
+        "liabilityDesc": "Kwa kiwango kikubwa kinachoruhusiwa na sheria, Kikokotoo cha Uja Uzito hakitawajibika kwa:",
+        "liab1": "Hasara yoyote isiyo ya moja kwa moja, ya bahati mbaya, au inayotokana",
+        "liab2": "Makosa au kutokuwa sahihi katika mahesabu au maudhui",
+        "liab3": "Maamuzi yaliyofanywa kulingana na taarifa kutoka kwa huduma yetu",
+        "liab4": "Usumbufu wa huduma au matatizo ya kiufundi",
+        "liab5": "Kupotea kwa data iliyohifadhiwa ndani ya kifaa chako",
+        "changes": "Mabadiliko ya Masharti",
+        "changesDesc": "Tunabaki na haki ya kurekebisha Masharti haya ya Huduma wakati wowote. Mabadiliko yatakuwa ya mara moja baada ya kuchapishwa kwenye tovuti. Matumizi yako yanayoendelea ya huduma baada ya mabadiliko yoyote yanawakilisha kukubali masharti mapya.",
+        "governing": "Sheria Inayotawala",
+        "governingDesc": "Masharti haya ya Huduma yatatawalwa na kufasiriwa kulingana na sheria zinazotumika, bila kuzingatia kanuni za migogoro ya sheria.",
+        "contact": "Wasiliana Nasi",
+        "contactDesc": "Ikiwa una maswali yoyote kuhusu Masharti haya ya Huduma, tafadhali wasiliana nasi:",
+        "contactPage": "Au tembelea"
+    },
+    "contact": {
+        "subtitle": "Tungependa kusikia kutoka kwako. Wasiliana nasi!",
+        "getInTouch": "Wasiliana",
+        "description": "Je, una maswali, maoni, au mapendekezo? Tuko hapa kusaidia! Jaza fomu au wasiliana nasi moja kwa moja kupitia njia zifuatazo.",
+        "email": "Barua Pepe",
+        "responseTime": "Muda wa Kujibu",
+        "responseTimeDesc": "Kwa kawaida tunajibu ndani ya masaa 24-48",
+        "community": "Jumuiya",
+        "communityDesc": "Jiunge na jukwaa letu la jumuiya ili kuungana na mama wengine",
+        "sendMessage": "Tutumie Ujumbe",
+        "name": "Jina Lako",
+        "emailLabel": "Anwani ya Barua Pepe",
+        "subject": "Somo",
+        "selectSubject": "Chagua somo",
+        "generalInquiry": "Swali la Jumla",
+        "feedback": "Maoni",
+        "bugReport": "Ripoti ya Kasoro",
+        "featureRequest": "Ombi la Kipengele",
+        "partnership": "Ushirikiano",
+        "other": "Nyingine",
+        "message": "Ujumbe Wako",
+        "messagePlaceholder": "Tuambie jinsi tunavyoweza kukusaidia...",
+        "send": "Tuma Ujumbe",
+        "thankYou": "Asante!",
+        "thankYouDesc": "Ujumbe wako umetumwa kwa mafanikio. Tutawasiliana nawe hivi karibuni!"
+    },
+    "faq": {
+        "q1": "Je, kikokotoo cha tarehe ya kujifungua ni sahihi kiasi gani?",
+        "a1": "Kikokotoo chetu kinatumia kanuni ya kawaida ya Naegele (hedhi ya mwisho + siku 280). Inatoa makadirio, lakini tu karibu 5% ya watoto wanazaliwa siku halisi ya kujifungua. Mtoa huduma wako wa afya anaweza kurekebisha tarehe yako ya kujifungua kulingana na vipimo vya ultrasound.",
+        "q2": "Je, data yangu iko salama?",
+        "a2": "Ndiyo! Data nyingi za uja uzito wako zinahifadhiwa ndani ya kifaa chako kwa kutumia localStorage ya kivinjari. Hii inamaanisha kwamba data yako nyeti ya afya inabaki kwenye kifaa chako na haisambazwi kwa seva zetu.",
+        "q3": "Je, programu hii inachukua nafasi ya ushauri wa kimatibabu?",
+        "a3": "Hapana. Kikokotoo cha Uja Uzito ni kwa madhumuni ya taarifa tu. Tafuta ushauri wa mtoa huduma wako wa afya kila wakati kwa ushauri wa kimatibabu, utambuzi, au matibabu yanayohusiana na uja uzito wako.",
+        "q4": "Jinsi gani naweza kupendekeza kipengele kipya?",
+        "a4": "Tunapenda kusikia kutoka kwa watumiaji wetu! Tumia fomu ya mawasiliano hapo juu na uchague 'Ombi la Kipengele' kama somo. Tunakagua mapendekezo yote na kutanguliza vipengele kulingana na mahitaji ya watumiaji."
+    },
+    "weeks": {
+        "4": {
+            "sizeName": "Mbegu ya mapopi",
+            "development": [
+                "Blastocyst inajitenga kwenye ukuta wa kizazi",
+                "Kondo linaanza kuundwa",
+                "Mfuko wa amniyotiki unaendeleza",
+                "Bomba la neva linaanza kuundwa"
+            ],
+            "changes": [
+                "Madoa kidogo yanaweza kutokea",
+                "Unyeti wa matiti",
+                "Uchovu na mahitaji ya kulala zaidi",
+                "Hedhi inayokawia"
+            ],
+            "tip": "Anza kuchukua vitamini za kabla ya kujifungua, hasa zile zenye asidi ya folik. Hii ni muhimu sana kwa ukuaji wa mfumo wa neva wa mtoto wako."
+        },
+        "8": {
+            "sizeName": "Tunda la raspberry",
+            "development": [
+                "Sura za uso zinaundwa - macho, pua, mdomo",
+                "Mikono na miguu inaendeleza",
+                "Mapigo ya moyo ni 150-170 kwa dakika",
+                "Ubongo unakua kwa kasi"
+            ],
+            "changes": [
+                "Kichefuchefu cha asubuhi kinazidi",
+                "Mkojo mara kwa mara",
+                "Mabadiliko ya hisia",
+                "Kutamani chakula na kuchukia"
+            ],
+            "tip": "Kula milo midogo, mara kwa mara kusimamia kichefuchefu. Baki na maji ya kutosha siku nzima na upange mkutano wako wa kwanza wa kabla ya kujifungua ikiwa bado hujafanya hivyo."
+        },
+        "12": {
+            "sizeName": "Ndimu",
+            "development": [
+                "Mwendo wa kunyonya unaanza",
+                "Vitanda vya kucha vinaanza kuundwa",
+                "Viungo vyote vikuu vimeundwa",
+                "Mtoto wako anaanza kuzalisha mkojo"
+            ],
+            "changes": [
+                "Kichefuchefu kinaanza kupungua",
+                "Viwango vya nishati vinaanza kurudi",
+                "Kizazi chako kinainuka juu ya mfupa wa kiuno",
+                "Hatari ya uharibifu wa ujauzito inapungua sana"
+            ],
+            "tip": "Panga ultrasound yako ya kwanza kabla ya kuingia kipindi cha pili cha miezi mitatu. Hii inasaidia kuthibitisha ukuaji na kurekebisha tarehe yako ya kujifungua."
+        },
+        "16": {
+            "sizeName": "Parachichi",
+            "development": [
+                "Mtoto wako anaweza kusikia sauti",
+                "Mifupa inazidi kuwa imara",
+                "Macho yanaanza kusogea",
+                "Mfumo wa mzunguko wa damu unafanya kazi"
+            ],
+            "changes": [
+                "Unaweza kuhisi mwendo wa kwanza wa mtoto",
+                "Maumivu kutoka kwa misuli inayotegemeza kizazi",
+                "Mng'ao wa ujauzito - ngozi inayong'aa kutokana na homoni",
+                "Pua iliyofungwa"
+            ],
+            "tip": "Anza mazoezi salama kwa ujauzito kama kutembea au yoga ya ujauzito. Hii husaidia kwa starehe na nguvu za misuli."
+        },
+        "20": {
+            "sizeName": "Ndizi",
+            "development": [
+                "Vipuli vya ladha vinaundwa",
+                "Mtoto wako anaanza kutambua sauti yako",
+                "Nywele zinakua juu ya kichwa",
+                "Mifumo ya usingizi na kuamka inawekwa"
+            ],
+            "changes": [
+                "Nusu njia ya ujauzito wako!",
+                "Maumivu ya mgongo kutokana na uzito wa ziada",
+                "Mshtuko wa miguu",
+                "Tumbo lako sasa linakua kwa wazi"
+            ],
+            "tip": "Hii ni kawaida wakati wa ultrasound ya anatomia ya kipindi cha pili cha miezi mitatu. Inashauriwa kumleta mwenzi wako kwenye ziara."
+        },
+        "24": {
+            "sizeName": "Gunia la mahindi",
+            "development": [
+                "Mapafu yanaendeleza",
+                "Mtoto wako anaanza kujibu sauti",
+                "Uso umeundwa kamili",
+                "Alama za vidole na miguu zinaundwa"
+            ],
+            "changes": [
+                "Uchungu wa Braxton Hicks - uchungu wa 'mazoezi'",
+                "Alama za kunyooshwa zinaweza kuonekana",
+                "Uvimbe wa mikono na miguu",
+                "Moto wa tumboni na kurudisha asidi"
+            ],
+            "tip": "Lala upande wa kushoto kwa mtiririko bora wa damu kwa mtoto wako. Anza kunyunyiza ngozi yako ili kuepuka alama za kunyooshwa."
+        },
+        "28": {
+            "sizeName": "Biringanya",
+            "development": [
+                "Macho yanaanza kufungua na kufunga",
+                "Ubongo unakua kwa kasi",
+                "Mtoto wako anaweza kuota",
+                "Anafanya mazoezi ya mwendo wa kupumua"
+            ],
+            "changes": [
+                "Upungufu wa pumzi wakati kizazi kinasukuma diaphragm yako",
+                "Shida za usingizi",
+                "Ziara zaidi za choo",
+                "Ndoto zenye nguvu"
+            ],
+            "tip": "Hii ni ukaguzi wako wa kwanza wa kipindi cha tatu cha miezi mitatu. Utapimwa kisukari cha ujauzito kwa mtihani wa glukosi."
+        },
+        "32": {
+            "sizeName": "Nazi",
+            "development": [
+                "Mtoto wako anapata uzito",
+                "Anafanya mazoezi ya mwendo wa kupumua",
+                "Mifupa imeundwa kikamilifu lakini bado ni laini",
+                "Watoto wengi sasa wako katika nafasi ya kichwa chini"
+            ],
+            "changes": [
+                "Mkojo mara kwa mara unazidi",
+                "Moto wa tumboni zaidi",
+                "Uchungu wa Braxton Hicks ni wa kawaida zaidi",
+                "Vigumu kupata nafasi za starehe"
+            ],
+            "tip": "Anza kuhesabu mwendo wa mtoto angalau mara moja kwa wiki. Anza kuandaa orodha ya mfuko wa hospitali."
+        },
+        "36": {
+            "sizeName": "Saladi ya Romaine",
+            "development": [
+                "Mapafu yameiva kikamilifu",
+                "Kichwa kinashuka kwenye eneo la kiuno",
+                "Mtoto wako anapata nusu pauni kwa wiki",
+                "Lanugo (nywele za uzazi) zinaanguka"
+            ],
+            "changes": [
+                "Shinikizo la kiuno wakati mtoto anashuka",
+                "Silika ya kujenga kiota - hamu ya kupanga vitu",
+                "Mtoto anaweza kuanza 'kushuka' kwenye eneo la kiuno",
+                "Kupumua kunaweza kuwa rahisi wakati mtoto anashuka"
+            ],
+            "tip": "Kuanzia sasa ziara za kila wiki kwa daktari zinaanza. Jadili alama za uchungu na lini kwenda hospitalini na mtoa huduma wako wa afya."
+        },
+        "40": {
+            "sizeName": "Malenge",
+            "development": [
+                "Kipindi kamili - mtoto wako tayari kuzaliwa",
+                "Uzito wa wastani 3.4 kg",
+                "Urefu wa wastani 51 cm",
+                "Mifumo yote iko tayari kwa maisha ya kujitegemea"
+            ],
+            "changes": [
+                "Kupoteza kizuizi cha utando - kuachana kwa kizuizi cha shingo ya kizazi",
+                "Maji yanaweza kuvunjika",
+                "Uchungu zaidi na wenye nguvu kila dakika 5-10",
+                "Silika kali ya kujenga kiota na kujiandaa kwa uchungu"
+            ],
+            "tip": "Jua alama za kweli za uchungu - uchungu wa kawaida, maji kuvunjika au kutoka damu ukeni. Piga simu hospitalini yako mara moja na yoyote ya alama hizi."
+        }
+    }
+}

@@ -1,0 +1,468 @@
+{
+    "app": {
+        "name": "Tehotenská kalkulačka",
+        "description": "Sledujte svoju cestu tehotenstvom s našou komplexnou tehotenskou kalkulačkou"
+    },
+    "nav": {
+        "home": "Domov",
+        "calculator": "Kalkulačka",
+        "weeklyGuide": "Týždenný sprievodca",
+        "nutrition": "Výživa",
+        "tools": "Nástroje",
+        "forum": "Fórum"
+    },
+    "hero": {
+        "title": "Sledujte svoju cestu tehotenstvom",
+        "subtitle": "Vypočítajte termín pôrodu, sledujte týždenný pokrok a získajte personalizované tipy pre zdravé tehotenstvo",
+        "calculateBtn": "Vypočítať termín pôrodu",
+        "weeklyBtn": "Týždenný sprievodca"
+    },
+    "quickCalc": {
+        "title": "Rýchla tehotenská kalkulačka",
+        "subtitle": "Zadajte dátum poslednej menštruácie",
+        "lmpLabel": "Posledná menštruácia",
+        "calculateBtn": "Vypočítať",
+        "enterDate": "Prosím zadajte dátum poslednej menštruácie",
+        "invalidDate": "Prosím zadajte platný dátum"
+    },
+    "results": {
+        "dueDate": "Termín pôrodu",
+        "currentWeek": "Aktuálny týždeň",
+        "daysRemaining": "Zostávajúce dni",
+        "trimester": "Trimester"
+    },
+    "common": {
+        "week": "Týždeň",
+        "weeks": "týždne",
+        "days": "dni",
+        "day": "Deň"
+    },
+    "features": {
+        "title": "Funkcie",
+        "calculator": {
+            "title": "Kalkulačka termínu pôrodu",
+            "desc": "Vypočítajte očakávaný termín pôrodu na základe poslednej menštruácie"
+        },
+        "weeklyGuide": {
+            "title": "Týždenný sprievodca",
+            "desc": "Sledujte vývoj vášho bábätka týždeň po týždni s podrobnými informáciami"
+        },
+        "nutrition": {
+            "title": "Výživové tipy",
+            "desc": "Získajte personalizované výživové rady pre každý trimester"
+        },
+        "tools": {
+            "title": "Tehotenské nástroje",
+            "desc": "Časovač kontrakcií, počítadlo pohybov, sledovanie hmotnosti a ďalšie"
+        },
+        "forum": {
+            "title": "Komunitné fórum",
+            "desc": "Spojte sa s inými matkami a zdieľajte svoje skúsenosti"
+        },
+        "multilang": {
+            "title": "Viac jazykov",
+            "desc": "Dostupné v 38 jazykoch pre matky po celom svete"
+        }
+    },
+    "trimester": {
+        "title": "Fázy tehotenstva",
+        "first": "Prvý trimester",
+        "second": "Druhý trimester",
+        "third": "Tretí trimester",
+        "firstDesc": "Hlavné orgány vášho bábätka sa začínajú tvoriť. Môžete pociťovať rannú nevoľnosť a únavu.",
+        "secondDesc": "Vaše bábätko rýchlo rastie a môžete cítiť prvé pohyby. Úroveň energie sa často zlepšuje.",
+        "thirdDesc": "Vaše bábätko sa pripravuje na pôrod. Môžete pociťovať viac nepohodlia, ako sa blíži termín pôrodu."
+    },
+    "download": {
+        "title": "Získajte mobilnú aplikáciu",
+        "subtitle": "Sledujte svoje tehotenstvo na cestách s našou mobilnou aplikáciou",
+        "downloadOn": "Stiahnuť z",
+        "getItOn": "Získať na"
+    },
+    "footer": {
+        "description": "Váš dôveryhodný spoločník počas celého tehotenstva.",
+        "quickLinks": "Rýchle odkazy",
+        "community": "Komunita",
+        "legal": "Právne",
+        "blog": "Blog",
+        "faq": "Často kladené otázky",
+        "privacy": "Zásady ochrany osobných údajov",
+        "terms": "Podmienky používania",
+        "contact": "Kontaktujte nás",
+        "rights": "Všetky práva vyhradené."
+    },
+    "calculator": {
+        "title": "Tehotenská kalkulačka",
+        "subtitle": "Vypočítajte termín pôrodu a sledujte svoje tehotenstvo",
+        "lmpMethod": "Posledná menštruácia",
+        "conceptionMethod": "Dátum počatia",
+        "ivfMethod": "Dátum prenosu IVF",
+        "ultrasoundMethod": "Dátum ultrazvuku",
+        "cycleLength": "Dĺžka cyklu (dni)",
+        "selectMethod": "Vyberte metódu výpočtu",
+        "results": "Vaše výsledky",
+        "conception": "Dátum počatia",
+        "firstTrimesterEnd": "Koniec prvého trimestra",
+        "secondTrimesterEnd": "Koniec druhého trimestra",
+        "weekByWeek": "Pokrok týždeň po týždni"
+    },
+    "weeklyGuide": {
+        "title": "Týždenný sprievodca tehotenstvom",
+        "subtitle": "Zistite o vývoji vášho bábätka každý týždeň",
+        "babySize": "Veľkosť bábätka",
+        "babyDevelopment": "Vývoj bábätka",
+        "motherChanges": "Zmeny vo vašom tele",
+        "tips": "Tipy pre tento týždeň",
+        "selectWeek": "Vyberte týždeň"
+    },
+    "nutrition": {
+        "title": "Výživa v tehotenstve",
+        "subtitle": "Sprievodca zdravou výživou v tehotenstve",
+        "recommended": "Odporúčané potraviny",
+        "avoid": "Potraviny, ktorým sa vyhnúť",
+        "supplements": "Doplnky stravy",
+        "mealPlan": "Plánovanie jedál",
+        "hydration": "Zostaňte hydratovaní"
+    },
+    "tools": {
+        "title": "Tehotenské nástroje",
+        "subtitle": "Užitočné nástroje pre vaše tehotenstvo",
+        "contractionTimer": "Časovač kontrakcií",
+        "kickCounter": "Počítadlo pohybov",
+        "weightTracker": "Sledovanie hmotnosti",
+        "appointmentTracker": "Sledovanie návštev",
+        "babyNames": "Mená pre bábätká",
+        "hospitalBag": "Kontrolný zoznam tašky do pôrodnice"
+    },
+    "forum": {
+        "title": "Komunitné fórum",
+        "subtitle": "Spojte sa s inými budúcimi matkami",
+        "categories": "Kategórie",
+        "recentPosts": "Nedávne príspevky",
+        "newPost": "Nový príspevok",
+        "replies": "odpovede",
+        "views": "zobrazenia",
+        "login": "Prihlásiť sa",
+        "register": "Registrovať",
+        "postTitle": "Názov príspevku",
+        "postContent": "Napíšte svoju správu...",
+        "submit": "Odoslať",
+        "cancel": "Zrušiť",
+        "allCategories": "Všetky kategórie",
+        "firstTrimester": "Prvý trimester",
+        "secondTrimester": "Druhý trimester",
+        "thirdTrimester": "Tretí trimester",
+        "laborDelivery": "Pôrod",
+        "babyNames": "Mená pre bábätká",
+        "nutrition": "Výživa a zdravie",
+        "relationships": "Vzťahy",
+        "workLife": "Práca a kariéra",
+        "general": "Všeobecná diskusia"
+    },
+    "privacy": {
+        "subtitle": "Ako chránime a spracúvame vaše informácie",
+        "lastUpdated": "Posledná aktualizácia: December 2025",
+        "intro": "V Tehotenskej kalkulačke berieme vaše súkromie vážne. Tieto Zásady ochrany osobných údajov vysvetľujú, ako zhromažďujeme, používame a chránime vaše osobné údaje pri používaní našej webovej stránky a služieb.",
+        "infoCollect": "Informácie, ktoré zhromažďujeme",
+        "personalInfo": "Osobné informácie",
+        "personalInfoDesc": "Môžeme zhromažďovať nasledujúce informácie pri používaní našich služieb:",
+        "info1": "Dátumy súvisiace s tehotenstvom (posledná menštruácia, termín pôrodu)",
+        "info2": "Údaje o sledovaní zdravia (hmotnosť, počítanie pohybov, kontrakcie)",
+        "info3": "Jazykové preferencie",
+        "info4": "Príspevky a komentáre na fóre (ak používate komunitné funkcie)",
+        "autoInfo": "Automaticky zhromažďované informácie",
+        "auto1": "Typ a verzia prehliadača",
+        "auto2": "Informácie o zariadení",
+        "auto3": "IP adresa",
+        "auto4": "Navštívené stránky a strávený čas",
+        "howUse": "Ako používame vaše informácie",
+        "useDesc": "Informácie, ktoré zhromažďujeme, používame na:",
+        "use1": "Poskytovanie a zlepšovanie našich služieb sledovania tehotenstva",
+        "use2": "Prispôsobenie vášho zážitku na základe fázy tehotenstva",
+        "use3": "Ukladanie vašich preferencií a pokroku lokálne na vašom zariadení",
+        "use4": "Analýzu vzorov používania na zlepšenie našej webovej stránky",
+        "use5": "Odpovede na vaše otázky a požiadavky podpory",
+        "dataStorage": "Ukladanie údajov",
+        "localStorage": "Lokálne úložisko",
+        "localStorageDesc": "Väčšina vašich tehotenských údajov je uložená lokálne na vašom zariadení pomocou localStorage prehliadača. To znamená, že vaše citlivé zdravotné informácie zostávajú na vašom zariadení a neprenášajú sa na naše servery.",
+        "security": "Bezpečnosť údajov",
+        "securityDesc": "Implementujeme vhodné bezpečnostné opatrenia na ochranu vašich informácií, vrátane:",
+        "security1": "SSL šifrovanie pre všetok prenos údajov",
+        "security2": "Pravidelné bezpečnostné audity",
+        "security3": "Obmedzený prístup k osobným údajom",
+        "security4": "Bezpečné postupy ukladania údajov",
+        "cookies": "Súbory cookie",
+        "cookiesDesc": "Používame súbory cookie a podobné technológie na:",
+        "cookie1": "Zapamätanie vašej jazykovej preferencie",
+        "cookie2": "Udržanie vášho prihlásenia (ak je to možné)",
+        "cookie3": "Analýzu návštevnosti webovej stránky",
+        "rights": "Vaše práva",
+        "rightsDesc": "Máte právo:",
+        "right1": "Získať prístup k vašim osobným údajom",
+        "right2": "Vymazať vaše údaje (vymazať úložisko prehliadača)",
+        "right3": "Odhlásiť sa zo sledovania analytiky",
+        "right4": "Požiadať o informácie o údajoch, ktoré uchovávame",
+        "children": "Ochrana súkromia detí",
+        "childrenDesc": "Naše služby sú určené pre dospelých. Vedome nezhromažďujeme informácie od detí mladších ako 13 rokov.",
+        "changes": "Zmeny týchto zásad",
+        "changesDesc": 'Tieto Zásady ochrany osobných údajov môžeme čas od času aktualizovať. O všetkých zmenách vás budeme informovať zverejnením nových zásad na tejto stránke a aktualizáciou dátumu 'Posledná aktualizácia".",
+        "contact": "Kontaktujte nás",
+        "contactDesc": "Ak máte akékoľvek otázky ohľadom týchto Zásad ochrany osobných údajov, kontaktujte nás na:",
+        "contactPage": "Alebo navštívte našu"
+    },
+    "terms": {
+        "subtitle": "Pred použitím našich služieb si pozorne prečítajte tieto podmienky",
+        "lastUpdated": "Posledná aktualizácia: December 2025",
+        "intro": "Vitajte v Tehotenskej kalkulačke. Prístupom k našej webovej stránke a službám alebo ich používaním súhlasíte s týmito Podmienkami používania. Ak s týmito podmienkami nesúhlasíte, naše služby prosím nepoužívajte.",
+        "medicalDisclaimer": "Lekárske odmietnutie zodpovednosti",
+        "medicalDisclaimerDesc": "Informácie poskytované Tehotenskou kalkulačkou sú len pre všeobecné informačné účely a nie sú určené ako náhrada profesionálneho lekárskeho poradenstva, diagnózy alebo liečby. Vždy vyhľadajte radu svojho lekára alebo iného kvalifikovaného poskytovateľa zdravotnej starostlivosti s akýmikoľvek otázkami týkajúcimi sa zdravotného stavu.",
+        "acceptance": "Prijatie podmienok",
+        "acceptanceDesc": "Používaním našich služieb potvrdzujete, že:",
+        "accept1": "Máte aspoň 18 rokov alebo používate službu pod rodičovským dohľadom",
+        "accept2": "Prečítali ste si a porozumeli ste týmto Podmienkam používania",
+        "accept3": "Súhlasíte s týmito podmienkami a našimi Zásadami ochrany osobných údajov",
+        "accept4": "Budete službu používať len na zákonné účely",
+        "useOfService": "Používanie služby",
+        "permitted": "Povolené použitie",
+        "permittedDesc": "Naše služby môžete používať na:",
+        "perm1": "Výpočet a sledovanie pokroku vášho tehotenstva",
+        "perm2": "Prístup k vzdelávaciemu obsahu o tehotenstve",
+        "perm3": "Používanie tehotenských nástrojov (počítadlo pohybov, časovač kontrakcií atď.)",
+        "perm4": "Účasť na komunitných fórach (v súlade s komunitnými pokynmi)",
+        "prohibited": "Zakázané použitie",
+        "prohibitedDesc": "Nesmie:",
+        "prohib1": "Používať službu na akýkoľvek nezákonný účel",
+        "prohib2": "Zverejňovať škodlivý, urážlivý alebo nevhodný obsah",
+        "prohib3": "Pokúšať sa získať neoprávnený prístup k našim systémom",
+        "prohib4": "Zasahovať do služby alebo ju narušovať",
+        "prohib5": "Kopírovať, upravovať alebo distribuovať náš obsah bez povolenia",
+        "prohib6": "Používať automatizované systémy na prístup k službe",
+        "accuracy": "Presnosť informácií",
+        "accuracyDesc": "Hoci sa snažíme poskytovať presné výpočty tehotenstva a informácie:",
+        "acc1": "Výpočty termínu pôrodu sú odhady založené na štandardnej dĺžke tehotenstva (40 týždňov)",
+        "acc2": "Každé tehotenstvo je jedinečné a môže sa líšiť od našich výpočtov",
+        "acc3": "Lekárske informácie sú poskytované len na vzdelávacie účely",
+        "acc4": "Vždy potvrďte dôležité dátumy a informácie u svojho poskytovateľa zdravotnej starostlivosti",
+        "community": "Komunitné pokyny",
+        "communityDesc": "Pri používaní nášho fóra a komunitných funkcií:",
+        "comm1": "Buďte ohľaduplní a podporujúci k ostatným používateľom",
+        "comm2": "Neposkytujte lekárske rady - podporujte vyhľadávanie profesionálnej pomoci",
+        "comm3": "Nezdieľajte osobné informácie ostatných",
+        "comm4": "Nahlaste nevhodný obsah moderátorom",
+        "comm5": "Nezverejňujte spam alebo propagačný obsah",
+        "intellectual": "Duševné vlastníctvo",
+        "intellectualDesc": "Všetok obsah Tehotenskej kalkulačky, vrátane, ale nie výlučne textu, grafiky, log, ikon, obrázkov a softvéru, je majetkom Tehotenskej kalkulačky a je chránený zákonmi o duševnom vlastníctve.",
+        "liability": "Obmedzenie zodpovednosti",
+        "liabilityDesc": "V maximálnom rozsahu povolenom zákonom nebude Tehotenská kalkulačka zodpovedná za:",
+        "liab1": "Akékoľvek nepriame, náhodné alebo následné škody",
+        "liab2": "Chyby alebo nepresnosti vo výpočtoch alebo obsahu",
+        "liab3": "Rozhodnutia urobené na základe informácií z našej služby",
+        "liab4": "Prerušenia služby alebo technické problémy",
+        "liab5": "Stratu údajov uložených lokálne na vašom zariadení",
+        "changes": "Zmeny podmienok",
+        "changesDesc": "Vyhradzujeme si právo kedykoľvek upraviť tieto Podmienky používania. Zmeny nadobúdajú účinnosť okamžite po zverejnení na webovej stránke. Vaše ďalšie používanie služby po akýchkoľvek zmenách predstavuje prijatie nových podmienok.",
+        "governing": "Rozhodné právo",
+        "governingDesc": "Tieto Podmienky používania sa riadia a vykladajú v súlade s príslušnými zákonmi, bez ohľadu na zásady kolízie práv.",
+        "contact": "Kontaktujte nás",
+        "contactDesc": "Ak máte akékoľvek otázky ohľadom týchto Podmienok používania, kontaktujte nás:",
+        "contactPage": "Alebo navštívte našu"
+    },
+    "contact": {
+        "subtitle": "Radi by sme od vás počuli. Spojte sa s nami!",
+        "getInTouch": "Spojte sa s nami",
+        "description": "Máte otázky, spätnú väzbu alebo návrhy? Sme tu, aby sme pomohli! Vyplňte formulár alebo nás kontaktujte priamo prostredníctvom nižšie uvedených kanálov.",
+        "email": "E-mail",
+        "responseTime": "Doba odozvy",
+        "responseTimeDesc": "Zvyčajne odpovieme do 24-48 hodín",
+        "community": "Komunita",
+        "communityDesc": "Pripojte sa k nášmu komunitnému fóru a spojte sa s inými matkami",
+        "sendMessage": "Pošlite nám správu",
+        "name": "Vaše meno",
+        "emailLabel": "E-mailová adresa",
+        "subject": "Predmet",
+        "selectSubject": "Vyberte predmet",
+        "generalInquiry": "Všeobecný dotaz",
+        "feedback": "Spätná väzba",
+        "bugReport": "Hlásenie chyby",
+        "featureRequest": "Požiadavka na funkciu",
+        "partnership": "Partnerstvo",
+        "other": "Iné",
+        "message": "Vaša správa",
+        "messagePlaceholder": "Povedzte nám, ako vám môžeme pomôcť...",
+        "send": "Odoslať správu",
+        "thankYou": "Ďakujeme!",
+        "thankYouDesc": "Vaša správa bola úspešne odoslaná. Čoskoro sa vám ozveme!"
+    },
+    "faq": {
+        "q1": "Aká presná je kalkulačka termínu pôrodu?",
+        "a1": "Naša kalkulačka používa štandardné Naegeleho pravidlo (posledná menštruácia + 280 dní). Poskytuje odhad, ale len asi 5 % detí sa narodí presne v termíne. Váš poskytovateľ zdravotnej starostlivosti môže upraviť váš termín pôrodu na základe ultrazvukových meraní.",
+        "q2": "Sú moje údaje v bezpečí?",
+        "a2": "Áno! Väčšina vašich tehotenských údajov je uložená lokálne na vašom zariadení pomocou localStorage prehliadača. To znamená, že vaše citlivé zdravotné informácie zostávajú na vašom zariadení a neprenášajú sa na naše servery.",
+        "q3": "Je táto aplikácia náhradou lekárskej rady?",
+        "a3": "Nie. Tehotenská kalkulačka je len na informačné účely. Vždy sa poraďte so svojím poskytovateľom zdravotnej starostlivosti ohľadom lekárskej rady, diagnózy alebo liečby súvisiacej s vaším tehotenstvom.",
+        "q4": "Ako môžem navrhnúť novú funkciu?",
+        "a4": 'Radi počúvame od našich používateľov! Použite kontaktný formulár vyššie a ako predmet vyberte 'Požiadavka na funkciu'. Posudzujeme všetky návrhy a stanovujeme priority funkcií na základe dopytu používateľov.'
+    },
+    "weeks": {
+        "4": {
+            "sizeName": "Zrnko maku",
+            "development": [
+                "Blastocysta sa implantuje do sliznice maternice",
+                "Placenta sa začína tvoriť",
+                "Plodový vak sa začína vyvíjať",
+                "Neurálna rúrka sa začína formovať"
+            ],
+            "changes": [
+                "Môže sa objaviť ľahké škvrnitenie (implantačné krvácanie)",
+                "Môže začať citlivosť prsníkov",
+                "Únava je bežná",
+                "Vynechaná menštruácia"
+            ],
+            "tip": "Začnite užívať prenatálne vitamíny, ak ste tak ešte neurobili. Zamerajte sa na dostatočný príjem kyseliny listovej (400-800 mcg denne)."
+        },
+        "8": {
+            "sizeName": "Malina",
+            "development": [
+                "Tvoria sa rysy tváre (oči, nos, ústa)",
+                "Vyvíjajú sa ruky a nohy",
+                "Srdce bije približne 150-170 úderov za minútu",
+                "Mozog sa rýchlo vyvíja"
+            ],
+            "changes": [
+                "Ranná nevoľnosť sa môže zhoršiť",
+                "Časté močenie",
+                "Časté sú zmeny nálad",
+                "Môže sa objaviť odpor k jedlu alebo túžba po ňom"
+            ],
+            "tip": "Jedzte malé časté jedlá, aby ste pomohli s nevoľnosťou. Zázvor a vitamín B6 môžu pomôcť znížiť rannú nevoľnosť."
+        },
+        "12": {
+            "sizeName": "Limetka",
+            "development": [
+                "Bábätko môže robiť sacie pohyby",
+                "Tvoria sa nechty",
+                "Všetky hlavné orgány sú vytvorené",
+                "Bábätko začína vylučovať moč"
+            ],
+            "changes": [
+                "Nevoľnosť môže začať ustupovať",
+                "Vracia sa viac energie",
+                "Maternica sa dvíha nad lonovou kosť",
+                "Riziko potratu klesá"
+            ],
+            "tip": "Vhodná doba na kontrolu u zubára. Naplánujte si screening prvého trimestra, ak ste tak ešte neurobili."
+        },
+        "16": {
+            "sizeName": "Avokádo",
+            "development": [
+                "Bábätko počuje zvuky",
+                "Kosti tvrdnú",
+                "Oči sa pohybujú",
+                "Obehový systém funguje"
+            ],
+            "changes": [
+                "Môžete začať cítiť pohyby bábätka",
+                "Môže sa objaviť bolesť okrúhleho väzu",
+                "Žiariaca pleť vďaka zvýšenému prietoku krvi",
+                "Upchatý nos je bežný"
+            ],
+            "tip": "Začnite spať na boku pre lepší prietok krvi k bábätku. Použite vankúše na podporu."
+        },
+        "20": {
+            "sizeName": "Banán",
+            "development": [
+                "Bábätko vyvíja chuťové poháriky",
+                "Rozpoznáva váš hlas",
+                "Rastú vlasy na hlave",
+                "Vyvíjajú sa pravidelné vzorce spánku"
+            ],
+            "changes": [
+                "Polovica tehotenstva!",
+                "Bolesti chrbta sa môžu zhoršiť",
+                "Môžu začať kŕče v nohách",
+                "Brucho viditeľne rastie"
+            ],
+            "tip": "Zostaňte hydratovaní a robte jemné ťahanie. Zvyčajne sa v tomto čase vykonáva anatomický ultrazvuk."
+        },
+        "24": {
+            "sizeName": "Kukuričný klas",
+            "development": [
+                "Pľúca bábätka sa vyvíjajú",
+                "Môže reagovať na zvuky",
+                "Tvár je plne vytvorená",
+                "Tvoria sa odtlačky prstov na rukách a nohách"
+            ],
+            "changes": [
+                "Môžu začať Braxtonove kontrakcie",
+                "Môžu sa objaviť strie",
+                "Opuch chodidiel a členkov",
+                "Pálenie záhy sa môže zhoršiť"
+            ],
+            "tip": "Absolvujte glukózový tolerančný test. Sledujte pohyby bábätka - mali by ste cítiť pravidelné kopance."
+        },
+        "28": {
+            "sizeName": "Baklažán",
+            "development": [
+                "Oči bábätka sa môžu otvárať a zatvárať",
+                "Mozog rýchlo rastie",
+                "Môže snívať počas spánku",
+                "Cvičí dýchacie pohyby"
+            ],
+            "changes": [
+                "Dýchavičnosť je bežná",
+                "Problémy so spánkom",
+                "Častejšie návštevy toalety",
+                "Živé sny"
+            ],
+            "tip": "Začnite denne počítať kopance. Ak si všimnete znížené pohyby, kontaktujte svojho poskytovateľa zdravotnej starostlivosti."
+        },
+        "32": {
+            "sizeName": "Kokos",
+            "development": [
+                "Bábätko rýchlo pribúda na váhe",
+                "Cvičí dýchacie pohyby",
+                "Kosti tvrdnú",
+                "Bábätko môže byť v polohe hlavičkou dole"
+            ],
+            "changes": [
+                "Časté močenie sa vracia",
+                "Pálenie záhy sa môže zhoršiť",
+                "Braxtonove kontrakcie sa stávajú výraznejšími",
+                "Ťažké nájsť pohodlnú polohu"
+            ],
+            "tip": "Zabaľte si tašku do pôrodnice. Začnite navštevovať predpôrodné kurzy, ak ste tak ešte neurobili."
+        },
+        "36": {
+            "sizeName": "Hlávkový šalát",
+            "development": [
+                "Pľúca bábätka sú takmer zrelé",
+                "Hlavička sa môže zakliniť v panve",
+                "Pribúda asi štvrť kila týždenne",
+                "Väčšina lanugo (jemných chlpov) zmizla"
+            ],
+            "changes": [
+                "Zvýšený tlak na panvu",
+                "Nastupuje nutkanie hniezdenia",
+                'Môžete cítiť, ako sa bábätko \"znižuje\",
+                "Možné úľavy (jednoduchšie dýchanie)"
+            ],
+            "tip": "Oboznámte sa s príznakmi pôrodu. Dokončite pôrodný plán a navštívte pôrodnicu, ak je to možné."
+        },
+        "40": {
+            "sizeName": "Tekvica",
+            "development": [
+                "Bábätko je plne vyvinuté!",
+                "Priemerná váha: 3,4 kg",
+                "Priemerná dĺžka: 51 cm",
+                "Pripravené na narodenie!"
+            ],
+            "changes": [
+                "Možná strata hlienovej zátky",
+                "Vody sa môžu pretrhnúť",
+                "Pravidelné kontrakcie signalizujú pôrod",
+                "Extrémne nutkanie hniezdenia"
+            ],
+            "tip": "Odpočívajte čo najviac. Kontaktujte svojho poskytovateľa zdravotnej starostlivosti, ak začne pôrod alebo máte akékoľvek obavy."
+        }
+    }
+}

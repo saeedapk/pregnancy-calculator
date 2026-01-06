@@ -1,0 +1,468 @@
+{
+    "app": {
+        "name": "Calcolatore di Gravidanza",
+        "description": "Segui il tuo viaggio di gravidanza con il nostro calcolatore di gravidanza completo"
+    },
+    "nav": {
+        "home": "Home",
+        "calculator": "Calcolatore",
+        "weeklyGuide": "Guida Settimanale",
+        "nutrition": "Nutrizione",
+        "tools": "Strumenti",
+        "forum": "Forum"
+    },
+    "hero": {
+        "title": "Segui il Tuo Viaggio di Gravidanza",
+        "subtitle": "Calcola la tua data presunta del parto, segui i progressi settimanali e ricevi consigli personalizzati per una gravidanza sana",
+        "calculateBtn": "Calcola Data Presunta",
+        "weeklyBtn": "Guida Settimanale"
+    },
+    "quickCalc": {
+        "title": "Calcolatore Rapido di Gravidanza",
+        "subtitle": "Inserisci la data del tuo ultimo ciclo mestruale",
+        "lmpLabel": "Ultimo Ciclo Mestruale",
+        "calculateBtn": "Calcola",
+        "enterDate": "Per favore inserisci la data del tuo ultimo ciclo mestruale",
+        "invalidDate": "Per favore inserisci una data valida"
+    },
+    "results": {
+        "dueDate": "Data Presunta",
+        "currentWeek": "Settimana Attuale",
+        "daysRemaining": "Giorni Rimanenti",
+        "trimester": "Trimestre"
+    },
+    "common": {
+        "week": "Settimana",
+        "weeks": "settimane",
+        "days": "giorni",
+        "day": "Giorno"
+    },
+    "features": {
+        "title": "Funzionalità",
+        "calculator": {
+            "title": "Calcolatore Data Presunta",
+            "desc": "Calcola la tua data presunta del parto in base al tuo ultimo ciclo mestruale"
+        },
+        "weeklyGuide": {
+            "title": "Guida Settimanale",
+            "desc": "Segui lo sviluppo del tuo bambino settimana per settimana con informazioni dettagliate"
+        },
+        "nutrition": {
+            "title": "Consigli Nutrizionali",
+            "desc": "Ricevi consigli nutrizionali personalizzati per ogni trimestre"
+        },
+        "tools": {
+            "title": "Strumenti di Gravidanza",
+            "desc": "Timer per le contrazioni, contatore di calcetti, tracciatore del peso e altro"
+        },
+        "forum": {
+            "title": "Forum della Community",
+            "desc": "Connettiti con altre mamme e condividi le tue esperienze"
+        },
+        "multilang": {
+            "title": "Multilingue",
+            "desc": "Disponibile in 38 lingue per madri in tutto il mondo"
+        }
+    },
+    "trimester": {
+        "title": "Stadi della Gravidanza",
+        "first": "Primo Trimestre",
+        "second": "Secondo Trimestre",
+        "third": "Terzo Trimestre",
+        "firstDesc": "Gli organi principali del tuo bambino iniziano a formarsi. Potresti provare nausea mattutina e affaticamento.",
+        "secondDesc": "Il tuo bambino cresce rapidamente e potresti sentire i primi movimenti. I livelli di energia spesso migliorano.",
+        "thirdDesc": "Il tuo bambino si prepara alla nascita. Potresti provare più disagio man mano che si avvicina la data presunta."
+    },
+    "download": {
+        "title": "Scarica l'App Mobile",
+        "subtitle": "Segui la tua gravidanza ovunque con la nostra app mobile",
+        "downloadOn": "Scarica su",
+        "getItOn": "Disponibile su"
+    },
+    "footer": {
+        "description": "Il tuo compagno fidato durante tutto il tuo viaggio di gravidanza.",
+        "quickLinks": "Link Rapidi",
+        "community": "Community",
+        "legal": "Legale",
+        "blog": "Blog",
+        "faq": "Domande Frequenti",
+        "privacy": "Informativa sulla Privacy",
+        "terms": "Termini di Servizio",
+        "contact": "Contattaci",
+        "rights": "Tutti i diritti riservati."
+    },
+    "calculator": {
+        "title": "Calcolatore di Gravidanza",
+        "subtitle": "Calcola la tua data presunta del parto e segui la tua gravidanza",
+        "lmpMethod": "Ultimo Ciclo Mestruale",
+        "conceptionMethod": "Data del Concepimento",
+        "ivfMethod": "Data del Transfer FIV",
+        "ultrasoundMethod": "Data dell'Ecografia",
+        "cycleLength": "Durata del Ciclo (giorni)",
+        "selectMethod": "Seleziona il metodo di calcolo",
+        "results": "I Tuoi Risultati",
+        "conception": "Data del Concepimento",
+        "firstTrimesterEnd": "Fine del Primo Trimestre",
+        "secondTrimesterEnd": "Fine del Secondo Trimestre",
+        "weekByWeek": "Progresso Settimana per Settimana"
+    },
+    "weeklyGuide": {
+        "title": "Guida Settimanale della Gravidanza",
+        "subtitle": "Scopri lo sviluppo del tuo bambino ogni settimana",
+        "babySize": "Dimensione del Bambino",
+        "babyDevelopment": "Sviluppo del Bambino",
+        "motherChanges": "Cambiamenti nel Tuo Corpo",
+        "tips": "Consigli per Questa Settimana",
+        "selectWeek": "Seleziona Settimana"
+    },
+    "nutrition": {
+        "title": "Nutrizione in Gravidanza",
+        "subtitle": "Guida all'alimentazione sana in gravidanza",
+        "recommended": "Alimenti Consigliati",
+        "avoid": "Alimenti da Evitare",
+        "supplements": "Integratori",
+        "mealPlan": "Pianificazione dei Pasti",
+        "hydration": "Rimani Idratata"
+    },
+    "tools": {
+        "title": "Strumenti di Gravidanza",
+        "subtitle": "Strumenti utili per il tuo viaggio di gravidanza",
+        "contractionTimer": "Timer per Contrazioni",
+        "kickCounter": "Contatore di Calcetti",
+        "weightTracker": "Tracciatore del Peso",
+        "appointmentTracker": "Tracciatore Appuntamenti",
+        "babyNames": "Nomi per Bambini",
+        "hospitalBag": "Lista Borsa Ospedale"
+    },
+    "forum": {
+        "title": "Forum della Community",
+        "subtitle": "Connettiti con altre future mamme",
+        "categories": "Categorie",
+        "recentPosts": "Post Recenti",
+        "newPost": "Nuovo Post",
+        "replies": "risposte",
+        "views": "visualizzazioni",
+        "login": "Accedi",
+        "register": "Registrati",
+        "postTitle": "Titolo del Post",
+        "postContent": "Scrivi il tuo messaggio...",
+        "submit": "Invia",
+        "cancel": "Annulla",
+        "allCategories": "Tutte le Categorie",
+        "firstTrimester": "Primo Trimestre",
+        "secondTrimester": "Secondo Trimestre",
+        "thirdTrimester": "Terzo Trimestre",
+        "laborDelivery": "Travaglio e Parto",
+        "babyNames": "Nomi per Bambini",
+        "nutrition": "Nutrizione e Salute",
+        "relationships": "Relazioni",
+        "workLife": "Lavoro e Carriera",
+        "general": "Discussione Generale"
+    },
+    "privacy": {
+        "subtitle": "Come proteggiamo e gestiamo le tue informazioni",
+        "lastUpdated": "Ultimo Aggiornamento: Dicembre 2025",
+        "intro": "Al Calcolatore di Gravidanza, prendiamo sul serio la tua privacy. Questa Informativa sulla Privacy spiega come raccogliamo, utilizziamo e proteggiamo le tue informazioni personali quando utilizzi il nostro sito web e i nostri servizi.",
+        "infoCollect": "Informazioni che Raccogliamo",
+        "personalInfo": "Informazioni Personali",
+        "personalInfoDesc": "Potremmo raccogliere le seguenti informazioni quando utilizzi i nostri servizi:",
+        "info1": "Date relative alla gravidanza (ultimo ciclo mestruale, data presunta)",
+        "info2": "Dati di monitoraggio della salute (peso, conteggio calcetti, contrazioni)",
+        "info3": "Preferenze linguistiche",
+        "info4": "Post e commenti del forum (se si utilizzano le funzionalità della community)",
+        "autoInfo": "Informazioni Raccolte Automaticamente",
+        "auto1": "Tipo e versione del browser",
+        "auto2": "Informazioni sul dispositivo",
+        "auto3": "Indirizzo IP",
+        "auto4": "Pagine visitate e tempo trascorso",
+        "howUse": "Come Utilizziamo le Tue Informazioni",
+        "useDesc": "Utilizziamo le informazioni che raccogliamo per:",
+        "use1": "Fornire e migliorare i nostri servizi di monitoraggio della gravidanza",
+        "use2": "Personalizzare la tua esperienza in base alla fase della gravidanza",
+        "use3": "Salvare le tue preferenze e i progressi localmente sul tuo dispositivo",
+        "use4": "Analizzare i modelli di utilizzo per migliorare il nostro sito web",
+        "use5": "Rispondere alle tue domande e richieste di supporto",
+        "dataStorage": "Archiviazione dei Dati",
+        "localStorage": "Archiviazione Locale",
+        "localStorageDesc": "La maggior parte dei tuoi dati sulla gravidanza viene archiviata localmente sul tuo dispositivo utilizzando localStorage del browser. Ciò significa che le tue informazioni sensibili sulla salute rimangono sul tuo dispositivo e non vengono trasmesse ai nostri server.",
+        "security": "Sicurezza dei Dati",
+        "securityDesc": "Implementiamo misure di sicurezza appropriate per proteggere le tue informazioni, tra cui:",
+        "security1": "Crittografia SSL per tutta la trasmissione dei dati",
+        "security2": "Audit di sicurezza regolari",
+        "security3": "Accesso limitato ai dati personali",
+        "security4": "Pratiche sicure di archiviazione dei dati",
+        "cookies": "Cookie",
+        "cookiesDesc": "Utilizziamo cookie e tecnologie simili per:",
+        "cookie1": "Ricordare la tua preferenza linguistica",
+        "cookie2": "Mantenerti connessa (se applicabile)",
+        "cookie3": "Analizzare il traffico del sito web",
+        "rights": "I Tuoi Diritti",
+        "rightsDesc": "Hai il diritto di:",
+        "right1": "Accedere ai tuoi dati personali",
+        "right2": "Eliminare i tuoi dati (cancellare l'archiviazione del browser)",
+        "right3": "Disattivare il tracciamento analitico",
+        "right4": "Richiedere informazioni sui dati che conserviamo",
+        "children": "Privacy dei Bambini",
+        "childrenDesc": "I nostri servizi sono destinati agli adulti. Non raccogliamo intenzionalmente informazioni da bambini di età inferiore a 13 anni.",
+        "changes": "Modifiche a Questa Informativa",
+        "changesDesc": "Potremmo aggiornare questa Informativa sulla Privacy di tanto in tanto. Ti informeremo di eventuali modifiche pubblicando la nuova informativa su questa pagina e aggiornando la data di \"Ultimo Aggiornamento\".",
+        "contact": "Contattaci",
+        "contactDesc": "Se hai domande su questa Informativa sulla Privacy, contattaci a:",
+        "contactPage": "Oppure visita la nostra"
+    },
+    "terms": {
+        "subtitle": "Si prega di leggere attentamente questi termini prima di utilizzare i nostri servizi",
+        "lastUpdated": "Ultimo Aggiornamento: Dicembre 2025",
+        "intro": "Benvenuta al Calcolatore di Gravidanza. Accedendo o utilizzando il nostro sito web e i nostri servizi, accetti di essere vincolata da questi Termini di Servizio. Se non accetti questi termini, ti preghiamo di non utilizzare i nostri servizi.",
+        "medicalDisclaimer": "Esclusione di Responsabilità Medica",
+        "medicalDisclaimerDesc": "Le informazioni fornite dal Calcolatore di Gravidanza sono solo a scopo informativo generale e non intendono sostituire consulenza, diagnosi o trattamento medico professionale. Consulta sempre il tuo medico o altro professionista sanitario qualificato per qualsiasi domanda tu possa avere riguardo a una condizione medica.",
+        "acceptance": "Accettazione dei Termini",
+        "acceptanceDesc": "Utilizzando i nostri servizi, confermi di:",
+        "accept1": "Avere almeno 18 anni o utilizzare il servizio sotto la supervisione dei genitori",
+        "accept2": "Aver letto e compreso questi Termini di Servizio",
+        "accept3": "Accettare di essere vincolata da questi termini e dalla nostra Informativa sulla Privacy",
+        "accept4": "Utilizzare il servizio solo per scopi legali",
+        "useOfService": "Uso del Servizio",
+        "permitted": "Uso Consentito",
+        "permittedDesc": "Puoi utilizzare i nostri servizi per:",
+        "perm1": "Calcolare e monitorare i progressi della tua gravidanza",
+        "perm2": "Accedere a contenuti educativi sulla gravidanza",
+        "perm3": "Utilizzare strumenti per la gravidanza (contatore di calcetti, timer per contrazioni, ecc.)",
+        "perm4": "Partecipare ai forum della community (soggetto alle linee guida della community)",
+        "prohibited": "Uso Proibito",
+        "prohibitedDesc": "Non puoi:",
+        "prohib1": "Utilizzare il servizio per scopi illegali",
+        "prohib2": "Pubblicare contenuti dannosi, offensivi o inappropriati",
+        "prohib3": "Tentare di ottenere accesso non autorizzato ai nostri sistemi",
+        "prohib4": "Interferire o interrompere il servizio",
+        "prohib5": "Copiare, modificare o distribuire i nostri contenuti senza autorizzazione",
+        "prohib6": "Utilizzare sistemi automatizzati per accedere al servizio",
+        "accuracy": "Accuratezza delle Informazioni",
+        "accuracyDesc": "Sebbene ci sforziamo di fornire calcoli e informazioni accurate sulla gravidanza:",
+        "acc1": "I calcoli della data presunta sono stime basate sulla durata standard della gravidanza (40 settimane)",
+        "acc2": "Ogni gravidanza è unica e può variare rispetto ai nostri calcoli",
+        "acc3": "Le informazioni mediche fornite sono solo a scopo educativo",
+        "acc4": "Conferma sempre date e informazioni importanti con il tuo professionista sanitario",
+        "community": "Linee Guida della Community",
+        "communityDesc": "Quando utilizzi il nostro forum e le funzionalità della community:",
+        "comm1": "Sii rispettosa e solidale con gli altri utenti",
+        "comm2": "Non fornire consigli medici - incoraggia a cercare aiuto professionale",
+        "comm3": "Non condividere informazioni personali di altri",
+        "comm4": "Segnala contenuti inappropriati ai moderatori",
+        "comm5": "Non inviare spam o contenuti promozionali",
+        "intellectual": "Proprietà Intellettuale",
+        "intellectualDesc": "Tutti i contenuti del Calcolatore di Gravidanza, inclusi ma non limitati a testo, grafica, loghi, icone, immagini e software, sono di proprietà del Calcolatore di Gravidanza e sono protetti dalle leggi sulla proprietà intellettuale.",
+        "liability": "Limitazione di Responsabilità",
+        "liabilityDesc": "Nella misura massima consentita dalla legge, il Calcolatore di Gravidanza non sarà responsabile per:",
+        "liab1": "Eventuali danni indiretti, incidentali o consequenziali",
+        "liab2": "Errori o imprecisioni nei calcoli o nei contenuti",
+        "liab3": "Decisioni prese sulla base delle informazioni del nostro servizio",
+        "liab4": "Interruzioni del servizio o problemi tecnici",
+        "liab5": "Perdita di dati archiviati localmente sul tuo dispositivo",
+        "changes": "Modifiche ai Termini",
+        "changesDesc": "Ci riserviamo il diritto di modificare questi Termini di Servizio in qualsiasi momento. Le modifiche saranno efficaci immediatamente dopo la pubblicazione sul sito web. Il tuo uso continuato del servizio dopo eventuali modifiche costituisce accettazione dei nuovi termini.",
+        "governing": "Legge Applicabile",
+        "governingDesc": "Questi Termini di Servizio saranno regolati e interpretati in conformità con le leggi applicabili, senza riguardo ai principi sui conflitti di legge.",
+        "contact": "Contattaci",
+        "contactDesc": "Se hai domande su questi Termini di Servizio, contattaci:",
+        "contactPage": "Oppure visita la nostra"
+    },
+    "contact": {
+        "subtitle": "Ci piacerebbe sentirti. Mettiti in contatto con noi!",
+        "getInTouch": "Mettiti in Contatto",
+        "description": "Hai domande, feedback o suggerimenti? Siamo qui per aiutarti! Compila il modulo o contattaci direttamente attraverso i canali qui sotto.",
+        "email": "Email",
+        "responseTime": "Tempo di Risposta",
+        "responseTimeDesc": "Di solito rispondiamo entro 24-48 ore",
+        "community": "Community",
+        "communityDesc": "Unisciti al nostro forum della community per connetterti con altre mamme",
+        "sendMessage": "Inviaci un Messaggio",
+        "name": "Il Tuo Nome",
+        "emailLabel": "Indirizzo Email",
+        "subject": "Oggetto",
+        "selectSubject": "Seleziona un oggetto",
+        "generalInquiry": "Richiesta Generale",
+        "feedback": "Feedback",
+        "bugReport": "Segnalazione Bug",
+        "featureRequest": "Richiesta Funzionalità",
+        "partnership": "Partnership",
+        "other": "Altro",
+        "message": "Il Tuo Messaggio",
+        "messagePlaceholder": "Dicci come possiamo aiutarti...",
+        "send": "Invia Messaggio",
+        "thankYou": "Grazie!",
+        "thankYouDesc": "Il tuo messaggio è stato inviato con successo. Ti risponderemo presto!"
+    },
+    "faq": {
+        "q1": "Quanto è accurato il calcolatore della data presunta?",
+        "a1": "Il nostro calcolatore utilizza la regola standard di Naegele (UMP + 280 giorni). Fornisce una stima, ma solo circa il 5% dei bambini nasce esattamente nella data presunta. Il tuo professionista sanitario potrebbe adeguare la tua data presunta in base alle misurazioni ecografiche.",
+        "q2": "I miei dati sono sicuri?",
+        "a2": "Sì! La maggior parte dei tuoi dati sulla gravidanza viene archiviata localmente sul tuo dispositivo utilizzando localStorage del browser. Ciò significa che le tue informazioni sensibili sulla salute rimangono sul tuo dispositivo e non vengono trasmesse ai nostri server.",
+        "q3": "Questa app sostituisce il consiglio medico?",
+        "a3": "No. Il Calcolatore di Gravidanza è solo a scopo informativo. Consulta sempre il tuo professionista sanitario per consulenza medica, diagnosi o trattamento relativo alla tua gravidanza.",
+        "q4": "Come posso suggerire una nuova funzionalità?",
+        "a4": "Ci piace sentire i nostri utenti! Usa il modulo di contatto sopra e seleziona \"Richiesta Funzionalità\" come oggetto. Esaminiamo tutti i suggerimenti e diamo priorità alle funzionalità in base alla domanda degli utenti."
+    },
+    "weeks": {
+        "4": {
+            "sizeName": "Seme di papavero",
+            "development": [
+                "La blastocisti si impianta nel rivestimento uterino",
+                "La placenta inizia a formarsi",
+                "Il sacco amniotico inizia a svilupparsi",
+                "Il tubo neurale inizia a formarsi"
+            ],
+            "changes": [
+                "Può verificarsi spotting leggero (sanguinamento da impianto)",
+                "La sensibilità al seno può iniziare",
+                "La stanchezza è comune",
+                "Ciclo mancato"
+            ],
+            "tip": "Inizia a prendere vitamine prenatali se non l'hai già fatto. Concentrati sull'ottenere abbastanza acido folico (400-800 mcg al giorno)."
+        },
+        "8": {
+            "sizeName": "Lampone",
+            "development": [
+                "I tratti del viso si stanno formando (occhi, naso, bocca)",
+                "Braccia e gambe si stanno sviluppando",
+                "Il cuore batte a circa 150-170 bpm",
+                "Il cervello sta crescendo rapidamente"
+            ],
+            "changes": [
+                "La nausea mattutina può intensificarsi",
+                "Minzione frequente",
+                "Gli sbalzi d'umore sono comuni",
+                "Le avversioni o le voglie alimentari possono iniziare"
+            ],
+            "tip": "Mangia pasti piccoli e frequenti per aiutare con la nausea. Lo zenzero e la vitamina B6 possono aiutare ad alleviare la nausea mattutina."
+        },
+        "12": {
+            "sizeName": "Lime",
+            "development": [
+                "Il bambino può fare movimenti di suzione",
+                "Le unghie si stanno formando",
+                "Tutti gli organi principali si sono formati",
+                "Il bambino inizia a produrre urina"
+            ],
+            "changes": [
+                "La nausea può iniziare a diminuire",
+                "Ritorna più energia",
+                "L'utero si alza sopra l'osso pubico",
+                "Il rischio di aborto spontaneo diminuisce"
+            ],
+            "tip": "Buon momento per un controllo dentale. Pianifica lo screening del primo trimestre se non l'hai già fatto."
+        },
+        "16": {
+            "sizeName": "Avocado",
+            "development": [
+                "Il bambino può sentire i suoni",
+                "Le ossa si stanno indurendo",
+                "Gli occhi si stanno muovendo",
+                "Il sistema circolatorio sta funzionando"
+            ],
+            "changes": [
+                "Potresti iniziare a sentire i movimenti del bambino",
+                "Può verificarsi dolore al legamento rotondo",
+                "Luminosità della gravidanza dall'aumento del flusso sanguigno",
+                "La congestione nasale è comune"
+            ],
+            "tip": "Inizia a dormire sul fianco per migliorare il flusso sanguigno al bambino. Usa cuscini per il supporto."
+        },
+        "20": {
+            "sizeName": "Banana",
+            "development": [
+                "Il bambino sta sviluppando le papille gustative",
+                "Può riconoscere la tua voce",
+                "I capelli crescono sulla testa",
+                "Si stanno sviluppando modelli di sonno regolari"
+            ],
+            "changes": [
+                "A metà della gravidanza!",
+                "I dolori alla schiena possono aumentare",
+                "Possono iniziare crampi alle gambe",
+                "La pancia sta crescendo notevolmente"
+            ],
+            "tip": "Rimani idratata e fai esercizi di stretching delicati. Questo è di solito quando viene eseguita l'ecografia anatomica."
+        },
+        "24": {
+            "sizeName": "Pannocchia",
+            "development": [
+                "I polmoni del bambino si stanno sviluppando",
+                "Può rispondere ai suoni",
+                "Il viso è completamente formato",
+                "Le impronte dei piedi e delle dita si stanno formando"
+            ],
+            "changes": [
+                "Le contrazioni di Braxton Hicks possono iniziare",
+                "Possono apparire smagliature",
+                "Gonfiore a piedi e caviglie",
+                "Il bruciore di stomaco può aumentare"
+            ],
+            "tip": "Fai il test di tolleranza al glucosio. Monitora i movimenti del bambino - dovresti sentire calci regolari ora."
+        },
+        "28": {
+            "sizeName": "Melanzana",
+            "development": [
+                "Gli occhi del bambino possono aprirsi e chiudersi",
+                "Il cervello sta crescendo rapidamente",
+                "Può sognare durante il sonno",
+                "Pratica movimenti respiratori"
+            ],
+            "changes": [
+                "La mancanza di respiro è comune",
+                "Difficoltà a dormire",
+                "Frequenti viaggi in bagno",
+                "Sogni vividi"
+            ],
+            "tip": "Inizia a contare i calci quotidianamente. Se noti una diminuzione del movimento, contatta il tuo medico."
+        },
+        "32": {
+            "sizeName": "Cocco",
+            "development": [
+                "Il bambino sta aumentando di peso rapidamente",
+                "Pratica movimenti respiratori",
+                "Le ossa si stanno indurendo",
+                "Il bambino potrebbe essere in posizione cefalica"
+            ],
+            "changes": [
+                "La minzione frequente ritorna",
+                "Il bruciore di stomaco può peggiorare",
+                "Le Braxton Hicks diventano più evidenti",
+                "Difficoltà a trovare una posizione comoda"
+            ],
+            "tip": "Prepara la borsa per l'ospedale. Inizia a frequentare i corsi di preparazione al parto se non l'hai già fatto."
+        },
+        "36": {
+            "sizeName": "Lattuga romana",
+            "development": [
+                "I polmoni del bambino sono quasi maturi",
+                "La testa può scendere nel bacino",
+                "Aumenta di circa mezzo chilo a settimana",
+                "La maggior parte della lanugine è caduta"
+            ],
+            "changes": [
+                "Aumento della pressione pelvica",
+                "L'istinto di nidificazione si attiva",
+                "Potresti sentire il bambino scendere",
+                "Possibile alleggerimento (respirazione più facile)"
+            ],
+            "tip": "Conosci i segni del travaglio. Finalizza il tuo piano di nascita e visita l'ospedale se possibile."
+        },
+        "40": {
+            "sizeName": "Zucca",
+            "development": [
+                "Il bambino è a termine!",
+                "Peso medio: 3,4 kg",
+                "Lunghezza media: 51 cm",
+                "Pronto per nascere!"
+            ],
+            "changes": [
+                "Possibile perdita del tappo mucoso",
+                "Le acque possono rompersi",
+                "Le contrazioni regolari segnalano il travaglio",
+                "Forte impulso di nidificazione"
+            ],
+            "tip": "Riposa il più possibile. Contatta il tuo medico quando inizia il travaglio o se hai preoccupazioni."
+        }
+    }
+}

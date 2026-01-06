@@ -1,0 +1,468 @@
+{
+    "app": {
+        "name": "Nėštumo skaičiuoklė",
+        "description": "Stebėkite savo nėštumo kelionę su mūsų išsamia nėštumo skaičiuokle"
+    },
+    "nav": {
+        "home": "Pagrindinis",
+        "calculator": "Skaičiuoklė",
+        "weeklyGuide": "Savaitinis vadovas",
+        "nutrition": "Mityba",
+        "tools": "Įrankiai",
+        "forum": "Forumas"
+    },
+    "hero": {
+        "title": "Stebėkite savo nėštumo kelionę",
+        "subtitle": "Apskaičiuokite gimdymo datą, stebėkite savaitinę pažangą ir gaukite pritaikytus patarimus sveikam nėštumui",
+        "calculateBtn": "Apskaičiuoti gimdymo datą",
+        "weeklyBtn": "Savaitinis vadovas"
+    },
+    "quickCalc": {
+        "title": "Greita nėštumo skaičiuoklė",
+        "subtitle": "Įveskite paskutinių mėnesinių datą",
+        "lmpLabel": "Paskutinės mėnesinės",
+        "calculateBtn": "Apskaičiuoti",
+        "enterDate": "Prašome įvesti paskutinių mėnesinių datą",
+        "invalidDate": "Prašome įvesti tinkamą datą"
+    },
+    "results": {
+        "dueDate": "Gimdymo data",
+        "currentWeek": "Dabartinė savaitė",
+        "daysRemaining": "Likusios dienos",
+        "trimester": "Trimestras"
+    },
+    "common": {
+        "week": "Savaitė",
+        "weeks": "savaičių",
+        "days": "dienų",
+        "day": "Diena"
+    },
+    "features": {
+        "title": "Funkcijos",
+        "calculator": {
+            "title": "Gimdymo datos skaičiuoklė",
+            "desc": "Apskaičiuokite tikėtiną gimdymo datą pagal paskutines mėnesines"
+        },
+        "weeklyGuide": {
+            "title": "Savaitinis vadovas",
+            "desc": "Stebėkite savo kūdikio raidą savaitė po savaitės su išsamia informacija"
+        },
+        "nutrition": {
+            "title": "Mitybos patarimai",
+            "desc": "Gaukite pritaikytus mitybos patarimus kiekvienam trimestrui"
+        },
+        "tools": {
+            "title": "Nėštumo įrankiai",
+            "desc": "Kontrakcijų laikmatis, spyrių skaitiklis, svorio stebėjimas ir daugiau"
+        },
+        "forum": {
+            "title": "Bendruomenės forumas",
+            "desc": "Bendraujate su kitomis mamomis ir dalinkitės savo patirtimi"
+        },
+        "multilang": {
+            "title": "Daugiakalbis",
+            "desc": "Prieinamas 38 kalbomis mamoms visame pasaulyje"
+        }
+    },
+    "trimester": {
+        "title": "Nėštumo etapai",
+        "first": "Pirmas trimestras",
+        "second": "Antras trimestras",
+        "third": "Trečias trimestras",
+        "firstDesc": "Jūsų kūdikio pagrindiniai organai pradeda formuotis. Galite patirti rytinį pykinimą ir nuovargį.",
+        "secondDesc": "Jūsų kūdikis sparčiai auga ir galite pajusti pirmuosius judesius. Energijos lygis dažnai pagerėja.",
+        "thirdDesc": "Jūsų kūdikis ruošiasi gimti. Galite jausti daugiau diskomforto, artėjant gimdymo datai."
+    },
+    "download": {
+        "title": "Atsisiųskite mobilią programą",
+        "subtitle": "Stebėkite savo nėštumą kelyje su mūsų mobilia programėle",
+        "downloadOn": "Atsisiųskite iš",
+        "getItOn": "Atsisiųskite iš"
+    },
+    "footer": {
+        "description": "Jūsų patikimas palydovas visą nėštumo kelionę.",
+        "quickLinks": "Greitos nuorodos",
+        "community": "Bendruomenė",
+        "legal": "Teisinė informacija",
+        "blog": "Tinklaraštis",
+        "faq": "DUK",
+        "privacy": "Privatumo politika",
+        "terms": "Naudojimo sąlygos",
+        "contact": "Susisiekite su mumis",
+        "rights": "Visos teisės saugomos."
+    },
+    "calculator": {
+        "title": "Nėštumo skaičiuoklė",
+        "subtitle": "Apskaičiuokite gimdymo datą ir stebėkite savo nėštumą",
+        "lmpMethod": "Paskutinės mėnesinės",
+        "conceptionMethod": "Prasidėjimo data",
+        "ivfMethod": "IVF perkėlimo data",
+        "ultrasoundMethod": "Ultragarso data",
+        "cycleLength": "Ciklo trukmė (dienos)",
+        "selectMethod": "Pasirinkite skaičiavimo metodą",
+        "results": "Jūsų rezultatai",
+        "conception": "Prasidėjimo data",
+        "firstTrimesterEnd": "Pirmo trimestro pabaiga",
+        "secondTrimesterEnd": "Antro trimestro pabaiga",
+        "weekByWeek": "Savaitinė pažanga"
+    },
+    "weeklyGuide": {
+        "title": "Savaitinis nėštumo vadovas",
+        "subtitle": "Sužinokite apie savo kūdikio raidą kiekvieną savaitę",
+        "babySize": "Kūdikio dydis",
+        "babyDevelopment": "Kūdikio raida",
+        "motherChanges": "Pokyčiai jūsų kūne",
+        "tips": "Šios savaitės patarimai",
+        "selectWeek": "Pasirinkite savaitę"
+    },
+    "nutrition": {
+        "title": "Mityba nėštumo metu",
+        "subtitle": "Sveikos mitybos vadovas nėštumo metu",
+        "recommended": "Rekomenduojami maisto produktai",
+        "avoid": "Maisto produktai, kurių reikia vengti",
+        "supplements": "Papildai",
+        "mealPlan": "Patiekalų planavimas",
+        "hydration": "Būkite gerai hidratuoti"
+    },
+    "tools": {
+        "title": "Nėštumo įrankiai",
+        "subtitle": "Naudingi įrankiai jūsų nėštumo kelionei",
+        "contractionTimer": "Kontrakcijų laikmatis",
+        "kickCounter": "Spyrių skaitiklis",
+        "weightTracker": "Svorio stebėjimas",
+        "appointmentTracker": "Vizitų stebėjimas",
+        "babyNames": "Kūdikių vardai",
+        "hospitalBag": "Ligoninės krepšio sąrašas"
+    },
+    "forum": {
+        "title": "Bendruomenės forumas",
+        "subtitle": "Bendraujate su kitomis laukiančiomis mamomis",
+        "categories": "Kategorijos",
+        "recentPosts": "Naujausi įrašai",
+        "newPost": "Naujas įrašas",
+        "replies": "atsakymai",
+        "views": "peržiūros",
+        "login": "Prisijungti",
+        "register": "Registruotis",
+        "postTitle": "Įrašo pavadinimas",
+        "postContent": "Parašykite savo žinutę...",
+        "submit": "Pateikti",
+        "cancel": "Atšaukti",
+        "allCategories": "Visos kategorijos",
+        "firstTrimester": "Pirmas trimestras",
+        "secondTrimester": "Antras trimestras",
+        "thirdTrimester": "Trečias trimestras",
+        "laborDelivery": "Gimdymas",
+        "babyNames": "Kūdikių vardai",
+        "nutrition": "Mityba ir sveikata",
+        "relationships": "Santykiai",
+        "workLife": "Darbas ir karjera",
+        "general": "Bendra diskusija"
+    },
+    "privacy": {
+        "subtitle": "Kaip mes saugome ir tvarkome jūsų informaciją",
+        "lastUpdated": "Paskutinį kartą atnaujinta: 2025 m. gruodis",
+        "intro": "Nėštumo skaičiuoklėje mes rimtai žiūrime į jūsų privatumą. Ši Privatumo politika paaiškina, kaip mes renkame, naudojame ir saugome jūsų asmens duomenis, kai naudojatės mūsų svetaine ir paslaugomis.",
+        "infoCollect": "Informacija, kurią renkame",
+        "personalInfo": "Asmeninė informacija",
+        "personalInfoDesc": "Kai naudojatės mūsų paslaugomis, galime rinkti šią informaciją:",
+        "info1": "Su nėštumu susijusios datos (paskutinės mėnesinės, gimdymo data)",
+        "info2": "Sveikatos stebėjimo duomenys (svoris, spyrių skaičiavimas, kontrakcijos)",
+        "info3": "Kalbos nuostatos",
+        "info4": "Forumo įrašai ir komentarai (jei naudojate bendruomenės funkcijas)",
+        "autoInfo": "Automatiškai renkama informacija",
+        "auto1": "Naršyklės tipas ir versija",
+        "auto2": "Įrenginio informacija",
+        "auto3": "IP adresas",
+        "auto4": "Aplankyti puslapiai ir praleistas laikas",
+        "howUse": "Kaip naudojame jūsų informaciją",
+        "useDesc": "Surinktą informaciją naudojame:",
+        "use1": "Teikti ir tobulinti mūsų nėštumo stebėjimo paslaugas",
+        "use2": "Pritaikyti jūsų patirtį pagal nėštumo etapą",
+        "use3": "Saugoti jūsų nuostatas ir pažangą vietoje jūsų įrenginyje",
+        "use4": "Analizuoti naudojimo modelius, kad pagerintume mūsų svetainę",
+        "use5": "Atsakyti į jūsų užklausas ir palaikymo prašymus",
+        "dataStorage": "Duomenų saugojimas",
+        "localStorage": "Vietinis saugojimas",
+        "localStorageDesc": "Dauguma jūsų nėštumo duomenų saugoma vietoje jūsų įrenginyje naudojant naršyklės localStorage. Tai reiškia, kad jūsų jautrūs sveikatos duomenys lieka jūsų įrenginyje ir nėra perduodami mūsų serveriams.",
+        "security": "Duomenų saugumas",
+        "securityDesc": "Įgyvendiname atitinkamas saugumo priemones jūsų informacijos apsaugai, įskaitant:",
+        "security1": "SSL šifravimą visiems duomenų perdavimams",
+        "security2": "Reguliarius saugumo patikrinimus",
+        "security3": "Ribotą prieigą prie asmens duomenų",
+        "security4": "Saugias duomenų saugojimo praktikas",
+        "cookies": "Slapukai",
+        "cookiesDesc": "Naudojame slapukus ir panašias technologijas:",
+        "cookie1": "Įsiminti jūsų kalbos nuostatą",
+        "cookie2": "Palaikyti jūsų prisijungimą (jei taikoma)",
+        "cookie3": "Analizuoti svetainės srautą",
+        "rights": "Jūsų teisės",
+        "rightsDesc": "Jūs turite teisę:",
+        "right1": "Prieiti prie savo asmens duomenų",
+        "right2": "Ištrinti savo duomenis (išvalyti naršyklės saugyklą)",
+        "right3": "Atsisakyti analitikos stebėjimo",
+        "right4": "Prašyti informacijos apie saugomus duomenis",
+        "children": "Vaikų privatumas",
+        "childrenDesc": "Mūsų paslaugos skirtos suaugusiems. Mes sąmoningai nerenkame informacijos iš vaikų, jaunesnių nei 13 metų.",
+        "changes": "Šios politikos pakeitimai",
+        "changesDesc": "Kartais galime atnaujinti šią Privatumo politiką. Apie visus pakeitimus informuosime paskelbdami naują politiką šiame puslapyje ir atnaujindami 'Paskutinį kartą atnaujinta' datą.",
+        "contact": "Susisiekite su mumis",
+        "contactDesc": "Jei turite klausimų dėl šios Privatumo politikos, prašome susisiekti:",
+        "contactPage": "Arba aplankykite mūsų"
+    },
+    "terms": {
+        "subtitle": "Prašome atidžiai perskaityti šias sąlygas prieš naudojantis mūsų paslaugomis",
+        "lastUpdated": "Paskutinį kartą atnaujinta: 2025 m. gruodis",
+        "intro": "Sveiki atvykę į Nėštumo skaičiuoklę. Prisijungdami ar naudodamiesi mūsų svetaine ir paslaugomis, sutinkate laikytis šių Naudojimo sąlygų. Jei nesutinkate su šiomis sąlygomis, prašome nenaudoti mūsų paslaugų.",
+        "medicalDisclaimer": "Medicininė atsakomybės atsisakymo išlyga",
+        "medicalDisclaimerDesc": "Nėštumo skaičiuoklės teikiama informacija skirta tik bendriems informaciniams tikslams ir nėra skirta pakeisti profesionalių medicininių patarimų, diagnozės ar gydymo. Visada kreipkitės į savo gydytoją ar kitą kvalifikuotą sveikatos priežiūros specialistą dėl bet kokių klausimų, susijusių su medicinine būkle.",
+        "acceptance": "Sąlygų priėmimas",
+        "acceptanceDesc": "Naudodamiesi mūsų paslaugomis, patvirtinate, kad:",
+        "accept1": "Jums yra bent 18 metų arba naudojatės paslauga tėvų priežiūroje",
+        "accept2": "Perskaitėte ir supratote šias Naudojimo sąlygas",
+        "accept3": "Sutinkate laikytis šių sąlygų ir mūsų Privatumo politikos",
+        "accept4": "Naudositės paslauga tik teisėtiems tikslams",
+        "useOfService": "Paslaugos naudojimas",
+        "permitted": "Leidžiamas naudojimas",
+        "permittedDesc": "Galite naudoti mūsų paslaugas:",
+        "perm1": "Skaičiuoti ir stebėti nėštumo pažangą",
+        "perm2": "Prieiti prie mokomojo turinio apie nėštumą",
+        "perm3": "Naudoti nėštumo įrankius (spyrių skaitiklį, kontrakcijų laikmatį ir kt.)",
+        "perm4": "Dalyvauti bendruomenės forumuose (laikantis bendruomenės gairių)",
+        "prohibited": "Draudžiamas naudojimas",
+        "prohibitedDesc": "Jūs negalite:",
+        "prohib1": "Naudoti paslaugos neteisėtiems tikslams",
+        "prohib2": "Skelbti žalingą, įžeidžiantį ar netinkamą turinį",
+        "prohib3": "Bandyti gauti neteisėtą prieigą prie mūsų sistemų",
+        "prohib4": "Trukdyti ar sutrikdyti paslaugą",
+        "prohib5": "Kopijuoti, keisti ar platinti mūsų turinį be leidimo",
+        "prohib6": "Naudoti automatines sistemas prieigai prie paslaugos",
+        "accuracy": "Informacijos tikslumas",
+        "accuracyDesc": "Nors stengiamės pateikti tikslią nėštumo informaciją ir skaičiavimus:",
+        "acc1": "Gimdymo datos skaičiavimai yra įvertinimai, pagrįsti standartiniu nėštumo laikotarpiu (40 savaičių)",
+        "acc2": "Kiekvienas nėštumas yra unikalus ir gali skirtis nuo mūsų skaičiavimų",
+        "acc3": "Medicininė informacija teikiama tik švietimo tikslais",
+        "acc4": "Visada patvirtinkite svarbias datas ir informaciją su savo sveikatos priežiūros teikėju",
+        "community": "Bendruomenės gairės",
+        "communityDesc": "Naudodamiesi mūsų forumu ir bendruomenės funkcijomis:",
+        "comm1": "Būkite pagarbus ir palaikantis kitus vartotojus",
+        "comm2": "Neteikite medicininių patarimų - skatinkite ieškoti profesionalios pagalbos",
+        "comm3": "Nedalinkitės kitų asmenine informacija",
+        "comm4": "Praneškite moderatoriams apie netinkamą turinį",
+        "comm5": "Nesiųskite šlamšto ar reklaminių pranešimų",
+        "intellectual": "Intelektinė nuosavybė",
+        "intellectualDesc": "Visas Nėštumo skaičiuoklės turinys, įskaitant, bet neapsiribojant tekstu, grafika, logotipais, piktogramomis, vaizdais ir programine įranga, yra Nėštumo skaičiuoklės nuosavybė ir saugomas intelektinės nuosavybės įstatymų.",
+        "liability": "Atsakomybės apribojimas",
+        "liabilityDesc": "Kiek leidžia įstatymai, Nėštumo skaičiuoklė nebus atsakinga už:",
+        "liab1": "Bet kokią netiesioginę, atsitiktinę ar pasekminę žalą",
+        "liab2": "Klaidas ar netikslumą skaičiavimuose ar turinyje",
+        "liab3": "Sprendimus, priimtus remiantis mūsų paslaugos informacija",
+        "liab4": "Paslaugos sutrikimus ar technines problemas",
+        "liab5": "Duomenų praradimą, saugomą vietoje jūsų įrenginyje",
+        "changes": "Sąlygų pakeitimai",
+        "changesDesc": "Pasiliekame teisę bet kada keisti šias Naudojimo sąlygas. Pakeitimai įsigalios iš karto po paskelbimo svetainėje. Jūsų toliau tęsiamas paslaugos naudojimas po bet kokių pakeitimų reiškia naujų sąlygų priėmimą.",
+        "governing": "Taikoma teisė",
+        "governingDesc": "Šios Naudojimo sąlygos bus reglamentuojamos ir aiškinamos pagal taikomus įstatymus, neatsižvelgiant į įstatymų konfliktų principus.",
+        "contact": "Susisiekite su mumis",
+        "contactDesc": "Jei turite klausimų dėl šių Naudojimo sąlygų, prašome susisiekti:",
+        "contactPage": "Arba aplankykite mūsų"
+    },
+    "contact": {
+        "subtitle": "Mums būtų malonu išgirsti jus. Susisiekite su mumis!",
+        "getInTouch": "Susisiekite",
+        "description": "Turite klausimų, atsiliepimų ar pasiūlymų? Esame čia, kad padėtume! Užpildykite formą arba susisiekite su mumis tiesiogiai per žemiau esančius kanalus.",
+        "email": "El. paštas",
+        "responseTime": "Atsakymo laikas",
+        "responseTimeDesc": "Paprastai atsakome per 24-48 valandas",
+        "community": "Bendruomenė",
+        "communityDesc": "Prisijunkite prie mūsų bendruomenės forumo ir bendraukite su kitomis mamomis",
+        "sendMessage": "Atsiųskite mums žinutę",
+        "name": "Jūsų vardas",
+        "emailLabel": "El. pašto adresas",
+        "subject": "Tema",
+        "selectSubject": "Pasirinkite temą",
+        "generalInquiry": "Bendra užklausa",
+        "feedback": "Atsiliepimai",
+        "bugReport": "Klaidos pranešimas",
+        "featureRequest": "Funkcijos prašymas",
+        "partnership": "Partnerystė",
+        "other": "Kita",
+        "message": "Jūsų žinutė",
+        "messagePlaceholder": "Pasakykite mums, kaip galime jums padėti...",
+        "send": "Siųsti žinutę",
+        "thankYou": "Ačiū!",
+        "thankYouDesc": "Jūsų žinutė sėkmingai išsiųsta. Netrukus su jumis susisieksime!"
+    },
+    "faq": {
+        "q1": "Kiek tiksli gimdymo datos skaičiuoklė?",
+        "a1": "Mūsų skaičiuoklė naudoja standartinę Naegele taisyklę (paskutinės mėnesinės + 280 dienų). Ji pateikia įvertinimą, tačiau tik apie 5% kūdikių gimsta tiksliai numatytą gimdymo dieną. Jūsų sveikatos priežiūros teikėjas gali koreguoti jūsų gimdymo datą pagal ultragarso matavimus.",
+        "q2": "Ar mano duomenys saugūs?",
+        "a2": "Taip! Dauguma jūsų nėštumo duomenų saugoma vietoje jūsų įrenginyje naudojant naršyklės localStorage. Tai reiškia, kad jūsų jautrūs sveikatos duomenys lieka jūsų įrenginyje ir nėra perduodami mūsų serveriams.",
+        "q3": "Ar ši programa pakeičia medicininius patarimus?",
+        "a3": "Ne. Nėštumo skaičiuoklė skirta tik informaciniams tikslams. Visada pasitarkite su savo sveikatos priežiūros teikėju dėl medicininių patarimų, diagnozės ar gydymo, susijusio su jūsų nėštumu.",
+        "q4": "Kaip galiu pasiūlyti naują funkciją?",
+        "a4": "Mums patinka girdėti iš mūsų vartotojų! Naudokite kontaktų formą aukščiau ir pasirinkite 'Funkcijos prašymas' kaip temą. Peržiūrime visus pasiūlymus ir teikiame pirmenybę funkcijoms pagal vartotojų paklausą."
+    },
+    "weeks": {
+        "4": {
+            "sizeName": "Aguonos sėkla",
+            "development": [
+                "Blastocistas įsitvirtina gimdos sienelėje",
+                "Pradeda formuotis placenta",
+                "Vystosi amniono maišelis",
+                "Pradeda formuotis nervų vamzdelis"
+            ],
+            "changes": [
+                "Gali pasireikšti lengvas dėmių atsiradimas",
+                "Krūtinių jautrumas",
+                "Nuovargis ir padidėjęs miego poreikis",
+                "Vėluojančios mėnesinės"
+            ],
+            "tip": "Pradėkite vartoti priešgimdyvinius vitaminus, ypač tuos, kuriuose yra folio rūgšties. Tai labai svarbu jūsų kūdikio nervų sistemos vystymuisi."
+        },
+        "8": {
+            "sizeName": "Avietė",
+            "development": [
+                "Formuojasi veido bruožai - akys, nosis, burna",
+                "Vystosi rankos ir kojos",
+                "Širdies ritmas yra 150-170 dūžių per minutę",
+                "Smegenys sparčiai auga"
+            ],
+            "changes": [
+                "Padidėjusi rytinė pykinimas",
+                "Dažnas šlapinimasis",
+                "Nuotaikos svyravimai",
+                "Maisto troškimai ir nemėgstamumai"
+            ],
+            "tip": "Valgykite mažais, dažnais porcijais, kad valdytumėte pykinimą. Išlikite hidratuoti visą dieną ir užsirezervuokite pirmą priešgimdyvinį apsilankymą, jei dar to nepadarėte."
+        },
+        "12": {
+            "sizeName": "Citrina",
+            "development": [
+                "Prasideda žindymo judesiai",
+                "Pradeda formuotis nagų pagrindai",
+                "Visi pagrindiniai organai jau susiformavę",
+                "Jūsų kūdikis pradeda gaminti šlapimą"
+            ],
+            "changes": [
+                "Pykinimas pradeda mažėti",
+                "Energijos lygis pradeda grįžti",
+                "Jūsų gimda pakyla virš dubens kaulo",
+                "Persileidimo rizika žymiai sumažėja"
+            ],
+            "tip": "Užsirezervuokite pirmą ultragarsą prieš pradedant antrą trimestrą. Tai padeda patvirtinti vystymąsi ir pakoreguoti gimdymo datą."
+        },
+        "16": {
+            "sizeName": "Avokadas",
+            "development": [
+                "Jūsų kūdikis gali girdėti garsus",
+                "Kaulai kietėja",
+                "Akys pradeda judėti",
+                "Kraujotakos sistema veikia"
+            ],
+            "changes": [
+                "Galite pajusti pirmuosius kūdikio judesius",
+                "Skausmas nuo gimdą palaikančių raištelių",
+                "Nėštumo spindesys - šviečianti oda dėl hormonų",
+                "Nosies užgulimas"
+            ],
+            "tip": "Pradėkite nėštumui saugius pratimus, tokius kaip vaikščiojimas ar nėštumo joga. Tai padeda patogumui ir raumenų stiprumui."
+        },
+        "20": {
+            "sizeName": "Bananas",
+            "development": [
+                "Formuojasi skonio receptoriai",
+                "Jūsų kūdikis pradeda atpažinti jūsų balsą",
+                "Plaukai auga ant galvos odos",
+                "Nusistovi miego ir budrumo režimai"
+            ],
+            "changes": [
+                "Jūsų nėštumo pusė kelio!",
+                "Nugaros skausmas nuo papildomo svorio",
+                "Kojų traukuliai",
+                "Jūsų pilvas dabar akivaizdžiai auga"
+            ],
+            "tip": "Tai paprastai yra jūsų antro trimestro anatomijos ultragarso laikas. Rekomenduojama atsivesti partnerį į apsilankymą."
+        },
+        "24": {
+            "sizeName": "Kukurūzų burbuolė",
+            "development": [
+                "Plaučiai vystosi",
+                "Jūsų kūdikis pradeda reaguoti į garsus",
+                "Veidas visiškai susiformavęs",
+                "Formuojasi pirštų atspaudai"
+            ],
+            "changes": [
+                "Braxton Hicks kontrakcijos - 'treniruočių' kontrakcijos",
+                "Gali atsirasti strijų",
+                "Rankų ir kojų tinimas",
+                "Rėmuo ir rūgštinis refliuksas"
+            ],
+            "tip": "Miegokite ant kairės pusės optimaliame kraujo sraute jūsų kūdikiui. Pradėkite drėkinti odą, kad išvengtumėte strijų."
+        },
+        "28": {
+            "sizeName": "Baklažanas",
+            "development": [
+                "Akys pradeda atsiversti ir užsimerkt",
+                "Smegenys sparčiai auga",
+                "Jūsų kūdikis gali sapnuoti",
+                "Praktikuoja kvėpavimo judesius"
+            ],
+            "changes": [
+                "Dusulys, kai gimda spaudžia jūsų diafragmą",
+                "Miego sunkumai",
+                "Daugiau tualeto apsilankymų",
+                "Ryškūs sapnai"
+            ],
+            "tip": "Tai yra jūsų pirmasis trečio trimestro patikrinimas. Būsite testuojami dėl gestacinio diabeto gliukozės testu."
+        },
+        "32": {
+            "sizeName": "Kokosas",
+            "development": [
+                "Jūsų kūdikis priaugina svorį",
+                "Praktikuoja kvėpavimo judesius",
+                "Kaulai visiškai susiformavę, bet dar minkšti",
+                "Dauguma kūdikių dabar yra galva žemyn pozicijoje"
+            ],
+            "changes": [
+                "Dažnas šlapinimasis didėja",
+                "Rėmuo dažnesnis",
+                "Braxton Hicks kontrakcijos įprastos",
+                "Sunku rasti patogias pozas"
+            ],
+            "tip": "Pradėkite skaičiuoti kūdikio judesius bent kartą per savaitę. Pradėkite ruošti ligoninės krepšio sąrašą."
+        },
+        "36": {
+            "sizeName": "Romėnų salotos",
+            "development": [
+                "Plaučiai visiškai subrendę",
+                "Galva leidžiasi į dubens sritį",
+                "Jūsų kūdikis priaugina pusę svaro per savaitę",
+                "Lanugo (pūkeliai) nukrenta"
+            ],
+            "changes": [
+                "Dubens spaudimas, kai kūdikis leidžiasi",
+                "Lizdavimo instinktas - noras tvarkyti dalykus",
+                "Kūdikis gali pradėti 'leistis' į dubens sritį",
+                "Kvėpavimas gali tapti lengvesnis, kai kūdikis leidžiasi"
+            ],
+            "tip": "Nuo dabar prasideda savaitiniai gydytojo apsilankymai. Aptarkite gimdymo ženklus ir kada vykti į ligoninę su savo sveikatos priežiūros teikėju."
+        },
+        "40": {
+            "sizeName": "Moliūgas",
+            "development": [
+                "Pilnas terminas - jūsų kūdikis pasiruošęs gimti",
+                "Vidutinis svoris 3,4 kg",
+                "Vidutinis ilgis 51 cm",
+                "Visos sistemos pasiruošusios savarankiškam gyvenimui"
+            ],
+            "changes": [
+                "Gleivinės kamščio praradimas - gimdos kaklelio kamščio atsiliejimas",
+                "Vanduo gali prasiskirti",
+                "Kontrakcijos dažnesnės ir stipresnės kas 5-10 minučių",
+                "Stiprus lizdavimo instinktas ir pasiruošimas gimdymui"
+            ],
+            "tip": "Pažinkite tikrus gimdymo ženklus - reguliarios kontrakcijos, vandens prasiskirimas ar makšties kraujavimas. Nedelsdami skambinkite savo ligoninei su bet kuriuo iš šių ženklų."
+        }
+    }
+}

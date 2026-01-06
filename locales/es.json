@@ -1,0 +1,468 @@
+{
+    "app": {
+        "name": "Calculadora de Embarazo",
+        "description": "Sigue tu embarazo con nuestra calculadora completa"
+    },
+    "nav": {
+        "home": "Inicio",
+        "calculator": "Calculadora",
+        "weeklyGuide": "Guía Semanal",
+        "nutrition": "Nutrición",
+        "tools": "Herramientas",
+        "forum": "Foro"
+    },
+    "hero": {
+        "title": "Sigue Tu Embarazo",
+        "subtitle": "Calcula tu fecha de parto, sigue tu progreso y obtén consejos personalizados",
+        "calculateBtn": "Calcular Fecha",
+        "weeklyBtn": "Guía Semanal"
+    },
+    "quickCalc": {
+        "title": "Calculadora Rápida",
+        "subtitle": "Ingresa la fecha de tu última menstruación",
+        "lmpLabel": "Última Menstruación",
+        "calculateBtn": "Calcular",
+        "enterDate": "Por favor ingresa la fecha de tu última menstruación",
+        "invalidDate": "Por favor ingresa una fecha válida"
+    },
+    "results": {
+        "dueDate": "Fecha de Parto",
+        "currentWeek": "Semana Actual",
+        "daysRemaining": "Días Restantes",
+        "trimester": "Trimestre"
+    },
+    "common": {
+        "week": "Semana",
+        "weeks": "semanas",
+        "days": "días",
+        "day": "Día"
+    },
+    "features": {
+        "title": "Características",
+        "calculator": {
+            "title": "Calculadora de Fecha",
+            "desc": "Calcula tu fecha de parto estimada"
+        },
+        "weeklyGuide": {
+            "title": "Guía Semanal",
+            "desc": "Sigue el desarrollo de tu bebé semana a semana"
+        },
+        "nutrition": {
+            "title": "Consejos de Nutrición",
+            "desc": "Consejos nutricionales personalizados para cada trimestre"
+        },
+        "tools": {
+            "title": "Herramientas de Embarazo",
+            "desc": "Contador de contracciones, contador de patadas y más"
+        },
+        "forum": {
+            "title": "Foro Comunitario",
+            "desc": "Conéctate con otras mamás"
+        },
+        "multilang": {
+            "title": "Multilingüe",
+            "desc": "Disponible en 38 idiomas"
+        }
+    },
+    "trimester": {
+        "title": "Etapas del Embarazo",
+        "first": "Primer Trimestre",
+        "second": "Segundo Trimestre",
+        "third": "Tercer Trimestre",
+        "firstDesc": "Los órganos principales de tu bebé comienzan a formarse.",
+        "secondDesc": "Tu bebé crece rápidamente y puedes sentir los primeros movimientos.",
+        "thirdDesc": "Tu bebé se prepara para nacer."
+    },
+    "download": {
+        "title": "Descarga la Aplicación",
+        "subtitle": "Sigue tu embarazo en cualquier lugar",
+        "downloadOn": "Descargar en",
+        "getItOn": "Disponible en"
+    },
+    "footer": {
+        "description": "Tu compañero de confianza durante tu embarazo.",
+        "quickLinks": "Enlaces Rápidos",
+        "community": "Comunidad",
+        "legal": "Legal",
+        "blog": "Blog",
+        "faq": "FAQ",
+        "privacy": "Política de Privacidad",
+        "terms": "Términos de Servicio",
+        "contact": "Contáctanos",
+        "rights": "Todos los derechos reservados."
+    },
+    "calculator": {
+        "title": "Calculadora de Embarazo",
+        "subtitle": "Calcula tu fecha y sigue tu embarazo",
+        "lmpMethod": "Última Menstruación",
+        "conceptionMethod": "Fecha de Concepción",
+        "ivfMethod": "Fecha de Transferencia FIV",
+        "ultrasoundMethod": "Fecha de Ecografía",
+        "cycleLength": "Duración del Ciclo (días)",
+        "selectMethod": "Selecciona el método",
+        "results": "Tus Resultados",
+        "conception": "Fecha de Concepción",
+        "firstTrimesterEnd": "Fin del Primer Trimestre",
+        "secondTrimesterEnd": "Fin del Segundo Trimestre",
+        "weekByWeek": "Progreso Semana a Semana"
+    },
+    "weeklyGuide": {
+        "title": "Guía Semanal del Embarazo",
+        "subtitle": "Conoce el desarrollo de tu bebé",
+        "babySize": "Tamaño del Bebé",
+        "babyDevelopment": "Desarrollo del Bebé",
+        "motherChanges": "Cambios en Tu Cuerpo",
+        "tips": "Consejos para Esta Semana",
+        "selectWeek": "Seleccionar Semana"
+    },
+    "nutrition": {
+        "title": "Nutrición en el Embarazo",
+        "subtitle": "Guía de alimentación saludable",
+        "recommended": "Alimentos Recomendados",
+        "avoid": "Alimentos a Evitar",
+        "supplements": "Suplementos",
+        "mealPlan": "Plan de Comidas",
+        "hydration": "Mantente Hidratada"
+    },
+    "tools": {
+        "title": "Herramientas de Embarazo",
+        "subtitle": "Herramientas útiles para tu embarazo",
+        "contractionTimer": "Contador de Contracciones",
+        "kickCounter": "Contador de Patadas",
+        "weightTracker": "Seguimiento de Peso",
+        "appointmentTracker": "Seguimiento de Citas",
+        "babyNames": "Nombres de Bebé",
+        "hospitalBag": "Lista para el Hospital"
+    },
+    "forum": {
+        "title": "Foro Comunitario",
+        "subtitle": "Conéctate con otras futuras mamás",
+        "categories": "Categorías",
+        "recentPosts": "Publicaciones Recientes",
+        "newPost": "Nueva Publicación",
+        "replies": "respuestas",
+        "views": "vistas",
+        "login": "Iniciar Sesión",
+        "register": "Registrarse",
+        "postTitle": "Título",
+        "postContent": "Escribe tu mensaje...",
+        "submit": "Enviar",
+        "cancel": "Cancelar",
+        "allCategories": "Todas las Categorías",
+        "firstTrimester": "Primer Trimestre",
+        "secondTrimester": "Segundo Trimestre",
+        "thirdTrimester": "Tercer Trimestre",
+        "laborDelivery": "Parto y Nacimiento",
+        "babyNames": "Nombres de Bebé",
+        "nutrition": "Nutrición y Salud",
+        "relationships": "Relaciones",
+        "workLife": "Trabajo y Carrera",
+        "general": "Discusión General"
+    },
+    "privacy": {
+        "subtitle": "Cómo protegemos tu información",
+        "lastUpdated": "Última actualización: Diciembre 2025",
+        "intro": "En Calculadora de Embarazo, nos tomamos tu privacidad en serio.",
+        "infoCollect": "Información que Recopilamos",
+        "personalInfo": "Información Personal",
+        "personalInfoDesc": "Podemos recopilar la siguiente información:",
+        "info1": "Fechas relacionadas con el embarazo",
+        "info2": "Datos de seguimiento de salud",
+        "info3": "Preferencias de idioma",
+        "info4": "Publicaciones en el foro",
+        "autoInfo": "Información Recopilada Automáticamente",
+        "auto1": "Tipo y versión del navegador",
+        "auto2": "Información del dispositivo",
+        "auto3": "Dirección IP",
+        "auto4": "Páginas visitadas",
+        "howUse": "Uso de la Información",
+        "useDesc": "Usamos la información para:",
+        "use1": "Proporcionar nuestros servicios",
+        "use2": "Personalizar tu experiencia",
+        "use3": "Guardar tus preferencias",
+        "use4": "Analizar el uso",
+        "use5": "Responder a tus consultas",
+        "dataStorage": "Almacenamiento de Datos",
+        "localStorage": "Almacenamiento Local",
+        "localStorageDesc": "Tus datos se almacenan localmente en tu dispositivo.",
+        "security": "Seguridad de Datos",
+        "securityDesc": "Implementamos medidas de seguridad:",
+        "security1": "Encriptación SSL",
+        "security2": "Auditorías de seguridad regulares",
+        "security3": "Acceso limitado a datos",
+        "security4": "Prácticas de almacenamiento seguro",
+        "cookies": "Cookies",
+        "cookiesDesc": "Usamos cookies para:",
+        "cookie1": "Recordar tus preferencias",
+        "cookie2": "Mantenerte conectado",
+        "cookie3": "Analizar el tráfico",
+        "rights": "Tus Derechos",
+        "rightsDesc": "Tienes derecho a:",
+        "right1": "Acceder a tus datos",
+        "right2": "Eliminar tus datos",
+        "right3": "Rechazar el seguimiento",
+        "right4": "Solicitar información",
+        "children": "Privacidad de los Niños",
+        "childrenDesc": "Nuestros servicios son para adultos.",
+        "changes": "Cambios en la Política",
+        "changesDesc": "Podemos actualizar esta política.",
+        "contact": "Contáctanos",
+        "contactDesc": "Para cualquier pregunta:",
+        "contactPage": "O visita nuestra"
+    },
+    "terms": {
+        "subtitle": "Por favor lee estos términos cuidadosamente",
+        "lastUpdated": "Última actualización: Diciembre 2025",
+        "intro": "Bienvenido a Calculadora de Embarazo.",
+        "medicalDisclaimer": "Aviso Médico",
+        "medicalDisclaimerDesc": "La información proporcionada es solo informativa.",
+        "acceptance": "Aceptación de Términos",
+        "acceptanceDesc": "Al usar nuestros servicios, confirmas que:",
+        "accept1": "Tienes al menos 18 años",
+        "accept2": "Has leído estos términos",
+        "accept3": "Aceptas estos términos",
+        "accept4": "Usarás el servicio legalmente",
+        "useOfService": "Uso del Servicio",
+        "permitted": "Uso Permitido",
+        "permittedDesc": "Puedes usar nuestros servicios para:",
+        "perm1": "Calcular y seguir tu embarazo",
+        "perm2": "Acceder a contenido educativo",
+        "perm3": "Usar herramientas de embarazo",
+        "perm4": "Participar en foros",
+        "prohibited": "Uso Prohibido",
+        "prohibitedDesc": "No puedes:",
+        "prohib1": "Usar el servicio ilegalmente",
+        "prohib2": "Publicar contenido inapropiado",
+        "prohib3": "Intentar acceso no autorizado",
+        "prohib4": "Interferir con el servicio",
+        "prohib5": "Copiar nuestro contenido",
+        "prohib6": "Usar sistemas automatizados",
+        "accuracy": "Exactitud de la Información",
+        "accuracyDesc": "Aunque nos esforzamos por ser precisos:",
+        "acc1": "Los cálculos son estimaciones",
+        "acc2": "Cada embarazo es único",
+        "acc3": "La información es educativa",
+        "acc4": "Consulta a tu médico",
+        "community": "Normas de la Comunidad",
+        "communityDesc": "Al usar el foro:",
+        "comm1": "Sé respetuoso",
+        "comm2": "No des consejos médicos",
+        "comm3": "No compartas información personal",
+        "comm4": "Reporta contenido inapropiado",
+        "comm5": "No spam",
+        "intellectual": "Propiedad Intelectual",
+        "intellectualDesc": "Todo el contenido es nuestra propiedad.",
+        "liability": "Limitación de Responsabilidad",
+        "liabilityDesc": "No somos responsables de:",
+        "liab1": "Daños indirectos",
+        "liab2": "Errores en cálculos",
+        "liab3": "Decisiones basadas en nuestra información",
+        "liab4": "Interrupciones del servicio",
+        "liab5": "Pérdida de datos",
+        "changes": "Cambios en los Términos",
+        "changesDesc": "Podemos modificar estos términos.",
+        "governing": "Ley Aplicable",
+        "governingDesc": "Estos términos se rigen por la ley aplicable.",
+        "contact": "Contáctanos",
+        "contactDesc": "Para cualquier pregunta:",
+        "contactPage": "O visita nuestra"
+    },
+    "contact": {
+        "subtitle": "¡Nos encantaría saber de ti!",
+        "getInTouch": "Contáctanos",
+        "description": "¿Tienes preguntas? ¡Estamos aquí para ayudarte!",
+        "email": "Email",
+        "responseTime": "Tiempo de Respuesta",
+        "responseTimeDesc": "Respondemos en 24-48 horas",
+        "community": "Comunidad",
+        "communityDesc": "Únete a nuestro foro",
+        "sendMessage": "Envíanos un Mensaje",
+        "name": "Tu Nombre",
+        "emailLabel": "Dirección de Email",
+        "subject": "Asunto",
+        "selectSubject": "Selecciona un asunto",
+        "generalInquiry": "Consulta General",
+        "feedback": "Comentarios",
+        "bugReport": "Reportar Error",
+        "featureRequest": "Solicitar Función",
+        "partnership": "Asociación",
+        "other": "Otro",
+        "message": "Tu Mensaje",
+        "messagePlaceholder": "¿Cómo podemos ayudarte?",
+        "send": "Enviar",
+        "thankYou": "¡Gracias!",
+        "thankYouDesc": "¡Tu mensaje ha sido enviado exitosamente!"
+    },
+    "faq": {
+        "q1": "¿Qué tan precisa es la calculadora?",
+        "a1": "Nuestra calculadora usa la regla de Naegele. Es una estimación.",
+        "q2": "¿Mis datos están seguros?",
+        "a2": "¡Sí! Tus datos se almacenan localmente.",
+        "q3": "¿Es un sustituto del consejo médico?",
+        "a3": "No. Siempre consulta a tu médico.",
+        "q4": "¿Cómo sugiero una función?",
+        "a4": "¡Usa el formulario de contacto!"
+    },
+    "weeks": {
+        "4": {
+            "sizeName": "Semilla de amapola",
+            "development": [
+                "El blastocisto se implanta en el revestimiento uterino",
+                "La placenta comienza a formarse",
+                "El saco amniótico comienza a desarrollarse",
+                "El tubo neural comienza a formarse"
+            ],
+            "changes": [
+                "Puede ocurrir manchado leve (sangrado de implantación)",
+                "La sensibilidad en los senos puede comenzar",
+                "La fatiga es común",
+                "Período perdido"
+            ],
+            "tip": "Comienza a tomar vitaminas prenatales si aún no lo has hecho. Concéntrate en obtener suficiente ácido fólico (400-800 mcg diarios)."
+        },
+        "8": {
+            "sizeName": "Frambuesa",
+            "development": [
+                "Los rasgos faciales se están formando (ojos, nariz, boca)",
+                "Los brazos y piernas se están desarrollando",
+                "El corazón late aproximadamente a 150-170 lpm",
+                "El cerebro está creciendo rápidamente"
+            ],
+            "changes": [
+                "Las náuseas matutinas pueden intensificarse",
+                "Micción frecuente",
+                "Los cambios de humor son comunes",
+                "Las aversiones o antojos de comida pueden comenzar"
+            ],
+            "tip": "Come comidas pequeñas y frecuentes para ayudar con las náuseas. El jengibre y la vitamina B6 pueden ayudar a aliviar las náuseas matutinas."
+        },
+        "12": {
+            "sizeName": "Lima",
+            "development": [
+                "El bebé puede hacer movimientos de succión",
+                "Las uñas se están formando",
+                "Todos los órganos principales se han formado",
+                "El bebé comienza a producir orina"
+            ],
+            "changes": [
+                "Las náuseas pueden comenzar a disminuir",
+                "Regresa más energía",
+                "El útero se eleva por encima del hueso púbico",
+                "El riesgo de aborto espontáneo disminuye"
+            ],
+            "tip": "Buen momento para un chequeo dental. Programa el examen del primer trimestre si aún no lo has hecho."
+        },
+        "16": {
+            "sizeName": "Aguacate",
+            "development": [
+                "El bebé puede escuchar sonidos",
+                "Los huesos se están endureciendo",
+                "Los ojos se están moviendo",
+                "El sistema circulatorio está funcionando"
+            ],
+            "changes": [
+                "Puedes comenzar a sentir los movimientos del bebé",
+                "Puede ocurrir dolor del ligamento redondo",
+                "Brillo del embarazo por el aumento del flujo sanguíneo",
+                "La congestión nasal es común"
+            ],
+            "tip": "Comienza a dormir de lado para mejorar el flujo sanguíneo al bebé. Usa almohadas para apoyo."
+        },
+        "20": {
+            "sizeName": "Plátano",
+            "development": [
+                "El bebé está desarrollando papilas gustativas",
+                "Puede reconocer tu voz",
+                "El cabello crece en la cabeza",
+                "Se están desarrollando patrones de sueño regulares"
+            ],
+            "changes": [
+                "¡A la mitad del embarazo!",
+                "Los dolores de espalda pueden aumentar",
+                "Los calambres en las piernas pueden comenzar",
+                "La barriga está creciendo notablemente"
+            ],
+            "tip": "Mantente hidratada y haz ejercicios de estiramiento suaves. Este es usualmente cuando se hace la ecografía anatómica."
+        },
+        "24": {
+            "sizeName": "Mazorca de maíz",
+            "development": [
+                "Los pulmones del bebé se están desarrollando",
+                "Puede responder a sonidos",
+                "La cara está completamente formada",
+                "Las huellas de pies y dedos se están formando"
+            ],
+            "changes": [
+                "Las contracciones de Braxton Hicks pueden comenzar",
+                "Pueden aparecer estrías",
+                "Hinchazón en pies y tobillos",
+                "La acidez estomacal puede aumentar"
+            ],
+            "tip": "Realiza la prueba de tolerancia a la glucosa. Monitorea los movimientos del bebé - deberías sentir patadas regulares ahora."
+        },
+        "28": {
+            "sizeName": "Berenjena",
+            "development": [
+                "Los ojos del bebé pueden abrirse y cerrarse",
+                "El cerebro está creciendo rápidamente",
+                "Puede soñar durante el sueño",
+                "Practicando movimientos de respiración"
+            ],
+            "changes": [
+                "La falta de aliento es común",
+                "Dificultad para dormir",
+                "Viajes frecuentes al baño",
+                "Sueños vívidos"
+            ],
+            "tip": "Comienza a contar las patadas diariamente. Si notas una disminución del movimiento, contacta a tu proveedor de atención médica."
+        },
+        "32": {
+            "sizeName": "Coco",
+            "development": [
+                "El bebé está ganando peso rápidamente",
+                "Practicando movimientos de respiración",
+                "Los huesos se están endureciendo",
+                "El bebé puede estar en posición con la cabeza hacia abajo"
+            ],
+            "changes": [
+                "La micción frecuente regresa",
+                "La acidez estomacal puede empeorar",
+                "Las Braxton Hicks se vuelven más notorias",
+                "Dificultad para encontrar una posición cómoda"
+            ],
+            "tip": "Empaca tu bolsa para el hospital. Comienza a asistir a clases de preparación para el parto si aún no lo has hecho."
+        },
+        "36": {
+            "sizeName": "Lechuga romana",
+            "development": [
+                "Los pulmones del bebé están casi maduros",
+                "La cabeza puede descender hacia la pelvis",
+                "Ganando aproximadamente media libra por semana",
+                "La mayor parte del lanugo (vello fino) se ha caído"
+            ],
+            "changes": [
+                "Presión pélvica aumentada",
+                "El instinto de anidación se activa",
+                "Puedes sentir que el bebé desciende",
+                "Posible alivio (respiración más fácil)"
+            ],
+            "tip": "Conoce las señales del parto. Finaliza tu plan de parto y visita el hospital si es posible."
+        },
+        "40": {
+            "sizeName": "Calabaza",
+            "development": [
+                "¡El bebé está a término!",
+                "Peso promedio: 3.4 kg",
+                "Longitud promedio: 51 cm",
+                "¡Listo para nacer!"
+            ],
+            "changes": [
+                "Posible pérdida del tapón mucoso",
+                "El agua puede romperse",
+                "Las contracciones regulares señalan el parto",
+                "Fuerte impulso de anidar"
+            ],
+            "tip": "Descansa tanto como sea posible. Contacta a tu proveedor de atención médica cuando comience el parto o si tienes alguna preocupación."
+        }
+    }
+}

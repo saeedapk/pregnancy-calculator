@@ -1,0 +1,468 @@
+{
+    "app": {
+        "name": "Zwangerschapscalculator",
+        "description": "Volg je zwangerschapsreis met onze uitgebreide zwangerschapscalculator"
+    },
+    "nav": {
+        "home": "Home",
+        "calculator": "Calculator",
+        "weeklyGuide": "Wekelijkse Gids",
+        "nutrition": "Voeding",
+        "tools": "Hulpmiddelen",
+        "forum": "Forum"
+    },
+    "hero": {
+        "title": "Volg Je Zwangerschapsreis",
+        "subtitle": "Bereken je uitgerekende datum, volg je wekelijkse voortgang en ontvang persoonlijke tips voor een gezonde zwangerschap",
+        "calculateBtn": "Bereken Uitgerekende Datum",
+        "weeklyBtn": "Wekelijkse Gids"
+    },
+    "quickCalc": {
+        "title": "Snelle Zwangerschapscalculator",
+        "subtitle": "Voer de datum van je laatste menstruatie in",
+        "lmpLabel": "Laatste Menstruatie",
+        "calculateBtn": "Bereken",
+        "enterDate": "Voer alsjeblieft de datum van je laatste menstruatie in",
+        "invalidDate": "Voer alsjeblieft een geldige datum in"
+    },
+    "results": {
+        "dueDate": "Uitgerekende Datum",
+        "currentWeek": "Huidige Week",
+        "daysRemaining": "Resterende Dagen",
+        "trimester": "Trimester"
+    },
+    "common": {
+        "week": "Week",
+        "weeks": "weken",
+        "days": "dagen",
+        "day": "Dag"
+    },
+    "features": {
+        "title": "Functies",
+        "calculator": {
+            "title": "Uitgerekende Datum Calculator",
+            "desc": "Bereken je verwachte uitgerekende datum op basis van je laatste menstruatie"
+        },
+        "weeklyGuide": {
+            "title": "Wekelijkse Gids",
+            "desc": "Volg de ontwikkeling van je baby week voor week met gedetailleerde informatie"
+        },
+        "nutrition": {
+            "title": "Voedingstips",
+            "desc": "Ontvang persoonlijk voedingsadvies voor elk trimester"
+        },
+        "tools": {
+            "title": "Zwangerschapshulpmiddelen",
+            "desc": "Weëntimer, schopjesteller, gewichtstracker en meer"
+        },
+        "forum": {
+            "title": "Communityforum",
+            "desc": "Verbind met andere moeders en deel je ervaringen"
+        },
+        "multilang": {
+            "title": "Meertalig",
+            "desc": "Beschikbaar in 38 talen voor moeders wereldwijd"
+        }
+    },
+    "trimester": {
+        "title": "Zwangerschapsfasen",
+        "first": "Eerste Trimester",
+        "second": "Tweede Trimester",
+        "third": "Derde Trimester",
+        "firstDesc": "De belangrijkste organen van je baby beginnen zich te vormen. Je kunt ochtendmisselijkheid en vermoeidheid ervaren.",
+        "secondDesc": "Je baby groeit snel en je voelt mogelijk de eerste bewegingen. Energieniveaus verbeteren vaak.",
+        "thirdDesc": "Je baby bereidt zich voor op de geboorte. Je kunt meer ongemak ervaren naarmate je uitgerekende datum nadert."
+    },
+    "download": {
+        "title": "Download de Mobiele App",
+        "subtitle": "Volg je zwangerschap onderweg met onze mobiele app",
+        "downloadOn": "Download op de",
+        "getItOn": "Verkrijgbaar op"
+    },
+    "footer": {
+        "description": "Je vertrouwde metgezel tijdens je hele zwangerschapsreis.",
+        "quickLinks": "Snelle Links",
+        "community": "Community",
+        "legal": "Juridisch",
+        "blog": "Blog",
+        "faq": "Veelgestelde Vragen",
+        "privacy": "Privacybeleid",
+        "terms": "Servicevoorwaarden",
+        "contact": "Contact",
+        "rights": "Alle rechten voorbehouden."
+    },
+    "calculator": {
+        "title": "Zwangerschapscalculator",
+        "subtitle": "Bereken je uitgerekende datum en volg je zwangerschap",
+        "lmpMethod": "Laatste Menstruatie",
+        "conceptionMethod": "Conceptiedatum",
+        "ivfMethod": "IVF Transferdatum",
+        "ultrasoundMethod": "Echoscopiedatum",
+        "cycleLength": "Cycluslengte (dagen)",
+        "selectMethod": "Selecteer berekeningsmethode",
+        "results": "Jouw Resultaten",
+        "conception": "Conceptiedatum",
+        "firstTrimesterEnd": "Einde Eerste Trimester",
+        "secondTrimesterEnd": "Einde Tweede Trimester",
+        "weekByWeek": "Week voor Week Voortgang"
+    },
+    "weeklyGuide": {
+        "title": "Wekelijkse Zwangerschapsgids",
+        "subtitle": "Leer over de ontwikkeling van je baby elke week",
+        "babySize": "Babygrootte",
+        "babyDevelopment": "Baby-ontwikkeling",
+        "motherChanges": "Veranderingen in Je Lichaam",
+        "tips": "Tips voor Deze Week",
+        "selectWeek": "Selecteer Week"
+    },
+    "nutrition": {
+        "title": "Zwangerschapsvoeding",
+        "subtitle": "Gezonde voedingsgids voor zwangerschap",
+        "recommended": "Aanbevolen Voedingsmiddelen",
+        "avoid": "Te Vermijden Voedingsmiddelen",
+        "supplements": "Supplementen",
+        "mealPlan": "Maaltijdplanning",
+        "hydration": "Blijf Gehydrateerd"
+    },
+    "tools": {
+        "title": "Zwangerschapshulpmiddelen",
+        "subtitle": "Nuttige hulpmiddelen voor je zwangerschapsreis",
+        "contractionTimer": "Weëntimer",
+        "kickCounter": "Schopjesteller",
+        "weightTracker": "Gewichtstracker",
+        "appointmentTracker": "Afsprakentracker",
+        "babyNames": "Babynamen",
+        "hospitalBag": "Ziekenhuistas Checklist"
+    },
+    "forum": {
+        "title": "Communityforum",
+        "subtitle": "Verbind met andere aanstaande moeders",
+        "categories": "Categorieën",
+        "recentPosts": "Recente Berichten",
+        "newPost": "Nieuw Bericht",
+        "replies": "reacties",
+        "views": "weergaven",
+        "login": "Inloggen",
+        "register": "Registreren",
+        "postTitle": "Berichttitel",
+        "postContent": "Schrijf je bericht...",
+        "submit": "Verzenden",
+        "cancel": "Annuleren",
+        "allCategories": "Alle Categorieën",
+        "firstTrimester": "Eerste Trimester",
+        "secondTrimester": "Tweede Trimester",
+        "thirdTrimester": "Derde Trimester",
+        "laborDelivery": "Bevalling",
+        "babyNames": "Babynamen",
+        "nutrition": "Voeding & Gezondheid",
+        "relationships": "Relaties",
+        "workLife": "Werk & Carrière",
+        "general": "Algemene Discussie"
+    },
+    "privacy": {
+        "subtitle": "Hoe we je informatie beschermen en verwerken",
+        "lastUpdated": "Laatst Bijgewerkt: December 2025",
+        "intro": "Bij Zwangerschapscalculator nemen we je privacy serieus. Dit Privacybeleid legt uit hoe we je persoonlijke informatie verzamelen, gebruiken en beschermen wanneer je onze website en diensten gebruikt.",
+        "infoCollect": "Informatie Die We Verzamelen",
+        "personalInfo": "Persoonlijke Informatie",
+        "personalInfoDesc": "We kunnen de volgende informatie verzamelen wanneer je onze diensten gebruikt:",
+        "info1": "Zwangerschapsgerelateerde data (laatste menstruatie, uitgerekende datum)",
+        "info2": "Gezondheidsgegevens (gewicht, aantal schopjes, weeën)",
+        "info3": "Taalvoorkeuren",
+        "info4": "Forumberichten en opmerkingen (bij gebruik van communityfuncties)",
+        "autoInfo": "Automatisch Verzamelde Informatie",
+        "auto1": "Browsertype en versie",
+        "auto2": "Apparaatinformatie",
+        "auto3": "IP-adres",
+        "auto4": "Bezochte pagina's en doorbrachte tijd",
+        "howUse": "Hoe We Je Informatie Gebruiken",
+        "useDesc": "We gebruiken de verzamelde informatie om:",
+        "use1": "Onze zwangerschapsvolg diensten te leveren en te verbeteren",
+        "use2": "Je ervaring te personaliseren op basis van je zwangerschapsfase",
+        "use3": "Je voorkeuren en voortgang lokaal op je apparaat op te slaan",
+        "use4": "Gebruikspatronen te analyseren om onze website te verbeteren",
+        "use5": "Te reageren op je vragen en ondersteuningsverzoeken",
+        "dataStorage": "Gegevensopslag",
+        "localStorage": "Lokale Opslag",
+        "localStorageDesc": "Het meeste van je zwangerschapsgegevens wordt lokaal op je apparaat opgeslagen met behulp van browser localStorage. Dit betekent dat je gevoelige gezondheidsinformatie op je apparaat blijft en niet naar onze servers wordt verzonden.",
+        "security": "Gegevensbeveiliging",
+        "securityDesc": "We implementeren passende beveiligingsmaatregelen om je informatie te beschermen, waaronder:",
+        "security1": "SSL-versleuteling voor alle gegevensoverdracht",
+        "security2": "Regelmatige beveiligingsaudits",
+        "security3": "Beperkte toegang tot persoonlijke gegevens",
+        "security4": "Veilige gegevensopslagpraktijken",
+        "cookies": "Cookies",
+        "cookiesDesc": "We gebruiken cookies en vergelijkbare technologieën om:",
+        "cookie1": "Je taalvoorkeur te onthouden",
+        "cookie2": "Je ingelogd te houden (indien van toepassing)",
+        "cookie3": "Websiteverkeer te analyseren",
+        "rights": "Jouw Rechten",
+        "rightsDesc": "Je hebt het recht om:",
+        "right1": "Toegang te krijgen tot je persoonlijke gegevens",
+        "right2": "Je gegevens te verwijderen (browseropslag wissen)",
+        "right3": "Af te zien van analytics tracking",
+        "right4": "Informatie op te vragen over gegevens die we bewaren",
+        "children": "Privacy van Kinderen",
+        "childrenDesc": "Onze diensten zijn bedoeld voor volwassenen. We verzamelen niet bewust informatie van kinderen jonger dan 13 jaar.",
+        "changes": "Wijzigingen in Dit Beleid",
+        "changesDesc": "We kunnen dit Privacybeleid van tijd tot tijd bijwerken. We zullen je op de hoogte brengen van eventuele wijzigingen door het nieuwe beleid op deze pagina te plaatsen en de datum 'Laatst Bijgewerkt' bij te werken.",
+        "contact": "Contact",
+        "contactDesc": "Als je vragen hebt over dit Privacybeleid, neem dan contact met ons op:",
+        "contactPage": "Of bezoek onze"
+    },
+    "terms": {
+        "subtitle": "Lees deze voorwaarden zorgvuldig door voordat je onze diensten gebruikt",
+        "lastUpdated": "Laatst Bijgewerkt: December 2025",
+        "intro": "Welkom bij Zwangerschapscalculator. Door toegang te krijgen tot of gebruik te maken van onze website en diensten, ga je akkoord gebonden te zijn aan deze Servicevoorwaarden. Als je niet akkoord gaat met deze voorwaarden, gebruik dan onze diensten niet.",
+        "medicalDisclaimer": "Medische Disclaimer",
+        "medicalDisclaimerDesc": "De informatie verstrekt door Zwangerschapscalculator is alleen voor algemene informatieve doeleinden en is niet bedoeld als vervanging voor professioneel medisch advies, diagnose of behandeling. Vraag altijd het advies van je arts of andere gekwalificeerde zorgverlener met eventuele vragen die je hebt over een medische aandoening.",
+        "acceptance": "Acceptatie van Voorwaarden",
+        "acceptanceDesc": "Door onze diensten te gebruiken, bevestig je dat je:",
+        "accept1": "Minstens 18 jaar oud bent of de dienst gebruikt onder ouderlijk toezicht",
+        "accept2": "Deze Servicevoorwaarden hebt gelezen en begrepen",
+        "accept3": "Akkoord gaat gebonden te zijn aan deze voorwaarden en ons Privacybeleid",
+        "accept4": "De dienst alleen voor wettige doeleinden zult gebruiken",
+        "useOfService": "Gebruik van de Dienst",
+        "permitted": "Toegestaan Gebruik",
+        "permittedDesc": "Je mag onze diensten gebruiken om:",
+        "perm1": "Je zwangerschapsvoortgang te berekenen en te volgen",
+        "perm2": "Toegang te krijgen tot educatieve inhoud over zwangerschap",
+        "perm3": "Zwangerschapshulpmiddelen te gebruiken (schopjesteller, weëntimer, enz.)",
+        "perm4": "Deel te nemen aan communityforums (onder voorbehoud van communityrichtlijnen)",
+        "prohibited": "Verboden Gebruik",
+        "prohibitedDesc": "Je mag niet:",
+        "prohib1": "De dienst voor illegale doeleinden gebruiken",
+        "prohib2": "Schadelijke, aanstootgevende of ongepaste inhoud plaatsen",
+        "prohib3": "Proberen ongeautoriseerde toegang tot onze systemen te krijgen",
+        "prohib4": "De dienst verstoren of onderbreken",
+        "prohib5": "Onze inhoud kopiëren, wijzigen of verspreiden zonder toestemming",
+        "prohib6": "Geautomatiseerde systemen gebruiken om toegang tot de dienst te krijgen",
+        "accuracy": "Nauwkeurigheid van Informatie",
+        "accuracyDesc": "Hoewel we streven naar het verstrekken van nauwkeurige zwangerschapsberekeningen en informatie:",
+        "acc1": "Uitgerekende datumberekeningen zijn schattingen op basis van standaard zwangerschapsduur (40 weken)",
+        "acc2": "Elke zwangerschap is uniek en kan afwijken van onze berekeningen",
+        "acc3": "Medische informatie wordt alleen voor educatieve doeleinden verstrekt",
+        "acc4": "Bevestig altijd belangrijke data en informatie met je zorgverlener",
+        "community": "Communityrichtlijnen",
+        "communityDesc": "Bij gebruik van ons forum en communityfuncties:",
+        "comm1": "Wees respectvol en ondersteunend naar andere gebruikers",
+        "comm2": "Geef geen medisch advies - moedig het zoeken van professionele hulp aan",
+        "comm3": "Deel geen persoonlijke informatie van anderen",
+        "comm4": "Rapporteer ongepaste inhoud aan moderators",
+        "comm5": "Plaats geen spam of promotionele inhoud",
+        "intellectual": "Intellectueel Eigendom",
+        "intellectualDesc": "Alle inhoud op Zwangerschapscalculator, inclusief maar niet beperkt tot tekst, afbeeldingen, logo's, pictogrammen, afbeeldingen en software, is eigendom van Zwangerschapscalculator en wordt beschermd door intellectuele eigendomswetten.",
+        "liability": "Beperking van Aansprakelijkheid",
+        "liabilityDesc": "Voor zover wettelijk toegestaan, is Zwangerschapscalculator niet aansprakelijk voor:",
+        "liab1": "Indirecte, incidentele of gevolgschade",
+        "liab2": "Fouten of onnauwkeurigheden in berekeningen of inhoud",
+        "liab3": "Beslissingen genomen op basis van informatie van onze dienst",
+        "liab4": "Dienstonderbrekingen of technische problemen",
+        "liab5": "Verlies van gegevens lokaal opgeslagen op je apparaat",
+        "changes": "Wijzigingen in Voorwaarden",
+        "changesDesc": "We behouden ons het recht voor om deze Servicevoorwaarden op elk moment te wijzigen. Wijzigingen worden onmiddellijk van kracht na publicatie op de website. Je voortgezette gebruik van de dienst na wijzigingen vormt acceptatie van de nieuwe voorwaarden.",
+        "governing": "Toepasselijk Recht",
+        "governingDesc": "Deze Servicevoorwaarden worden beheerst door en geïnterpreteerd in overeenstemming met toepasselijke wetten, zonder rekening te houden met conflicterende rechtsbeginselen.",
+        "contact": "Contact",
+        "contactDesc": "Als je vragen hebt over deze Servicevoorwaarden, neem dan contact met ons op:",
+        "contactPage": "Of bezoek onze"
+    },
+    "contact": {
+        "subtitle": "We horen graag van je. Neem contact met ons op!",
+        "getInTouch": "Neem Contact Op",
+        "description": "Heb je vragen, feedback of suggesties? We zijn hier om te helpen! Vul het formulier in of neem direct contact met ons op via onderstaande kanalen.",
+        "email": "E-mail",
+        "responseTime": "Reactietijd",
+        "responseTimeDesc": "We reageren meestal binnen 24-48 uur",
+        "community": "Community",
+        "communityDesc": "Word lid van ons communityforum om te verbinden met andere moeders",
+        "sendMessage": "Stuur Ons een Bericht",
+        "name": "Je Naam",
+        "emailLabel": "E-mailadres",
+        "subject": "Onderwerp",
+        "selectSubject": "Selecteer een onderwerp",
+        "generalInquiry": "Algemene Vraag",
+        "feedback": "Feedback",
+        "bugReport": "Bugrapport",
+        "featureRequest": "Functieverzoek",
+        "partnership": "Partnerschap",
+        "other": "Anders",
+        "message": "Je Bericht",
+        "messagePlaceholder": "Vertel ons hoe we je kunnen helpen...",
+        "send": "Bericht Verzenden",
+        "thankYou": "Bedankt!",
+        "thankYouDesc": "Je bericht is succesvol verzonden. We nemen binnenkort contact met je op!"
+    },
+    "faq": {
+        "q1": "Hoe nauwkeurig is de uitgerekende datumcalculator?",
+        "a1": "Onze calculator gebruikt de standaard Naegele-regel (LMP + 280 dagen). Het geeft een schatting, maar slechts ongeveer 5% van de baby's wordt geboren op hun exacte uitgerekende datum. Je zorgverlener kan je uitgerekende datum aanpassen op basis van echoscopiemetingen.",
+        "q2": "Zijn mijn gegevens veilig?",
+        "a2": "Ja! Het meeste van je zwangerschapsgegevens wordt lokaal op je apparaat opgeslagen met behulp van browser localStorage. Dit betekent dat je gevoelige gezondheidsinformatie op je apparaat blijft en niet naar onze servers wordt verzonden.",
+        "q3": "Is deze app een vervanging voor medisch advies?",
+        "a3": "Nee. Zwangerschapscalculator is alleen voor informatieve doeleinden. Raadpleeg altijd je zorgverlener voor medisch advies, diagnose of behandeling met betrekking tot je zwangerschap.",
+        "q4": "Hoe kan ik een nieuwe functie voorstellen?",
+        "a4": "We horen graag van onze gebruikers! Gebruik het contactformulier hierboven en selecteer 'Functieverzoek' als onderwerp. We beoordelen alle suggesties en geven prioriteit aan functies op basis van gebruikersvraag."
+    },
+    "weeks": {
+        "4": {
+            "sizeName": "Maanzaadje",
+            "development": [
+                "De blastocyst hecht zich aan de baarmoederwand",
+                "De placenta begint zich te vormen",
+                "De vruchtwater zak begint zich te ontwikkelen",
+                "De neurale buis begint zich te vormen"
+            ],
+            "changes": [
+                "Er kan licht bloedverlies optreden (innestelbloeding)",
+                "Gevoelige borsten kunnen beginnen",
+                "Vermoeidheid is gebruikelijk",
+                "Gemiste menstruatie"
+            ],
+            "tip": "Begin met het innemen van prenatale vitamines als je dat nog niet hebt gedaan. Focus op voldoende foliumzuur (400-800 mcg per dag)."
+        },
+        "8": {
+            "sizeName": "Framboos",
+            "development": [
+                "Gezichtskenmerken vormen zich (ogen, neus, mond)",
+                "Armen en benen ontwikkelen zich",
+                "Hart klopt ongeveer 150-170 slagen per minuut",
+                "Hersenen groeien snel"
+            ],
+            "changes": [
+                "Ochtendmisselijkheid kan toenemen",
+                "Frequent urineren",
+                "Stemmingswisselingen zijn gebruikelijk",
+                "Voedselaversies of verlangens kunnen beginnen"
+            ],
+            "tip": "Eet kleine, frequente maaltijden om met misselijkheid te helpen. Gember en vitamine B6 kunnen ochtendmisselijkheid verlichten."
+        },
+        "12": {
+            "sizeName": "Limoen",
+            "development": [
+                "Baby kan zuigbewegingen maken",
+                "Vingernagels vormen zich",
+                "Alle belangrijke organen zijn gevormd",
+                "Baby begint urine te produceren"
+            ],
+            "changes": [
+                "Misselijkheid kan beginnen af te nemen",
+                "Meer energie keert terug",
+                "Baarmoeder stijgt boven schaambeen",
+                "Risico op miskraam neemt af"
+            ],
+            "tip": "Goed moment voor tandheelkundige controle. Plan eerste trimester screening als je dat nog niet hebt gedaan."
+        },
+        "16": {
+            "sizeName": "Avocado",
+            "development": [
+                "Baby kan geluiden horen",
+                "Botten worden harder",
+                "Ogen bewegen",
+                "Bloedsomloopsysteem functioneert"
+            ],
+            "changes": [
+                "Je kunt baby bewegingen beginnen te voelen",
+                "Ronde ligament pijn kan optreden",
+                "Zwangerschapsgloed door verhoogde bloeddoorstroming",
+                "Neusverstopping is gebruikelijk"
+            ],
+            "tip": "Begin op je zij te slapen om bloedstroom naar baby te verbeteren. Gebruik kussens voor ondersteuning."
+        },
+        "20": {
+            "sizeName": "Banaan",
+            "development": [
+                "Baby ontwikkelt smaakpapillen",
+                "Kan je stem herkennen",
+                "Haar groeit op het hoofd",
+                "Regelmatige slaappatronen ontwikkelen zich"
+            ],
+            "changes": [
+                "Halverwege de zwangerschap!",
+                "Rugpijn kan toenemen",
+                "Beenkrampen kunnen beginnen",
+                "Buik groeit zichtbaar"
+            ],
+            "tip": "Blijf gehydrateerd en doe zachte rekoefeningen. Dit is meestal wanneer de anatomie echo wordt gedaan."
+        },
+        "24": {
+            "sizeName": "Maïskolf",
+            "development": [
+                "Baby's longen ontwikkelen zich",
+                "Kan reageren op geluiden",
+                "Gezicht is volledig gevormd",
+                "Voet- en vingerafdrukken vormen zich"
+            ],
+            "changes": [
+                "Braxton Hicks contracties kunnen beginnen",
+                "Striae kunnen verschijnen",
+                "Zwelling in voeten en enkels",
+                "Brandend maagzuur kan toenemen"
+            ],
+            "tip": "Doe de glucosetolerantietest. Monitor baby's bewegingen - je zou nu regelmatige schopjes moeten voelen."
+        },
+        "28": {
+            "sizeName": "Aubergine",
+            "development": [
+                "Baby's ogen kunnen open en dicht gaan",
+                "Hersenen groeien snel",
+                "Kan dromen tijdens slaap",
+                "Oefent ademhalingsbewegingen"
+            ],
+            "changes": [
+                "Kortademigheid is gebruikelijk",
+                "Moeite met slapen",
+                "Frequente toiletbezoeken",
+                "Levendige dromen"
+            ],
+            "tip": "Begin met dagelijks schopjes tellen. Als je verminderde beweging opmerkt, neem contact op met je zorgverlener."
+        },
+        "32": {
+            "sizeName": "Kokosnoot",
+            "development": [
+                "Baby komt snel aan in gewicht",
+                "Oefent ademhalingsbewegingen",
+                "Botten worden harder",
+                "Baby kan in hoofdligging zijn"
+            ],
+            "changes": [
+                "Frequent urineren keert terug",
+                "Brandend maagzuur kan verergeren",
+                "Braxton Hicks worden merkbaarder",
+                "Moeite om comfortabele positie te vinden"
+            ],
+            "tip": "Pak je ziekenhuistas. Begin met bevallingscursussen als je dat nog niet hebt gedaan."
+        },
+        "36": {
+            "sizeName": "Romaine sla",
+            "development": [
+                "Baby's longen zijn bijna volgroeid",
+                "Hoofd kan zakken in bekken",
+                "Komt ongeveer een halve pond per week aan",
+                "De meeste donshaartjes zijn uitgevallen"
+            ],
+            "changes": [
+                "Verhoogde bekkendruk",
+                "Nesteldrang komt op",
+                "Je kunt baby voelen zakken",
+                "Mogelijke verlichting (gemakkelijker ademen)"
+            ],
+            "tip": "Ken de tekenen van bevalling. Maak je bevallingsplan af en bezoek het ziekenhuis indien mogelijk."
+        },
+        "40": {
+            "sizeName": "Pompoen",
+            "development": [
+                "Baby is voldragen!",
+                "Gemiddeld gewicht: 3,4 kg",
+                "Gemiddelde lengte: 51 cm",
+                "Klaar om geboren te worden!"
+            ],
+            "changes": [
+                "Mogelijk verlies van slijmprop",
+                "Vliezen kunnen breken",
+                "Regelmatige weeën signaleren bevalling",
+                "Sterke nesteldrang"
+            ],
+            "tip": "Rust zoveel mogelijk. Neem contact op met je zorgverlener wanneer de bevalling begint of als je zorgen hebt."
+        }
+    }
+}

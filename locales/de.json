@@ -1,0 +1,468 @@
+{
+    "app": {
+        "name": "Schwangerschaftsrechner",
+        "description": "Verfolgen Sie Ihre Schwangerschaft mit unserem umfassenden Rechner"
+    },
+    "nav": {
+        "home": "Startseite",
+        "calculator": "Rechner",
+        "weeklyGuide": "Wochenführer",
+        "nutrition": "Ernährung",
+        "tools": "Werkzeuge",
+        "forum": "Forum"
+    },
+    "hero": {
+        "title": "Verfolgen Sie Ihre Schwangerschaft",
+        "subtitle": "Berechnen Sie Ihren Geburtstermin und erhalten Sie personalisierte Tipps",
+        "calculateBtn": "Termin Berechnen",
+        "weeklyBtn": "Wochenführer"
+    },
+    "quickCalc": {
+        "title": "Schnellrechner",
+        "subtitle": "Geben Sie das Datum Ihrer letzten Periode ein",
+        "lmpLabel": "Letzte Periode",
+        "calculateBtn": "Berechnen",
+        "enterDate": "Bitte geben Sie das Datum Ihrer letzten Periode ein",
+        "invalidDate": "Bitte geben Sie ein gültiges Datum ein"
+    },
+    "results": {
+        "dueDate": "Geburtstermin",
+        "currentWeek": "Aktuelle Woche",
+        "daysRemaining": "Verbleibende Tage",
+        "trimester": "Trimester"
+    },
+    "common": {
+        "week": "Woche",
+        "weeks": "Wochen",
+        "days": "Tage",
+        "day": "Tag"
+    },
+    "features": {
+        "title": "Funktionen",
+        "calculator": {
+            "title": "Terminrechner",
+            "desc": "Berechnen Sie Ihren voraussichtlichen Geburtstermin"
+        },
+        "weeklyGuide": {
+            "title": "Wochenführer",
+            "desc": "Verfolgen Sie die Entwicklung Ihres Babys Woche für Woche"
+        },
+        "nutrition": {
+            "title": "Ernährungstipps",
+            "desc": "Personalisierte Ernährungsberatung für jedes Trimester"
+        },
+        "tools": {
+            "title": "Schwangerschaftswerkzeuge",
+            "desc": "Wehenzähler, Trittzähler und mehr"
+        },
+        "forum": {
+            "title": "Community-Forum",
+            "desc": "Verbinden Sie sich mit anderen Müttern"
+        },
+        "multilang": {
+            "title": "Mehrsprachig",
+            "desc": "Verfügbar in 38 Sprachen"
+        }
+    },
+    "trimester": {
+        "title": "Schwangerschaftsphasen",
+        "first": "Erstes Trimester",
+        "second": "Zweites Trimester",
+        "third": "Drittes Trimester",
+        "firstDesc": "Die Hauptorgane Ihres Babys beginnen sich zu bilden.",
+        "secondDesc": "Ihr Baby wächst schnell und Sie können die ersten Bewegungen spüren.",
+        "thirdDesc": "Ihr Baby bereitet sich auf die Geburt vor."
+    },
+    "download": {
+        "title": "App Herunterladen",
+        "subtitle": "Verfolgen Sie Ihre Schwangerschaft unterwegs",
+        "downloadOn": "Herunterladen auf",
+        "getItOn": "Verfügbar auf"
+    },
+    "footer": {
+        "description": "Ihr vertrauenswürdiger Begleiter während Ihrer Schwangerschaft.",
+        "quickLinks": "Schnelllinks",
+        "community": "Gemeinschaft",
+        "legal": "Rechtliches",
+        "blog": "Blog",
+        "faq": "FAQ",
+        "privacy": "Datenschutzrichtlinie",
+        "terms": "Nutzungsbedingungen",
+        "contact": "Kontakt",
+        "rights": "Alle Rechte vorbehalten."
+    },
+    "calculator": {
+        "title": "Schwangerschaftsrechner",
+        "subtitle": "Berechnen Sie Ihren Termin und verfolgen Sie Ihre Schwangerschaft",
+        "lmpMethod": "Letzte Periode",
+        "conceptionMethod": "Empfängnisdatum",
+        "ivfMethod": "IVF-Transferdatum",
+        "ultrasoundMethod": "Ultraschalldatum",
+        "cycleLength": "Zykluslänge (Tage)",
+        "selectMethod": "Methode auswählen",
+        "results": "Ihre Ergebnisse",
+        "conception": "Empfängnisdatum",
+        "firstTrimesterEnd": "Ende des ersten Trimesters",
+        "secondTrimesterEnd": "Ende des zweiten Trimesters",
+        "weekByWeek": "Woche für Woche Fortschritt"
+    },
+    "weeklyGuide": {
+        "title": "Wöchentlicher Schwangerschaftsführer",
+        "subtitle": "Erfahren Sie mehr über die Entwicklung Ihres Babys",
+        "babySize": "Babygröße",
+        "babyDevelopment": "Babyentwicklung",
+        "motherChanges": "Veränderungen in Ihrem Körper",
+        "tips": "Tipps für diese Woche",
+        "selectWeek": "Woche auswählen"
+    },
+    "nutrition": {
+        "title": "Schwangerschaftsernährung",
+        "subtitle": "Gesunde Ernährung während der Schwangerschaft",
+        "recommended": "Empfohlene Lebensmittel",
+        "avoid": "Zu vermeidende Lebensmittel",
+        "supplements": "Nahrungsergänzungsmittel",
+        "mealPlan": "Mahlzeitenplanung",
+        "hydration": "Bleiben Sie hydratisiert"
+    },
+    "tools": {
+        "title": "Schwangerschaftswerkzeuge",
+        "subtitle": "Nützliche Werkzeuge für Ihre Schwangerschaft",
+        "contractionTimer": "Wehenzähler",
+        "kickCounter": "Trittzähler",
+        "weightTracker": "Gewichtsverfolgung",
+        "appointmentTracker": "Terminverfolgung",
+        "babyNames": "Babynamen",
+        "hospitalBag": "Krankenhaus-Checkliste"
+    },
+    "forum": {
+        "title": "Community-Forum",
+        "subtitle": "Verbinden Sie sich mit anderen werdenden Müttern",
+        "categories": "Kategorien",
+        "recentPosts": "Neueste Beiträge",
+        "newPost": "Neuer Beitrag",
+        "replies": "Antworten",
+        "views": "Aufrufe",
+        "login": "Anmelden",
+        "register": "Registrieren",
+        "postTitle": "Titel",
+        "postContent": "Schreiben Sie Ihre Nachricht...",
+        "submit": "Absenden",
+        "cancel": "Abbrechen",
+        "allCategories": "Alle Kategorien",
+        "firstTrimester": "Erstes Trimester",
+        "secondTrimester": "Zweites Trimester",
+        "thirdTrimester": "Drittes Trimester",
+        "laborDelivery": "Wehen und Geburt",
+        "babyNames": "Babynamen",
+        "nutrition": "Ernährung und Gesundheit",
+        "relationships": "Beziehungen",
+        "workLife": "Arbeit und Karriere",
+        "general": "Allgemeine Diskussion"
+    },
+    "privacy": {
+        "subtitle": "Wie wir Ihre Informationen schützen",
+        "lastUpdated": "Letzte Aktualisierung: Dezember 2025",
+        "intro": "Bei Schwangerschaftsrechner nehmen wir Ihre Privatsphäre ernst.",
+        "infoCollect": "Gesammelte Informationen",
+        "personalInfo": "Persönliche Informationen",
+        "personalInfoDesc": "Wir können folgende Informationen sammeln:",
+        "info1": "Schwangerschaftsbezogene Daten",
+        "info2": "Gesundheitsverfolgungsdaten",
+        "info3": "Spracheinstellungen",
+        "info4": "Forenbeiträge",
+        "autoInfo": "Automatisch gesammelte Informationen",
+        "auto1": "Browsertyp und -version",
+        "auto2": "Geräteinformationen",
+        "auto3": "IP-Adresse",
+        "auto4": "Besuchte Seiten",
+        "howUse": "Verwendung der Informationen",
+        "useDesc": "Wir verwenden die Informationen um:",
+        "use1": "Unsere Dienste bereitzustellen",
+        "use2": "Ihre Erfahrung zu personalisieren",
+        "use3": "Ihre Einstellungen zu speichern",
+        "use4": "Die Nutzung zu analysieren",
+        "use5": "Auf Ihre Anfragen zu antworten",
+        "dataStorage": "Datenspeicherung",
+        "localStorage": "Lokale Speicherung",
+        "localStorageDesc": "Ihre Daten werden lokal auf Ihrem Gerät gespeichert.",
+        "security": "Datensicherheit",
+        "securityDesc": "Wir implementieren Sicherheitsmaßnahmen:",
+        "security1": "SSL-Verschlüsselung",
+        "security2": "Regelmäßige Sicherheitsaudits",
+        "security3": "Eingeschränkter Datenzugriff",
+        "security4": "Sichere Speicherpraktiken",
+        "cookies": "Cookies",
+        "cookiesDesc": "Wir verwenden Cookies um:",
+        "cookie1": "Ihre Einstellungen zu speichern",
+        "cookie2": "Sie angemeldet zu halten",
+        "cookie3": "Den Verkehr zu analysieren",
+        "rights": "Ihre Rechte",
+        "rightsDesc": "Sie haben das Recht:",
+        "right1": "Auf Ihre Daten zuzugreifen",
+        "right2": "Ihre Daten zu löschen",
+        "right3": "Das Tracking abzulehnen",
+        "right4": "Informationen anzufordern",
+        "children": "Datenschutz für Kinder",
+        "childrenDesc": "Unsere Dienste sind für Erwachsene bestimmt.",
+        "changes": "Änderungen der Richtlinie",
+        "changesDesc": "Wir können diese Richtlinie aktualisieren.",
+        "contact": "Kontakt",
+        "contactDesc": "Bei Fragen:",
+        "contactPage": "Oder besuchen Sie unsere"
+    },
+    "terms": {
+        "subtitle": "Bitte lesen Sie diese Bedingungen sorgfältig",
+        "lastUpdated": "Letzte Aktualisierung: Dezember 2025",
+        "intro": "Willkommen beim Schwangerschaftsrechner.",
+        "medicalDisclaimer": "Medizinischer Haftungsausschluss",
+        "medicalDisclaimerDesc": "Die bereitgestellten Informationen dienen nur zu Informationszwecken.",
+        "acceptance": "Annahme der Bedingungen",
+        "acceptanceDesc": "Durch die Nutzung unserer Dienste bestätigen Sie:",
+        "accept1": "Sie sind mindestens 18 Jahre alt",
+        "accept2": "Sie haben diese Bedingungen gelesen",
+        "accept3": "Sie akzeptieren diese Bedingungen",
+        "accept4": "Sie werden den Dienst legal nutzen",
+        "useOfService": "Nutzung des Dienstes",
+        "permitted": "Erlaubte Nutzung",
+        "permittedDesc": "Sie können unsere Dienste nutzen um:",
+        "perm1": "Ihre Schwangerschaft zu berechnen und zu verfolgen",
+        "perm2": "Auf Bildungsinhalte zuzugreifen",
+        "perm3": "Schwangerschaftswerkzeuge zu nutzen",
+        "perm4": "An Foren teilzunehmen",
+        "prohibited": "Verbotene Nutzung",
+        "prohibitedDesc": "Sie dürfen nicht:",
+        "prohib1": "Den Dienst illegal nutzen",
+        "prohib2": "Unangemessene Inhalte posten",
+        "prohib3": "Unbefugten Zugriff versuchen",
+        "prohib4": "Den Dienst stören",
+        "prohib5": "Unsere Inhalte kopieren",
+        "prohib6": "Automatisierte Systeme verwenden",
+        "accuracy": "Genauigkeit der Informationen",
+        "accuracyDesc": "Obwohl wir uns um Genauigkeit bemühen:",
+        "acc1": "Berechnungen sind Schätzungen",
+        "acc2": "Jede Schwangerschaft ist einzigartig",
+        "acc3": "Informationen dienen Bildungszwecken",
+        "acc4": "Konsultieren Sie Ihren Arzt",
+        "community": "Community-Richtlinien",
+        "communityDesc": "Bei der Nutzung des Forums:",
+        "comm1": "Seien Sie respektvoll",
+        "comm2": "Geben Sie keine medizinischen Ratschläge",
+        "comm3": "Teilen Sie keine persönlichen Informationen",
+        "comm4": "Melden Sie unangemessene Inhalte",
+        "comm5": "Kein Spam",
+        "intellectual": "Geistiges Eigentum",
+        "intellectualDesc": "Alle Inhalte sind unser Eigentum.",
+        "liability": "Haftungsbeschränkung",
+        "liabilityDesc": "Wir haften nicht für:",
+        "liab1": "Indirekte Schäden",
+        "liab2": "Fehler in Berechnungen",
+        "liab3": "Entscheidungen basierend auf unseren Informationen",
+        "liab4": "Dienstunterbrechungen",
+        "liab5": "Datenverlust",
+        "changes": "Änderungen der Bedingungen",
+        "changesDesc": "Wir können diese Bedingungen ändern.",
+        "governing": "Anwendbares Recht",
+        "governingDesc": "Diese Bedingungen unterliegen dem anwendbaren Recht.",
+        "contact": "Kontakt",
+        "contactDesc": "Bei Fragen:",
+        "contactPage": "Oder besuchen Sie unsere"
+    },
+    "contact": {
+        "subtitle": "Wir würden gerne von Ihnen hören!",
+        "getInTouch": "Kontaktieren Sie uns",
+        "description": "Haben Sie Fragen? Wir sind hier um zu helfen!",
+        "email": "E-Mail",
+        "responseTime": "Antwortzeit",
+        "responseTimeDesc": "Wir antworten innerhalb von 24-48 Stunden",
+        "community": "Gemeinschaft",
+        "communityDesc": "Treten Sie unserem Forum bei",
+        "sendMessage": "Senden Sie uns eine Nachricht",
+        "name": "Ihr Name",
+        "emailLabel": "E-Mail-Adresse",
+        "subject": "Betreff",
+        "selectSubject": "Betreff auswählen",
+        "generalInquiry": "Allgemeine Anfrage",
+        "feedback": "Feedback",
+        "bugReport": "Fehler melden",
+        "featureRequest": "Funktionsanfrage",
+        "partnership": "Partnerschaft",
+        "other": "Sonstiges",
+        "message": "Ihre Nachricht",
+        "messagePlaceholder": "Wie können wir Ihnen helfen?",
+        "send": "Senden",
+        "thankYou": "Danke!",
+        "thankYouDesc": "Ihre Nachricht wurde erfolgreich gesendet!"
+    },
+    "faq": {
+        "q1": "Wie genau ist der Rechner?",
+        "a1": "Unser Rechner verwendet die Naegele-Regel. Es ist eine Schätzung.",
+        "q2": "Sind meine Daten sicher?",
+        "a2": "Ja! Ihre Daten werden lokal gespeichert.",
+        "q3": "Ist dies ein Ersatz für medizinischen Rat?",
+        "a3": "Nein. Konsultieren Sie immer Ihren Arzt.",
+        "q4": "Wie schlage ich eine Funktion vor?",
+        "a4": "Verwenden Sie das Kontaktformular!"
+    },
+    "weeks": {
+        "4": {
+            "sizeName": "Mohnsamen",
+            "development": [
+                "Die Blastozyste nistet sich in der Gebärmutterschleimhaut ein",
+                "Die Plazenta beginnt sich zu bilden",
+                "Die Fruchtblase beginnt sich zu entwickeln",
+                "Das Neuralrohr beginnt sich zu bilden"
+            ],
+            "changes": [
+                "Leichte Schmierblutungen können auftreten (Einnistungsblutung)",
+                "Brustempfindlichkeit kann beginnen",
+                "Müdigkeit ist häufig",
+                "Ausbleiben der Periode"
+            ],
+            "tip": "Beginnen Sie mit der Einnahme von pränatalen Vitaminen, falls noch nicht geschehen. Achten Sie auf ausreichend Folsäure (400-800 mcg täglich)."
+        },
+        "8": {
+            "sizeName": "Himbeere",
+            "development": [
+                "Gesichtszüge bilden sich (Augen, Nase, Mund)",
+                "Arme und Beine entwickeln sich",
+                "Das Herz schlägt mit etwa 150-170 bpm",
+                "Das Gehirn wächst schnell"
+            ],
+            "changes": [
+                "Morgendliche Übelkeit kann sich verstärken",
+                "Häufiges Wasserlassen",
+                "Stimmungsschwankungen sind häufig",
+                "Lebensmittelabneigungen oder Heißhunger können beginnen"
+            ],
+            "tip": "Essen Sie kleine, häufige Mahlzeiten, um bei Übelkeit zu helfen. Ingwer und Vitamin B6 können Morgenübelkeit lindern."
+        },
+        "12": {
+            "sizeName": "Limette",
+            "development": [
+                "Das Baby kann Saugbewegungen machen",
+                "Fingernägel bilden sich",
+                "Alle Hauptorgane haben sich gebildet",
+                "Das Baby beginnt Urin zu produzieren"
+            ],
+            "changes": [
+                "Übelkeit kann beginnen abzunehmen",
+                "Mehr Energie kehrt zurück",
+                "Die Gebärmutter erhebt sich über das Schambein",
+                "Das Fehlgeburtsrisiko sinkt"
+            ],
+            "tip": "Gute Zeit für eine zahnärztliche Kontrolle. Planen Sie das Ersttrimester-Screening, falls noch nicht geschehen."
+        },
+        "16": {
+            "sizeName": "Avocado",
+            "development": [
+                "Das Baby kann Geräusche hören",
+                "Die Knochen verhärten sich",
+                "Die Augen bewegen sich",
+                "Das Kreislaufsystem funktioniert"
+            ],
+            "changes": [
+                "Sie können beginnen, Babybewegungen zu spüren",
+                "Mutterbandschmerzen können auftreten",
+                "Schwangerschaftsglühen durch erhöhte Durchblutung",
+                "Nasenverstopfung ist häufig"
+            ],
+            "tip": "Beginnen Sie auf der Seite zu schlafen, um die Durchblutung zum Baby zu verbessern. Verwenden Sie Kissen zur Unterstützung."
+        },
+        "20": {
+            "sizeName": "Banane",
+            "development": [
+                "Das Baby entwickelt Geschmacksknospen",
+                "Kann Ihre Stimme erkennen",
+                "Haare wachsen auf dem Kopf",
+                "Regelmäßige Schlafmuster entwickeln sich"
+            ],
+            "changes": [
+                "Halbzeit der Schwangerschaft!",
+                "Rückenschmerzen können zunehmen",
+                "Beinkrämpfe können beginnen",
+                "Der Bauch wächst sichtbar"
+            ],
+            "tip": "Bleiben Sie hydratisiert und machen Sie sanfte Dehnübungen. Dies ist normalerweise der Zeitpunkt für die Anatomie-Ultraschalluntersuchung."
+        },
+        "24": {
+            "sizeName": "Maiskolben",
+            "development": [
+                "Die Lungen des Babys entwickeln sich",
+                "Kann auf Geräusche reagieren",
+                "Das Gesicht ist vollständig geformt",
+                "Fuß- und Fingerabdrücke bilden sich"
+            ],
+            "changes": [
+                "Braxton-Hicks-Kontraktionen können beginnen",
+                "Dehnungsstreifen können erscheinen",
+                "Schwellungen in Füßen und Knöcheln",
+                "Sodbrennen kann zunehmen"
+            ],
+            "tip": "Machen Sie den Glukosetoleranztest. Überwachen Sie die Bewegungen des Babys - Sie sollten jetzt regelmäßige Tritte spüren."
+        },
+        "28": {
+            "sizeName": "Aubergine",
+            "development": [
+                "Die Augen des Babys können sich öffnen und schließen",
+                "Das Gehirn wächst schnell",
+                "Kann während des Schlafs träumen",
+                "Übt Atembewegungen"
+            ],
+            "changes": [
+                "Kurzatmigkeit ist häufig",
+                "Schlafprobleme",
+                "Häufige Toilettengänge",
+                "Lebhafte Träume"
+            ],
+            "tip": "Beginnen Sie mit dem täglichen Tritte-Zählen. Wenn Sie verringerte Bewegungen bemerken, kontaktieren Sie Ihren Arzt."
+        },
+        "32": {
+            "sizeName": "Kokosnuss",
+            "development": [
+                "Das Baby nimmt schnell an Gewicht zu",
+                "Übt Atembewegungen",
+                "Die Knochen verhärten sich",
+                "Das Baby kann in Kopflage sein"
+            ],
+            "changes": [
+                "Häufiges Wasserlassen kehrt zurück",
+                "Sodbrennen kann sich verschlimmern",
+                "Braxton Hicks werden bemerkbarer",
+                "Schwierigkeiten, eine bequeme Position zu finden"
+            ],
+            "tip": "Packen Sie Ihre Krankenhaustasche. Beginnen Sie mit Geburtsvorbereitungskursen, falls noch nicht geschehen."
+        },
+        "36": {
+            "sizeName": "Römersalat",
+            "development": [
+                "Die Lungen des Babys sind fast ausgereift",
+                "Der Kopf kann ins Becken absinken",
+                "Nimmt etwa ein halbes Pfund pro Woche zu",
+                "Die meisten Lanugo-Haare sind ausgefallen"
+            ],
+            "changes": [
+                "Erhöhter Beckendruck",
+                "Nestbautrieb setzt ein",
+                "Sie können spüren, wie das Baby absinkt",
+                "Mögliche Erleichterung (leichteres Atmen)"
+            ],
+            "tip": "Kennen Sie die Anzeichen der Wehen. Finalisieren Sie Ihren Geburtsplan und besichtigen Sie das Krankenhaus wenn möglich."
+        },
+        "40": {
+            "sizeName": "Kürbis",
+            "development": [
+                "Das Baby ist termingerecht!",
+                "Durchschnittsgewicht: 3,4 kg",
+                "Durchschnittslänge: 51 cm",
+                "Bereit geboren zu werden!"
+            ],
+            "changes": [
+                "Möglicher Verlust des Schleimpfropfs",
+                "Die Fruchtblase kann platzen",
+                "Regelmäßige Wehen signalisieren Wehenbeginn",
+                "Starker Nestbautrieb"
+            ],
+            "tip": "Ruhen Sie sich so viel wie möglich aus. Kontaktieren Sie Ihren Arzt, wenn die Wehen beginnen oder wenn Sie Bedenken haben."
+        }
+    }
+}

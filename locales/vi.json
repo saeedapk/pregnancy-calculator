@@ -1,0 +1,468 @@
+{
+    "app": {
+        "name": "Máy Tính Mang Thai",
+        "description": "Theo dõi hành trình mang thai của bạn với máy tính mang thai toàn diện của chúng tôi"
+    },
+    "nav": {
+        "home": "Trang Chủ",
+        "calculator": "Máy Tính",
+        "weeklyGuide": "Hướng Dẫn Hàng Tuần",
+        "nutrition": "Dinh Dưỡng",
+        "tools": "Công Cụ",
+        "forum": "Diễn Đàn"
+    },
+    "hero": {
+        "title": "Theo Dõi Hành Trình Mang Thai Của Bạn",
+        "subtitle": "Tính ngày dự sinh, theo dõi tiến trình hàng tuần và nhận lời khuyên cá nhân hóa cho một thai kỳ khỏe mạnh",
+        "calculateBtn": "Tính Ngày Dự Sinh",
+        "weeklyBtn": "Hướng Dẫn Hàng Tuần"
+    },
+    "quickCalc": {
+        "title": "Máy Tính Mang Thai Nhanh",
+        "subtitle": "Nhập ngày kinh nguyệt cuối cùng của bạn",
+        "lmpLabel": "Kinh Nguyệt Cuối Cùng",
+        "calculateBtn": "Tính Toán",
+        "enterDate": "Vui lòng nhập ngày kinh nguyệt cuối cùng của bạn",
+        "invalidDate": "Vui lòng nhập ngày hợp lệ"
+    },
+    "results": {
+        "dueDate": "Ngày Dự Sinh",
+        "currentWeek": "Tuần Hiện Tại",
+        "daysRemaining": "Số Ngày Còn Lại",
+        "trimester": "Ba Tháng"
+    },
+    "common": {
+        "week": "Tuần",
+        "weeks": "tuần",
+        "days": "ngày",
+        "day": "Ngày"
+    },
+    "features": {
+        "title": "Tính Năng",
+        "calculator": {
+            "title": "Máy Tính Ngày Dự Sinh",
+            "desc": "Tính ngày dự sinh dự kiến của bạn dựa trên ngày kinh nguyệt cuối cùng"
+        },
+        "weeklyGuide": {
+            "title": "Hướng Dẫn Hàng Tuần",
+            "desc": "Theo dõi sự phát triển của bé theo từng tuần với thông tin chi tiết"
+        },
+        "nutrition": {
+            "title": "Lời Khuyên Dinh Dưỡng",
+            "desc": "Nhận lời khuyên dinh dưỡng cá nhân hóa cho từng ba tháng"
+        },
+        "tools": {
+            "title": "Công Cụ Mang Thai",
+            "desc": "Đồng hồ bấm giờ co thắt, bộ đếm cú đá, theo dõi cân nặng và nhiều hơn nữa"
+        },
+        "forum": {
+            "title": "Diễn Đàn Cộng Đồng",
+            "desc": "Kết nối với các bà mẹ khác và chia sẻ trải nghiệm của bạn"
+        },
+        "multilang": {
+            "title": "Đa Ngôn Ngữ",
+            "desc": "Có sẵn bằng 38 ngôn ngữ cho các bà mẹ trên toàn thế giới"
+        }
+    },
+    "trimester": {
+        "title": "Các Giai Đoạn Mang Thai",
+        "first": "Ba Tháng Đầu",
+        "second": "Ba Tháng Giữa",
+        "third": "Ba Tháng Cuối",
+        "firstDesc": "Các cơ quan chính của bé bắt đầu hình thành. Bạn có thể gặp tình trạng buồn nôn buổi sáng và mệt mỏi.",
+        "secondDesc": "Bé của bạn phát triển nhanh chóng và bạn có thể cảm thấy những chuyển động đầu tiên. Mức năng lượng thường được cải thiện.",
+        "thirdDesc": "Bé của bạn chuẩn bị cho việc sinh nở. Khi ngày dự sinh đến gần, bạn có thể gặp nhiều khó chịu hơn."
+    },
+    "download": {
+        "title": "Tải Ứng Dụng Di Động",
+        "subtitle": "Theo dõi thai kỳ của bạn mọi lúc mọi nơi với ứng dụng di động của chúng tôi",
+        "downloadOn": "Tải về trên",
+        "getItOn": "Tải về trên"
+    },
+    "footer": {
+        "description": "Người bạn đồng hành đáng tin cậy của bạn trong suốt hành trình mang thai.",
+        "quickLinks": "Liên Kết Nhanh",
+        "community": "Cộng Đồng",
+        "legal": "Pháp Lý",
+        "blog": "Blog",
+        "faq": "Câu Hỏi Thường Gặp",
+        "privacy": "Chính Sách Bảo Mật",
+        "terms": "Điều Khoản Dịch Vụ",
+        "contact": "Liên Hệ",
+        "rights": "Bảo lưu mọi quyền."
+    },
+    "calculator": {
+        "title": "Máy Tính Mang Thai",
+        "subtitle": "Tính ngày dự sinh và theo dõi thai kỳ của bạn",
+        "lmpMethod": "Kinh Nguyệt Cuối Cùng",
+        "conceptionMethod": "Ngày Thụ Thai",
+        "ivfMethod": "Ngày Chuyển Phôi IVF",
+        "ultrasoundMethod": "Ngày Siêu Âm",
+        "cycleLength": "Độ Dài Chu Kỳ (ngày)",
+        "selectMethod": "Chọn phương pháp tính toán",
+        "results": "Kết Quả Của Bạn",
+        "conception": "Ngày Thụ Thai",
+        "firstTrimesterEnd": "Kết Thúc Ba Tháng Đầu",
+        "secondTrimesterEnd": "Kết Thúc Ba Tháng Giữa",
+        "weekByWeek": "Tiến Trình Từng Tuần"
+    },
+    "weeklyGuide": {
+        "title": "Hướng Dẫn Mang Thai Hàng Tuần",
+        "subtitle": "Tìm hiểu về sự phát triển của bé mỗi tuần",
+        "babySize": "Kích Thước Bé",
+        "babyDevelopment": "Sự Phát Triển Của Bé",
+        "motherChanges": "Thay Đổi Trong Cơ Thể Bạn",
+        "tips": "Lời Khuyên Cho Tuần Này",
+        "selectWeek": "Chọn Tuần"
+    },
+    "nutrition": {
+        "title": "Dinh Dưỡng Mang Thai",
+        "subtitle": "Hướng dẫn ăn uống lành mạnh cho thai kỳ",
+        "recommended": "Thực Phẩm Khuyến Nghị",
+        "avoid": "Thực Phẩm Cần Tránh",
+        "supplements": "Thực Phẩm Bổ Sung",
+        "mealPlan": "Kế Hoạch Bữa Ăn",
+        "hydration": "Giữ Đủ Nước"
+    },
+    "tools": {
+        "title": "Công Cụ Mang Thai",
+        "subtitle": "Các công cụ hữu ích cho hành trình mang thai của bạn",
+        "contractionTimer": "Đồng Hồ Bấm Giờ Co Thắt",
+        "kickCounter": "Bộ Đếm Cú Đá",
+        "weightTracker": "Theo Dõi Cân Nặng",
+        "appointmentTracker": "Theo Dõi Lịch Hẹn",
+        "babyNames": "Tên Bé",
+        "hospitalBag": "Danh Sách Túi Đồ Đi Bệnh Viện"
+    },
+    "forum": {
+        "title": "Diễn Đàn Cộng Đồng",
+        "subtitle": "Kết nối với các bà mẹ mang thai khác",
+        "categories": "Danh Mục",
+        "recentPosts": "Bài Đăng Gần Đây",
+        "newPost": "Bài Đăng Mới",
+        "replies": "trả lời",
+        "views": "lượt xem",
+        "login": "Đăng Nhập",
+        "register": "Đăng Ký",
+        "postTitle": "Tiêu Đề Bài Đăng",
+        "postContent": "Viết tin nhắn của bạn...",
+        "submit": "Gửi",
+        "cancel": "Hủy",
+        "allCategories": "Tất Cả Danh Mục",
+        "firstTrimester": "Ba Tháng Đầu",
+        "secondTrimester": "Ba Tháng Giữa",
+        "thirdTrimester": "Ba Tháng Cuối",
+        "laborDelivery": "Chuyển Dạ & Sinh Nở",
+        "babyNames": "Tên Bé",
+        "nutrition": "Dinh Dưỡng & Sức Khỏe",
+        "relationships": "Mối Quan Hệ",
+        "workLife": "Công Việc & Sự Nghiệp",
+        "general": "Thảo Luận Chung"
+    },
+    "privacy": {
+        "subtitle": "Cách chúng tôi bảo vệ và xử lý thông tin của bạn",
+        "lastUpdated": "Cập Nhật Lần Cuối: Tháng 12 năm 2025",
+        "intro": "Tại Máy Tính Mang Thai, chúng tôi rất coi trọng quyền riêng tư của bạn. Chính sách bảo mật này giải thích cách chúng tôi thu thập, sử dụng và bảo vệ thông tin cá nhân của bạn khi bạn sử dụng trang web và dịch vụ của chúng tôi.",
+        "infoCollect": "Thông Tin Chúng Tôi Thu Thập",
+        "personalInfo": "Thông Tin Cá Nhân",
+        "personalInfoDesc": "Chúng tôi có thể thu thập thông tin sau khi bạn sử dụng dịch vụ của chúng tôi:",
+        "info1": "Các ngày liên quan đến mang thai (kinh nguyệt cuối cùng, ngày dự sinh)",
+        "info2": "Dữ liệu theo dõi sức khỏe (cân nặng, số lần đá, co thắt)",
+        "info3": "Tùy chọn ngôn ngữ",
+        "info4": "Bài đăng và bình luận trên diễn đàn (nếu sử dụng tính năng cộng đồng)",
+        "autoInfo": "Thông Tin Thu Thập Tự Động",
+        "auto1": "Loại và phiên bản trình duyệt",
+        "auto2": "Thông tin thiết bị",
+        "auto3": "Địa chỉ IP",
+        "auto4": "Các trang đã truy cập và thời gian sử dụng",
+        "howUse": "Cách Chúng Tôi Sử Dụng Thông Tin Của Bạn",
+        "useDesc": "Chúng tôi sử dụng thông tin thu thập được để:",
+        "use1": "Cung cấp và cải thiện dịch vụ theo dõi mang thai của chúng tôi",
+        "use2": "Cá nhân hóa trải nghiệm của bạn dựa trên giai đoạn mang thai",
+        "use3": "Lưu tùy chọn và tiến trình của bạn cục bộ trên thiết bị",
+        "use4": "Phân tích mô hình sử dụng để cải thiện trang web",
+        "use5": "Phản hồi các câu hỏi và yêu cầu hỗ trợ của bạn",
+        "dataStorage": "Lưu Trữ Dữ Liệu",
+        "localStorage": "Lưu Trữ Cục Bộ",
+        "localStorageDesc": "Hầu hết dữ liệu mang thai của bạn được lưu trữ cục bộ trên thiết bị của bạn bằng localStorage của trình duyệt. Điều này có nghĩa là thông tin sức khỏe nhạy cảm của bạn vẫn ở trên thiết bị của bạn và không được truyền đến máy chủ của chúng tôi.",
+        "security": "Bảo Mật Dữ Liệu",
+        "securityDesc": "Chúng tôi thực hiện các biện pháp bảo mật thích hợp để bảo vệ thông tin của bạn, bao gồm:",
+        "security1": "Mã hóa SSL cho tất cả việc truyền dữ liệu",
+        "security2": "Kiểm tra bảo mật định kỳ",
+        "security3": "Giới hạn quyền truy cập vào dữ liệu cá nhân",
+        "security4": "Thực hành lưu trữ dữ liệu an toàn",
+        "cookies": "Cookie",
+        "cookiesDesc": "Chúng tôi sử dụng cookie và công nghệ tương tự để:",
+        "cookie1": "Ghi nhớ tùy chọn ngôn ngữ của bạn",
+        "cookie2": "Giữ bạn đăng nhập (nếu có)",
+        "cookie3": "Phân tích lưu lượng truy cập trang web",
+        "rights": "Quyền Của Bạn",
+        "rightsDesc": "Bạn có quyền:",
+        "right1": "Truy cập dữ liệu cá nhân của bạn",
+        "right2": "Xóa dữ liệu của bạn (xóa bộ nhớ trình duyệt)",
+        "right3": "Từ chối theo dõi phân tích",
+        "right4": "Yêu cầu thông tin về dữ liệu chúng tôi nắm giữ",
+        "children": "Quyền Riêng Tư Trẻ Em",
+        "childrenDesc": "Dịch vụ của chúng tôi dành cho người lớn. Chúng tôi không cố ý thu thập thông tin từ trẻ em dưới 13 tuổi.",
+        "changes": "Thay Đổi Chính Sách Này",
+        "changesDesc": "Chúng tôi có thể cập nhật Chính sách bảo mật này theo thời gian. Chúng tôi sẽ thông báo cho bạn về bất kỳ thay đổi nào bằng cách đăng chính sách mới trên trang này và cập nhật ngày \"Cập nhật lần cuối\".",
+        "contact": "Liên Hệ",
+        "contactDesc": "Nếu bạn có bất kỳ câu hỏi nào về Chính sách bảo mật này, vui lòng liên hệ với chúng tôi tại:",
+        "contactPage": "Hoặc truy cập"
+    },
+    "terms": {
+        "subtitle": "Vui lòng đọc kỹ các điều khoản này trước khi sử dụng dịch vụ của chúng tôi",
+        "lastUpdated": "Cập Nhật Lần Cuối: Tháng 12 năm 2025",
+        "intro": "Chào mừng đến với Máy Tính Mang Thai. Bằng cách truy cập hoặc sử dụng trang web và dịch vụ của chúng tôi, bạn đồng ý bị ràng buộc bởi các Điều khoản dịch vụ này. Nếu bạn không đồng ý với các điều khoản này, vui lòng không sử dụng dịch vụ của chúng tôi.",
+        "medicalDisclaimer": "Tuyên Bố Từ Chối Trách Nhiệm Y Tế",
+        "medicalDisclaimerDesc": "Thông tin được cung cấp bởi Máy Tính Mang Thai chỉ nhằm mục đích thông tin chung và không nhằm thay thế lời khuyên, chẩn đoán hoặc điều trị y tế chuyên nghiệp. Luôn tìm kiếm lời khuyên của bác sĩ hoặc nhà cung cấp dịch vụ y tế có trình độ khác nếu bạn có bất kỳ câu hỏi nào liên quan đến tình trạng y tế.",
+        "acceptance": "Chấp Nhận Điều Khoản",
+        "acceptanceDesc": "Bằng cách sử dụng dịch vụ của chúng tôi, bạn xác nhận rằng:",
+        "accept1": "Bạn ít nhất 18 tuổi hoặc đang sử dụng dịch vụ dưới sự giám sát của cha mẹ",
+        "accept2": "Đã đọc và hiểu các Điều khoản dịch vụ này",
+        "accept3": "Đồng ý bị ràng buộc bởi các điều khoản này và Chính sách bảo mật của chúng tôi",
+        "accept4": "Sẽ chỉ sử dụng dịch vụ cho các mục đích hợp pháp",
+        "useOfService": "Sử Dụng Dịch Vụ",
+        "permitted": "Sử Dụng Được Phép",
+        "permittedDesc": "Bạn có thể sử dụng dịch vụ của chúng tôi để:",
+        "perm1": "Tính toán và theo dõi tiến trình mang thai của bạn",
+        "perm2": "Truy cập nội dung giáo dục về mang thai",
+        "perm3": "Sử dụng các công cụ mang thai (bộ đếm cú đá, đồng hồ bấm giờ co thắt, v.v.)",
+        "perm4": "Tham gia vào các diễn đàn cộng đồng (tuân theo hướng dẫn cộng đồng)",
+        "prohibited": "Sử Dụng Bị Cấm",
+        "prohibitedDesc": "Bạn không được:",
+        "prohib1": "Sử dụng dịch vụ cho bất kỳ mục đích bất hợp pháp nào",
+        "prohib2": "Đăng nội dung có hại, xúc phạm hoặc không phù hợp",
+        "prohib3": "Cố gắng truy cập trái phép vào hệ thống của chúng tôi",
+        "prohib4": "Can thiệp hoặc làm gián đoạn dịch vụ",
+        "prohib5": "Sao chép, sửa đổi hoặc phân phối nội dung của chúng tôi mà không có sự cho phép",
+        "prohib6": "Sử dụng hệ thống tự động để truy cập dịch vụ",
+        "accuracy": "Độ Chính Xác Của Thông Tin",
+        "accuracyDesc": "Mặc dù chúng tôi cố gắng cung cấp các tính toán và thông tin mang thai chính xác:",
+        "acc1": "Tính toán ngày dự sinh là ước tính dựa trên thời gian mang thai tiêu chuẩn (40 tuần)",
+        "acc2": "Mỗi thai kỳ là duy nhất và có thể khác với tính toán của chúng tôi",
+        "acc3": "Thông tin y tế được cung cấp chỉ nhằm mục đích giáo dục",
+        "acc4": "Luôn xác nhận các ngày và thông tin quan trọng với nhà cung cấp dịch vụ y tế của bạn",
+        "community": "Hướng Dẫn Cộng Đồng",
+        "communityDesc": "Khi sử dụng diễn đàn và các tính năng cộng đồng của chúng tôi:",
+        "comm1": "Tôn trọng và hỗ trợ người dùng khác",
+        "comm2": "Không cung cấp lời khuyên y tế - khuyến khích tìm kiếm sự giúp đỡ chuyên nghiệp",
+        "comm3": "Không chia sẻ thông tin cá nhân của người khác",
+        "comm4": "Báo cáo nội dung không phù hợp cho người điều hành",
+        "comm5": "Không spam hoặc đăng nội dung quảng cáo",
+        "intellectual": "Sở Hữu Trí Tuệ",
+        "intellectualDesc": "Tất cả nội dung trên Máy Tính Mang Thai, bao gồm nhưng không giới hạn ở văn bản, đồ họa, logo, biểu tượng, hình ảnh và phần mềm, là tài sản của Máy Tính Mang Thai và được bảo vệ bởi luật sở hữu trí tuệ.",
+        "liability": "Giới Hạn Trách Nhiệm",
+        "liabilityDesc": "Theo mức độ tối đa được phép theo luật, Máy Tính Mang Thai sẽ không chịu trách nhiệm về:",
+        "liab1": "Bất kỳ thiệt hại gián tiếp, ngẫu nhiên hoặc hậu quả nào",
+        "liab2": "Lỗi hoặc không chính xác trong tính toán hoặc nội dung",
+        "liab3": "Quyết định được đưa ra dựa trên thông tin từ dịch vụ của chúng tôi",
+        "liab4": "Gián đoạn dịch vụ hoặc vấn đề kỹ thuật",
+        "liab5": "Mất dữ liệu được lưu trữ cục bộ trên thiết bị của bạn",
+        "changes": "Thay Đổi Điều Khoản",
+        "changesDesc": "Chúng tôi có quyền sửa đổi các Điều khoản dịch vụ này bất cứ lúc nào. Các thay đổi sẽ có hiệu lực ngay sau khi được đăng lên trang web. Việc bạn tiếp tục sử dụng dịch vụ sau bất kỳ thay đổi nào cấu thành sự chấp nhận các điều khoản mới.",
+        "governing": "Luật Điều Chỉnh",
+        "governingDesc": "Các Điều khoản dịch vụ này sẽ được điều chỉnh và giải thích theo luật hiện hành, không xét đến các nguyên tắc xung đột pháp luật.",
+        "contact": "Liên Hệ",
+        "contactDesc": "Nếu bạn có bất kỳ câu hỏi nào về các Điều khoản dịch vụ này, vui lòng liên hệ với chúng tôi:",
+        "contactPage": "Hoặc truy cập"
+    },
+    "contact": {
+        "subtitle": "Chúng tôi rất muốn nghe từ bạn. Liên hệ với chúng tôi!",
+        "getInTouch": "Liên Hệ",
+        "description": "Có câu hỏi, phản hồi hoặc đề xuất? Chúng tôi ở đây để giúp đỡ! Điền vào biểu mẫu hoặc liên hệ trực tiếp với chúng tôi qua các kênh bên dưới.",
+        "email": "Email",
+        "responseTime": "Thời Gian Phản Hồi",
+        "responseTimeDesc": "Chúng tôi thường phản hồi trong vòng 24-48 giờ",
+        "community": "Cộng Đồng",
+        "communityDesc": "Tham gia diễn đàn cộng đồng của chúng tôi để kết nối với các bà mẹ khác",
+        "sendMessage": "Gửi Tin Nhắn Cho Chúng Tôi",
+        "name": "Tên Của Bạn",
+        "emailLabel": "Địa Chỉ Email",
+        "subject": "Chủ Đề",
+        "selectSubject": "Chọn một chủ đề",
+        "generalInquiry": "Câu Hỏi Chung",
+        "feedback": "Phản Hồi",
+        "bugReport": "Báo Cáo Lỗi",
+        "featureRequest": "Yêu Cầu Tính Năng",
+        "partnership": "Hợp Tác",
+        "other": "Khác",
+        "message": "Tin Nhắn Của Bạn",
+        "messagePlaceholder": "Cho chúng tôi biết chúng tôi có thể giúp bạn như thế nào...",
+        "send": "Gửi Tin Nhắn",
+        "thankYou": "Cảm Ơn!",
+        "thankYouDesc": "Tin nhắn của bạn đã được gửi thành công. Chúng tôi sẽ liên hệ lại với bạn sớm!"
+    },
+    "faq": {
+        "q1": "Máy tính ngày dự sinh chính xác đến mức nào?",
+        "a1": "Máy tính của chúng tôi sử dụng quy tắc Naegele tiêu chuẩn (LMP + 280 ngày). Nó cung cấp một ước tính, nhưng chỉ khoảng 5% trẻ được sinh vào đúng ngày dự sinh của chúng. Nhà cung cấp dịch vụ y tế của bạn có thể điều chỉnh ngày dự sinh của bạn dựa trên các phép đo siêu âm.",
+        "q2": "Dữ liệu của tôi có an toàn không?",
+        "a2": "Có! Hầu hết dữ liệu mang thai của bạn được lưu trữ cục bộ trên thiết bị của bạn bằng localStorage của trình duyệt. Điều này có nghĩa là thông tin sức khỏe nhạy cảm của bạn vẫn ở trên thiết bị của bạn và không được truyền đến máy chủ của chúng tôi.",
+        "q3": "Ứng dụng này có phải là sự thay thế cho lời khuyên y tế không?",
+        "a3": "Không. Máy Tính Mang Thai chỉ nhằm mục đích thông tin. Luôn tham khảo ý kiến nhà cung cấp dịch vụ y tế của bạn để được tư vấn y tế, chẩn đoán hoặc điều trị liên quan đến thai kỳ của bạn.",
+        "q4": "Làm thế nào tôi có thể đề xuất một tính năng mới?",
+        "a4": "Chúng tôi rất thích nghe từ người dùng! Sử dụng biểu mẫu liên hệ ở trên và chọn \"Yêu cầu tính năng\" làm chủ đề. Chúng tôi xem xét tất cả các đề xuất và ưu tiên các tính năng dựa trên nhu cầu của người dùng."
+    },
+    "weeks": {
+        "4": {
+            "sizeName": "Hạt anh túc",
+            "development": [
+                "Phôi nang cấy vào niêm mạc tử cung",
+                "Nhau thai bắt đầu hình thành",
+                "Túi ối bắt đầu phát triển",
+                "Ống thần kinh bắt đầu hình thành"
+            ],
+            "changes": [
+                "Có thể xuất hiện chảy máu nhẹ (chảy máu làm tổ)",
+                "Ngực có thể bắt đầu đau nhức",
+                "Mệt mỏi là điều bình thường",
+                "Trễ kinh"
+            ],
+            "tip": "Bắt đầu dùng vitamin tiền sản nếu bạn chưa dùng. Tập trung vào việc cung cấp đủ axit folic (400-800 mcg mỗi ngày)."
+        },
+        "8": {
+            "sizeName": "Quả mâm xôi",
+            "development": [
+                "Các đặc điểm khuôn mặt đang hình thành (mắt, mũi, miệng)",
+                "Tay và chân đang phát triển",
+                "Tim đập khoảng 150-170 nhịp mỗi phút",
+                "Não đang phát triển nhanh chóng"
+            ],
+            "changes": [
+                "Ốm nghén buổi sáng có thể trở nên nghiêm trọng hơn",
+                "Đi tiểu thường xuyên",
+                "Thay đổi tâm trạng là bình thường",
+                "Có thể bắt đầu ghét hoặc thèm ăn"
+            ],
+            "tip": "Ăn nhiều bữa nhỏ, thường xuyên để giúp giảm buồn nôn. Gừng và vitamin B6 có thể giúp giảm ốm nghén buổi sáng."
+        },
+        "12": {
+            "sizeName": "Chanh vàng",
+            "development": [
+                "Bé có thể thực hiện các chuyển động bú",
+                "Móng tay đang hình thành",
+                "Tất cả các cơ quan chính đã được hình thành",
+                "Bé bắt đầu sản xuất nước tiểu"
+            ],
+            "changes": [
+                "Buồn nôn có thể bắt đầu giảm",
+                "Năng lượng trở lại nhiều hơn",
+                "Tử cung nâng lên trên xương mu",
+                "Nguy cơ sẩy thai giảm"
+            ],
+            "tip": "Thời điểm tốt để kiểm tra nha khoa. Lên lịch khám sàng lọc tam cá nguyệt đầu nếu bạn chưa làm."
+        },
+        "16": {
+            "sizeName": "Quả bơ",
+            "development": [
+                "Bé có thể nghe thấy âm thanh",
+                "Xương đang cứng lại",
+                "Mắt đang chuyển động",
+                "Hệ tuần hoàn đang hoạt động"
+            ],
+            "changes": [
+                "Bạn có thể bắt đầu cảm nhận chuyển động của bé",
+                "Có thể xảy ra đau dây chằng tròn",
+                "Da rạng rỡ từ lưu lượng máu tăng",
+                "Nghẹt mũi là bình thường"
+            ],
+            "tip": "Bắt đầu ngủ nghiêng để lưu lượng máu tốt hơn đến bé. Sử dụng gối để hỗ trợ."
+        },
+        "20": {
+            "sizeName": "Quả chuối",
+            "development": [
+                "Bé đang phát triển vị giác",
+                "Có thể nhận ra giọng nói của bạn",
+                "Tóc đang mọc trên đầu",
+                "Mô hình giấc ngủ đều đặn đang phát triển"
+            ],
+            "changes": [
+                "Nửa chặng đường của thai kỳ!",
+                "Đau lưng có thể tăng",
+                "Chuột rút ở chân có thể bắt đầu",
+                "Bụng lớn lên rõ rệt"
+            ],
+            "tip": "Giữ đủ nước và thực hiện các động tác kéo giãn nhẹ nhàng. Đây thường là lúc thực hiện siêu âm quét giải phẫu."
+        },
+        "24": {
+            "sizeName": "Bắp ngô",
+            "development": [
+                "Phổi của bé đang phát triển",
+                "Có thể phản ứng với âm thanh",
+                "Khuôn mặt đã hình thành đầy đủ",
+                "Dấu chân và dấu vân tay đang hình thành"
+            ],
+            "changes": [
+                "Co thắt Braxton Hicks có thể bắt đầu",
+                "Rạn da có thể xuất hiện",
+                "Sưng ở bàn chân và mắt cá chân",
+                "Ợ nóng có thể tăng"
+            ],
+            "tip": "Làm xét nghiệm dung nạp glucose. Theo dõi chuyển động của bé - bây giờ bạn nên cảm nhận được các cú đá đều đặn."
+        },
+        "28": {
+            "sizeName": "Cà tím",
+            "development": [
+                "Mắt của bé có thể mở và đóng",
+                "Não đang phát triển nhanh chóng",
+                "Có thể mơ khi ngủ",
+                "Thực hành các chuyển động hô hấp"
+            ],
+            "changes": [
+                "Khó thở là bình thường",
+                "Khó ngủ",
+                "Đi vệ sinh thường xuyên hơn",
+                "Giấc mơ sống động"
+            ],
+            "tip": "Bắt đầu đếm cú đá hàng ngày. Nếu bạn nhận thấy chuyển động giảm, hãy liên hệ với nhà cung cấp dịch vụ y tế."
+        },
+        "32": {
+            "sizeName": "Quả dừa",
+            "development": [
+                "Bé đang tăng cân nhanh chóng",
+                "Thực hành các chuyển động hô hấp",
+                "Xương đang cứng lại",
+                "Bé có thể ở tư thế đầu xuống"
+            ],
+            "changes": [
+                "Đi tiểu thường xuyên trở lại",
+                "Ợ nóng có thể tăng",
+                "Braxton Hicks trở nên đáng chú ý hơn",
+                "Khó tìm tư thế thoải mái"
+            ],
+            "tip": "Chuẩn bị túi đồ đi bệnh viện. Bắt đầu tham gia các lớp sinh nở nếu bạn chưa tham gia."
+        },
+        "36": {
+            "sizeName": "Rau diếp romaine",
+            "development": [
+                "Phổi của bé gần như trưởng thành",
+                "Đầu có thể vào khung chậu",
+                "Tăng khoảng nửa cân mỗi tuần",
+                "Hầu hết lông tơ đã rụng"
+            ],
+            "changes": [
+                "Áp lực khung chậu tăng",
+                "Bản năng làm tổ bắt đầu",
+                "Có thể cảm thấy bé \"hạ\"",
+                "Có thể nhẹ nhõm hơn (thở dễ hơn)"
+            ],
+            "tip": "Biết các dấu hiệu chuyển dạ. Hoàn thiện kế hoạch sinh và tham quan bệnh viện nếu có thể."
+        },
+        "40": {
+            "sizeName": "Bí ngô",
+            "development": [
+                "Bé đủ tháng rồi!",
+                "Cân nặng trung bình: 7.5 pound",
+                "Chiều dài trung bình: 20 inch",
+                "Sẵn sàng để sinh!"
+            ],
+            "changes": [
+                "Có thể mất nút nhầy",
+                "Nước có thể vỡ",
+                "Co thắt đều đặn báo hiệu chuyển dạ",
+                "Thôi thúc làm tổ cực độ"
+            ],
+            "tip": "Nghỉ ngơi nhiều nhất có thể. Liên hệ với nhà cung cấp dịch vụ y tế nếu chuyển dạ bắt đầu hoặc nếu bạn có bất kỳ lo ngại nào."
+        }
+    }
+}

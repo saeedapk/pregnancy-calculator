@@ -1,0 +1,468 @@
+{
+    "app": {
+        "name": "Calculator de Sarcină",
+        "description": "Urmăriți-vă călătoria sarcinii cu calculatorul nostru cuprinzător de sarcină"
+    },
+    "nav": {
+        "home": "Acasă",
+        "calculator": "Calculator",
+        "weeklyGuide": "Ghid Săptămânal",
+        "nutrition": "Nutriție",
+        "tools": "Instrumente",
+        "forum": "Forum"
+    },
+    "hero": {
+        "title": "Urmăriți călătoria sarcinii dvs.",
+        "subtitle": "Calculați data nașterii, urmăriți progresul săptămânal și obțineți sfaturi personalizate pentru o sarcină sănătoasă",
+        "calculateBtn": "Calculează data nașterii",
+        "weeklyBtn": "Ghid Săptămânal"
+    },
+    "quickCalc": {
+        "title": "Calculator rapid de sarcină",
+        "subtitle": "Introduceți data ultimei menstruații",
+        "lmpLabel": "Ultima menstruație",
+        "calculateBtn": "Calculează",
+        "enterDate": "Vă rugăm să introduceți data ultimei menstruații",
+        "invalidDate": "Vă rugăm să introduceți o dată validă"
+    },
+    "results": {
+        "dueDate": "Data nașterii",
+        "currentWeek": "Săptămâna curentă",
+        "daysRemaining": "Zile rămase",
+        "trimester": "Trimestru"
+    },
+    "common": {
+        "week": "Săptămână",
+        "weeks": "săptămâni",
+        "days": "zile",
+        "day": "Zi"
+    },
+    "features": {
+        "title": "Caracteristici",
+        "calculator": {
+            "title": "Calculator dată naștere",
+            "desc": "Calculați data estimată a nașterii pe baza ultimei menstruații"
+        },
+        "weeklyGuide": {
+            "title": "Ghid săptămânal",
+            "desc": "Urmăriți dezvoltarea bebelușului dvs. săptămână de săptămână cu informații detaliate"
+        },
+        "nutrition": {
+            "title": "Sfaturi de nutriție",
+            "desc": "Obțineți sfaturi personalizate de nutriție pentru fiecare trimestru"
+        },
+        "tools": {
+            "title": "Instrumente de sarcină",
+            "desc": "Cronometru contracții, numărător lovituri, tracker greutate și multe altele"
+        },
+        "forum": {
+            "title": "Forum comunitate",
+            "desc": "Conectați-vă cu alte mame și împărtășiți-vă experiențele"
+        },
+        "multilang": {
+            "title": "Multilingv",
+            "desc": "Disponibil în 38 de limbi pentru mame din întreaga lume"
+        }
+    },
+    "trimester": {
+        "title": "Etapele sarcinii",
+        "first": "Primul trimestru",
+        "second": "Al doilea trimestru",
+        "third": "Al treilea trimestru",
+        "firstDesc": "Organele majore ale bebelușului încep să se formeze. Puteți experimenta greață matinală și oboseală.",
+        "secondDesc": "Bebelușul dvs. crește rapid și puteți simți primele mișcări. Nivelurile de energie se îmbunătățesc adesea.",
+        "thirdDesc": "Bebelușul dvs. se pregătește pentru naștere. Puteți experimenta mai mult disconfort pe măsură ce data nașterii se apropie."
+    },
+    "download": {
+        "title": "Descărcați aplicația mobilă",
+        "subtitle": "Urmăriți-vă sarcina în mișcare cu aplicația noastră mobilă",
+        "downloadOn": "Descărcare pe",
+        "getItOn": "Obțineți pe"
+    },
+    "footer": {
+        "description": "Însoțitorul dvs. de încredere pe parcursul întregii sarcini.",
+        "quickLinks": "Link-uri rapide",
+        "community": "Comunitate",
+        "legal": "Legal",
+        "blog": "Blog",
+        "faq": "Întrebări frecvente",
+        "privacy": "Politica de confidențialitate",
+        "terms": "Termeni de utilizare",
+        "contact": "Contactați-ne",
+        "rights": "Toate drepturile rezervate."
+    },
+    "calculator": {
+        "title": "Calculator de sarcină",
+        "subtitle": "Calculați data nașterii și urmăriți sarcina",
+        "lmpMethod": "Ultima menstruație",
+        "conceptionMethod": "Data concepției",
+        "ivfMethod": "Data transferului FIV",
+        "ultrasoundMethod": "Data ecografiei",
+        "cycleLength": "Durata ciclului (zile)",
+        "selectMethod": "Selectați metoda de calcul",
+        "results": "Rezultatele dvs.",
+        "conception": "Data concepției",
+        "firstTrimesterEnd": "Sfârșitul primului trimestru",
+        "secondTrimesterEnd": "Sfârșitul celui de-al doilea trimestru",
+        "weekByWeek": "Progres săptămână de săptămână"
+    },
+    "weeklyGuide": {
+        "title": "Ghid săptămânal de sarcină",
+        "subtitle": "Aflați despre dezvoltarea bebelușului dvs. în fiecare săptămână",
+        "babySize": "Dimensiunea bebelușului",
+        "babyDevelopment": "Dezvoltarea bebelușului",
+        "motherChanges": "Schimbări în corpul dvs.",
+        "tips": "Sfaturi pentru această săptămână",
+        "selectWeek": "Selectați săptămâna"
+    },
+    "nutrition": {
+        "title": "Nutriție în sarcină",
+        "subtitle": "Ghid de alimentație sănătoasă pentru sarcină",
+        "recommended": "Alimente recomandate",
+        "avoid": "Alimente de evitat",
+        "supplements": "Suplimente",
+        "mealPlan": "Planificarea meselor",
+        "hydration": "Rămâneți hidratați"
+    },
+    "tools": {
+        "title": "Instrumente de sarcină",
+        "subtitle": "Instrumente utile pentru călătoria dvs. de sarcină",
+        "contractionTimer": "Cronometru contracții",
+        "kickCounter": "Numărător lovituri",
+        "weightTracker": "Tracker greutate",
+        "appointmentTracker": "Tracker programări",
+        "babyNames": "Nume pentru bebeluși",
+        "hospitalBag": "Lista de verificare geantă spital"
+    },
+    "forum": {
+        "title": "Forum comunitate",
+        "subtitle": "Conectați-vă cu alte viitoare mame",
+        "categories": "Categorii",
+        "recentPosts": "Postări recente",
+        "newPost": "Postare nouă",
+        "replies": "răspunsuri",
+        "views": "vizualizări",
+        "login": "Autentificare",
+        "register": "Înregistrare",
+        "postTitle": "Titlul postării",
+        "postContent": "Scrieți mesajul dvs...",
+        "submit": "Trimite",
+        "cancel": "Anulează",
+        "allCategories": "Toate categoriile",
+        "firstTrimester": "Primul trimestru",
+        "secondTrimester": "Al doilea trimestru",
+        "thirdTrimester": "Al treilea trimestru",
+        "laborDelivery": "Travaliu și naștere",
+        "babyNames": "Nume pentru bebeluși",
+        "nutrition": "Nutriție și sănătate",
+        "relationships": "Relații",
+        "workLife": "Muncă și carieră",
+        "general": "Discuție generală"
+    },
+    "privacy": {
+        "subtitle": "Cum protejăm și gestionăm informațiile dvs.",
+        "lastUpdated": "Ultima actualizare: Decembrie 2025",
+        "intro": "La Calculator de Sarcină, luăm în serios confidențialitatea dvs. Această Politică de confidențialitate explică cum colectăm, utilizăm și protejăm informațiile dvs. personale atunci când utilizați site-ul și serviciile noastre.",
+        "infoCollect": "Informații pe care le colectăm",
+        "personalInfo": "Informații personale",
+        "personalInfoDesc": "Putem colecta următoarele informații atunci când utilizați serviciile noastre:",
+        "info1": "Date legate de sarcină (ultima menstruație, data nașterii)",
+        "info2": "Date de urmărire a sănătății (greutate, numărători lovituri, contracții)",
+        "info3": "Preferințe de limbă",
+        "info4": "Postări și comentarii pe forum (dacă utilizați funcțiile comunității)",
+        "autoInfo": "Informații colectate automat",
+        "auto1": "Tipul și versiunea browserului",
+        "auto2": "Informații despre dispozitiv",
+        "auto3": "Adresa IP",
+        "auto4": "Pagini vizitate și timp petrecut",
+        "howUse": "Cum utilizăm informațiile dvs.",
+        "useDesc": "Utilizăm informațiile pe care le colectăm pentru a:",
+        "use1": "Furniza și îmbunătăți serviciile noastre de urmărire a sarcinii",
+        "use2": "Personaliza experiența dvs. pe baza stadiului sarcinii",
+        "use3": "Salva preferințele și progresul dvs. local pe dispozitivul dvs.",
+        "use4": "Analiza modelele de utilizare pentru a îmbunătăți site-ul nostru",
+        "use5": "Răspunde la întrebările și cererile dvs. de asistență",
+        "dataStorage": "Stocarea datelor",
+        "localStorage": "Stocare locală",
+        "localStorageDesc": "Majoritatea datelor dvs. de sarcină sunt stocate local pe dispozitivul dvs. folosind localStorage browserului. Aceasta înseamnă că informațiile dvs. sensibile de sănătate rămân pe dispozitivul dvs. și nu sunt transmise către serverele noastre.",
+        "security": "Securitatea datelor",
+        "securityDesc": "Implementăm măsuri de securitate adecvate pentru a vă proteja informațiile, inclusiv:",
+        "security1": "Criptare SSL pentru toată transmiterea datelor",
+        "security2": "Audituri de securitate regulate",
+        "security3": "Acces limitat la datele personale",
+        "security4": "Practici sigure de stocare a datelor",
+        "cookies": "Cookie-uri",
+        "cookiesDesc": "Utilizăm cookie-uri și tehnologii similare pentru a:",
+        "cookie1": "Reține preferința dvs. de limbă",
+        "cookie2": "Vă menține autentificat (dacă este cazul)",
+        "cookie3": "Analiza traficul site-ului",
+        "rights": "Drepturile dvs.",
+        "rightsDesc": "Aveți dreptul să:",
+        "right1": "Accesați datele dvs. personale",
+        "right2": "Ștergeți datele dvs. (ștergeți stocarea browserului)",
+        "right3": "Renunțați la urmărirea analitică",
+        "right4": "Solicitați informații despre datele pe care le deținem",
+        "children": "Confidențialitatea copiilor",
+        "childrenDesc": "Serviciile noastre sunt destinate adulților. Nu colectăm în mod deliberat informații de la copii sub 13 ani.",
+        "changes": "Modificări ale acestei politici",
+        "changesDesc": 'Putem actualiza din când în când această Politică de confidențialitate. Vă vom notifica despre orice modificări prin postarea noii politici pe această pagină și actualizarea datei 'Ultima actualizare".",
+        "contact": "Contactați-ne",
+        "contactDesc": "Dacă aveți întrebări despre această Politică de confidențialitate, vă rugăm să ne contactați la:",
+        "contactPage": "Sau vizitați"
+    },
+    "terms": {
+        "subtitle": "Vă rugăm să citiți acești termeni cu atenție înainte de a utiliza serviciile noastre",
+        "lastUpdated": "Ultima actualizare: Decembrie 2025",
+        "intro": "Bine ați venit la Calculator de Sarcină. Prin accesarea sau utilizarea site-ului și serviciilor noastre, sunteți de acord să fiți obligat de acești Termeni de utilizare. Dacă nu sunteți de acord cu acești termeni, vă rugăm să nu utilizați serviciile noastre.",
+        "medicalDisclaimer": "Declinare de responsabilitate medicală",
+        "medicalDisclaimerDesc": "Informațiile furnizate de Calculator de Sarcină sunt doar în scopuri informative generale și nu sunt destinate ca substitut pentru sfaturi medicale profesionale, diagnosticare sau tratament. Solicitați întotdeauna sfatul medicului dvs. sau al altui furnizor de asistență medicală calificat cu orice întrebări aveți referitoare la o afecțiune medicală.",
+        "acceptance": "Acceptarea termenilor",
+        "acceptanceDesc": "Prin utilizarea serviciilor noastre, confirmați că:",
+        "accept1": "Aveți cel puțin 18 ani sau utilizați serviciul sub supravegherea părinților",
+        "accept2": "Ați citit și ați înțeles acești Termeni de utilizare",
+        "accept3": "Sunteți de acord să fiți obligat de acești termeni și de Politica noastră de confidențialitate",
+        "accept4": "Veți utiliza serviciul doar în scopuri legale",
+        "useOfService": "Utilizarea serviciului",
+        "permitted": "Utilizare permisă",
+        "permittedDesc": "Puteți utiliza serviciile noastre pentru a:",
+        "perm1": "Calcula și urmări progresul sarcinii dvs.",
+        "perm2": "Accesa conținut educațional despre sarcină",
+        "perm3": "Utiliza instrumente de sarcină (numărător lovituri, cronometru contracții etc.)",
+        "perm4": "Participa la forumuri comunitare (sub rezerva ghidurilor comunității)",
+        "prohibited": "Utilizare interzisă",
+        "prohibitedDesc": "Nu aveți voie să:",
+        "prohib1": "Utilizați serviciul pentru orice scop ilegal",
+        "prohib2": "Postați conținut dăunător, ofensator sau inadecvat",
+        "prohib3": "Încercați să obțineți acces neautorizat la sistemele noastre",
+        "prohib4": "Interferați sau perturbați serviciul",
+        "prohib5": "Copiați, modificați sau distribuiți conținutul nostru fără permisiune",
+        "prohib6": "Utilizați sisteme automate pentru a accesa serviciul",
+        "accuracy": "Acuratețea informațiilor",
+        "accuracyDesc": "Deși ne străduim să furnizăm calcule și informații precise despre sarcină:",
+        "acc1": "Calculele datei nașterii sunt estimări bazate pe durata standard a sarcinii (40 de săptămâni)",
+        "acc2": "Fiecare sarcină este unică și poate varia de la calculele noastre",
+        "acc3": "Informațiile medicale furnizate sunt doar în scopuri educaționale",
+        "acc4": "Confirmați întotdeauna datele și informațiile importante cu furnizorul dvs. de asistență medicală",
+        "community": "Ghiduri comunitare",
+        "communityDesc": "Când utilizați forumul și funcțiile comunității noastre:",
+        "comm1": "Fiți respectuoși și susținători față de alți utilizatori",
+        "comm2": "Nu oferiți sfaturi medicale - încurajați căutarea ajutorului profesional",
+        "comm3": "Nu partajați informații personale ale altora",
+        "comm4": "Raportați conținut inadecvat moderatorilor",
+        "comm5": "Nu trimiteți spam sau conținut promoțional",
+        "intellectual": "Proprietate intelectuală",
+        "intellectualDesc": "Tot conținutul Calculator de Sarcină, inclusiv, dar fără a se limita la text, grafică, logo-uri, pictograme, imagini și software, este proprietatea Calculator de Sarcină și este protejat de legile privind proprietatea intelectuală.",
+        "liability": "Limitarea răspunderii",
+        "liabilityDesc": "În măsura maximă permisă de lege, Calculator de Sarcină nu va fi responsabil pentru:",
+        "liab1": "Orice daune indirecte, accidentale sau consecvente",
+        "liab2": "Erori sau inexactități în calcule sau conținut",
+        "liab3": "Decizii luate pe baza informațiilor din serviciul nostru",
+        "liab4": "Întreruperi de serviciu sau probleme tehnice",
+        "liab5": "Pierderea datelor stocate local pe dispozitivul dvs.",
+        "changes": "Modificări ale termenilor",
+        "changesDesc": "Ne rezervăm dreptul de a modifica acești Termeni de utilizare în orice moment. Modificările vor intra în vigoare imediat după postarea pe site. Utilizarea continuă a serviciului după orice modificări constituie acceptarea noilor termeni.",
+        "governing": "Legea aplicabilă",
+        "governingDesc": "Acești Termeni de utilizare vor fi reglementați și interpretați în conformitate cu legile aplicabile, fără a ține seama de principiile conflictului de legi.",
+        "contact": "Contactați-ne",
+        "contactDesc": "Dacă aveți întrebări despre acești Termeni de utilizare, vă rugăm să ne contactați:",
+        "contactPage": "Sau vizitați"
+    },
+    "contact": {
+        "subtitle": "Ne-ar plăcea să auzim de la dvs. Contactați-ne!",
+        "getInTouch": "Luați legătura",
+        "description": "Aveți întrebări, feedback sau sugestii? Suntem aici pentru a ajuta! Completați formularul sau contactați-ne direct prin canalele de mai jos.",
+        "email": "Email",
+        "responseTime": "Timp de răspuns",
+        "responseTimeDesc": "De obicei răspundem în 24-48 de ore",
+        "community": "Comunitate",
+        "communityDesc": "Alăturați-vă forumului nostru comunitar pentru a vă conecta cu alte mame",
+        "sendMessage": "Trimiteți-ne un mesaj",
+        "name": "Numele dvs.",
+        "emailLabel": "Adresa de email",
+        "subject": "Subiect",
+        "selectSubject": "Selectați un subiect",
+        "generalInquiry": "Întrebare generală",
+        "feedback": "Feedback",
+        "bugReport": "Raport eroare",
+        "featureRequest": "Solicitare funcție",
+        "partnership": "Parteneriat",
+        "other": "Altele",
+        "message": "Mesajul dvs.",
+        "messagePlaceholder": "Spuneți-ne cum vă putem ajuta...",
+        "send": "Trimite mesaj",
+        "thankYou": "Mulțumim!",
+        "thankYouDesc": "Mesajul dvs. a fost trimis cu succes. Vă vom contacta în curând!"
+    },
+    "faq": {
+        "q1": "Cât de precis este calculatorul datei nașterii?",
+        "a1": "Calculatorul nostru folosește regula standard Naegele (ultima menstruație + 280 de zile). Oferă o estimare, dar doar aproximativ 5% dintre bebeluși se nasc exact la termen. Furnizorul dvs. de asistență medicală poate ajusta data nașterii pe baza măsurătorilor ecografice.",
+        "q2": "Sunt datele mele sigure?",
+        "a2": "Da! Majoritatea datelor dvs. de sarcină sunt stocate local pe dispozitivul dvs. folosind localStorage browserului. Aceasta înseamnă că informațiile dvs. sensibile de sănătate rămân pe dispozitivul dvs. și nu sunt transmise către serverele noastre.",
+        "q3": "Este această aplicație un substitut pentru sfaturi medicale?",
+        "a3": "Nu. Calculator de Sarcină este doar în scopuri informative. Consultați întotdeauna furnizorul dvs. de asistență medicală pentru sfaturi medicale, diagnosticare sau tratament legate de sarcina dvs.",
+        "q4": "Cum pot sugera o nouă funcție?",
+        "a4": 'Ne place să auzim de la utilizatorii noștri! Utilizați formularul de contact de mai sus și selectați 'Solicitare funcție' ca subiect. Analizăm toate sugestiile și prioritizăm funcțiile pe baza cererii utilizatorilor.'
+    },
+    "weeks": {
+        "4": {
+            "sizeName": "Sămânță de mac",
+            "development": [
+                "Blastocistul se implantează în mucoasa uterului",
+                "Placenta începe să se formeze",
+                "Sacul amniotic începe să se dezvolte",
+                "Tubul neural începe să se formeze"
+            ],
+            "changes": [
+                "Pot apărea secreții ușoare (sângerare de implantare)",
+                "Sensibilitatea sânilor poate începe",
+                "Oboseala este frecventă",
+                "Menstruație întârziată"
+            ],
+            "tip": "Începeți să luați vitamine prenatale dacă nu ați făcut-o deja. Concentrați-vă pe obținerea suficientă de acid folic (400-800 mcg zilnic)."
+        },
+        "8": {
+            "sizeName": "Zmeură",
+            "development": [
+                "Trăsăturile faciale se formează (ochi, nas, gură)",
+                "Brațele și picioarele se dezvoltă",
+                "Inima bate la aproximativ 150-170 de bătăi pe minut",
+                "Creierul se dezvoltă rapid"
+            ],
+            "changes": [
+                "Greața matinală se poate intensifica",
+                "Urinare frecventă",
+                "Schimbările de dispoziție sunt frecvente",
+                "Aversiunile sau poftele alimentare pot începe"
+            ],
+            "tip": "Mâncați mese mici și frecvente pentru a ajuta la greață. Ghimbirul și vitamina B6 pot ajuta la reducerea greței matinale."
+        },
+        "12": {
+            "sizeName": "Lămâie verde",
+            "development": [
+                "Bebelușul poate face mișcări de supt",
+                "Unghiile se formează",
+                "Toate organele majore sunt formate",
+                "Bebelușul începe să producă urină"
+            ],
+            "changes": [
+                "Greața poate începe să scadă",
+                "Mai multă energie revine",
+                "Uterul se ridică deasupra osului pubian",
+                "Riscul de avort scade"
+            ],
+            "tip": "Moment bun pentru o verificare dentară. Programați screeningul primului trimestru dacă nu ați făcut-o deja."
+        },
+        "16": {
+            "sizeName": "Avocado",
+            "development": [
+                "Bebelușul poate auzi sunete",
+                "Oasele se întăresc",
+                "Ochii se mișcă",
+                "Sistemul circulator funcționează"
+            ],
+            "changes": [
+                "Puteți începe să simțiți mișcările bebelușului",
+                "Poate apărea durerea ligamentului rotund",
+                "Strălucirea sarcinii de la fluxul sanguin crescut",
+                "Congestia nazală este frecventă"
+            ],
+            "tip": "Începeți să dormiți pe o parte pentru un flux sanguin mai bun către bebeluș. Folosiți perne pentru sprijin."
+        },
+        "20": {
+            "sizeName": "Banană",
+            "development": [
+                "Bebelușul dezvoltă papile gustative",
+                "Poate recunoaște vocea dvs.",
+                "Părul crește pe cap",
+                "Se dezvoltă modele regulate de somn"
+            ],
+            "changes": [
+                "Jumătatea sarcinii!",
+                "Durerile de spate pot crește",
+                "Crampele în picioare pot începe",
+                "Burta crește vizibil"
+            ],
+            "tip": "Rămâneți hidratați și faceți stretching ușor. Acesta este de obicei momentul când se face ecografia anatomică."
+        },
+        "24": {
+            "sizeName": "Știulete de porumb",
+            "development": [
+                "Plămânii bebelușului se dezvoltă",
+                "Poate răspunde la sunete",
+                "Fața este complet formată",
+                "Se formează amprentele digitale și plantare"
+            ],
+            "changes": [
+                "Contracțiile Braxton Hicks pot începe",
+                "Vergeturile pot apărea",
+                "Umflarea picioarelor și gleznelor",
+                "Arsurile la stomac pot crește"
+            ],
+            "tip": "Faceți testul de toleranță la glucoză. Monitorizați mișcările bebelușului - ar trebui să simțiți lovituri regulate."
+        },
+        "28": {
+            "sizeName": "Vânătă",
+            "development": [
+                "Ochii bebelușului se pot deschide și închide",
+                "Creierul crește rapid",
+                "Poate visa în timpul somnului",
+                "Practică mișcări de respirație"
+            ],
+            "changes": [
+                "Respirația scurtă este frecventă",
+                "Probleme cu somnul",
+                "Vizite mai frecvente la toaletă",
+                "Vise vii"
+            ],
+            "tip": "Începeți să numărați loviturile zilnic. Dacă observați o scădere a mișcărilor, contactați furnizorul dvs. de asistență medicală."
+        },
+        "32": {
+            "sizeName": "Nucă de cocos",
+            "development": [
+                "Bebelușul ia în greutate rapid",
+                "Practică mișcări de respirație",
+                "Oasele se întăresc",
+                "Bebelușul poate fi în poziție cu capul în jos"
+            ],
+            "changes": [
+                "Urinarea frecventă revine",
+                "Arsurile la stomac pot crește",
+                "Contracțiile Braxton Hicks devin mai evidente",
+                "Dificultate în găsirea unei poziții confortabile"
+            ],
+            "tip": "Împachetați geanta de spital. Începeți să participați la cursurile de naștere dacă nu ați făcut-o deja."
+        },
+        "36": {
+            "sizeName": "Salată romaine",
+            "development": [
+                "Plămânii bebelușului sunt aproape maturi",
+                "Capul se poate angaja în pelvis",
+                "Câștigă aproximativ un sfert de kilogram pe săptămână",
+                "Cea mai mare parte a lanugo (păr fin) a căzut"
+            ],
+            "changes": [
+                "Presiune crescută pe pelvis",
+                "Instinctul de cuibărit apare",
+                'Puteți simți bebelușul \"coborând\",
+                "Posibilă ameliorare (respirație mai ușoară)"
+            ],
+            "tip": "Cunoașteți semnele travaliului. Finalizați planul de naștere și vizitați spitalul dacă este posibil."
+        },
+        "40": {
+            "sizeName": "Dovleac",
+            "development": [
+                "Bebelușul este la termen!",
+                "Greutate medie: 3,4 kg",
+                "Lungime medie: 51 cm",
+                "Gata pentru naștere!"
+            ],
+            "changes": [
+                "Posibilă pierdere a dopului de mucus",
+                "Apa poate să se spargă",
+                "Contracțiile regulate semnalează travaliul",
+                "Impuls extrem de cuibărit"
+            ],
+            "tip": "Odihniți-vă cât mai mult posibil. Contactați furnizorul dvs. de asistență medicală dacă începe travaliul sau dacă aveți îngrijorări."
+        }
+    }
+}

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="refresh" content="0;url=/en/">
+    <link rel="canonical" href="https://pregnacalc.com/en/">
+    <title>Redirecting...</title>
+    <script>
+        // Detect browser language and redirect
+        const browserLang = navigator.language.split('-')[0];
+        const supportedLangs = ['en', 'ar', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'ko', 'hi', 'bn', 'tr', 'nl', 'pl', 'sv', 'da', 'fi', 'no', 'el', 'he', 'th', 'vi', 'id', 'ms', 'fa', 'ur', 'uk', 'cs', 'ro', 'hu', 'sk', 'bg', 'hr', 'sr', 'sl', 'fil', 'lt', 'lv', 'et', 'sw', 'am'];
+        const targetLang = supportedLangs.includes(browserLang) ? browserLang : 'en';
+        window.location.href = '/' + targetLang + '/';
+    </script>
+</head>
+<body>
+    <p>Redirecting to <a href="/en/">English version</a>...</p>
+</body>
+</html>

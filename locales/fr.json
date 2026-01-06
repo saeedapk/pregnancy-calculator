@@ -1,0 +1,468 @@
+{
+    "app": {
+        "name": "Calculateur de Grossesse",
+        "description": "Suivez votre grossesse avec notre calculateur complet"
+    },
+    "nav": {
+        "home": "Accueil",
+        "calculator": "Calculateur",
+        "weeklyGuide": "Guide Hebdomadaire",
+        "nutrition": "Nutrition",
+        "tools": "Outils",
+        "forum": "Forum"
+    },
+    "hero": {
+        "title": "Suivez Votre Grossesse",
+        "subtitle": "Calculez votre date d'accouchement, suivez vos progrès et obtenez des conseils personnalisés",
+        "calculateBtn": "Calculer la Date",
+        "weeklyBtn": "Guide Hebdomadaire"
+    },
+    "quickCalc": {
+        "title": "Calculateur Rapide",
+        "subtitle": "Entrez la date de vos dernières règles",
+        "lmpLabel": "Dernières Règles",
+        "calculateBtn": "Calculer",
+        "enterDate": "Veuillez entrer la date de vos dernières règles",
+        "invalidDate": "Veuillez entrer une date valide"
+    },
+    "results": {
+        "dueDate": "Date Prévue",
+        "currentWeek": "Semaine Actuelle",
+        "daysRemaining": "Jours Restants",
+        "trimester": "Trimestre"
+    },
+    "common": {
+        "week": "Semaine",
+        "weeks": "semaines",
+        "days": "jours",
+        "day": "Jour"
+    },
+    "features": {
+        "title": "Fonctionnalités",
+        "calculator": {
+            "title": "Calculateur de Date",
+            "desc": "Calculez votre date d'accouchement prévue"
+        },
+        "weeklyGuide": {
+            "title": "Guide Hebdomadaire",
+            "desc": "Suivez le développement de votre bébé semaine par semaine"
+        },
+        "nutrition": {
+            "title": "Conseils Nutritionnels",
+            "desc": "Conseils nutritionnels personnalisés pour chaque trimestre"
+        },
+        "tools": {
+            "title": "Outils de Grossesse",
+            "desc": "Minuteur de contractions, compteur de coups et plus"
+        },
+        "forum": {
+            "title": "Forum Communautaire",
+            "desc": "Connectez-vous avec d'autres mamans"
+        },
+        "multilang": {
+            "title": "Multilingue",
+            "desc": "Disponible en 38 langues"
+        }
+    },
+    "trimester": {
+        "title": "Étapes de la Grossesse",
+        "first": "Premier Trimestre",
+        "second": "Deuxième Trimestre",
+        "third": "Troisième Trimestre",
+        "firstDesc": "Les organes majeurs de votre bébé commencent à se former.",
+        "secondDesc": "Votre bébé grandit rapidement et vous pouvez sentir les premiers mouvements.",
+        "thirdDesc": "Votre bébé se prépare pour la naissance."
+    },
+    "download": {
+        "title": "Téléchargez l'Application",
+        "subtitle": "Suivez votre grossesse partout",
+        "downloadOn": "Télécharger sur",
+        "getItOn": "Disponible sur"
+    },
+    "footer": {
+        "description": "Votre compagnon de confiance tout au long de votre grossesse.",
+        "quickLinks": "Liens Rapides",
+        "community": "Communauté",
+        "legal": "Mentions Légales",
+        "blog": "Blog",
+        "faq": "FAQ",
+        "privacy": "Politique de Confidentialité",
+        "terms": "Conditions d'Utilisation",
+        "contact": "Contactez-nous",
+        "rights": "Tous droits réservés."
+    },
+    "calculator": {
+        "title": "Calculateur de Grossesse",
+        "subtitle": "Calculez votre date et suivez votre grossesse",
+        "lmpMethod": "Dernières Règles",
+        "conceptionMethod": "Date de Conception",
+        "ivfMethod": "Date de Transfert FIV",
+        "ultrasoundMethod": "Date d'Échographie",
+        "cycleLength": "Durée du Cycle (jours)",
+        "selectMethod": "Sélectionnez la méthode",
+        "results": "Vos Résultats",
+        "conception": "Date de Conception",
+        "firstTrimesterEnd": "Fin du Premier Trimestre",
+        "secondTrimesterEnd": "Fin du Deuxième Trimestre",
+        "weekByWeek": "Progrès Semaine par Semaine"
+    },
+    "weeklyGuide": {
+        "title": "Guide Hebdomadaire de Grossesse",
+        "subtitle": "Découvrez le développement de votre bébé",
+        "babySize": "Taille du Bébé",
+        "babyDevelopment": "Développement du Bébé",
+        "motherChanges": "Changements dans Votre Corps",
+        "tips": "Conseils pour Cette Semaine",
+        "selectWeek": "Sélectionner la Semaine"
+    },
+    "nutrition": {
+        "title": "Nutrition de Grossesse",
+        "subtitle": "Guide alimentaire sain pour la grossesse",
+        "recommended": "Aliments Recommandés",
+        "avoid": "Aliments à Éviter",
+        "supplements": "Suppléments",
+        "mealPlan": "Plan de Repas",
+        "hydration": "Restez Hydratée"
+    },
+    "tools": {
+        "title": "Outils de Grossesse",
+        "subtitle": "Outils utiles pour votre grossesse",
+        "contractionTimer": "Minuteur de Contractions",
+        "kickCounter": "Compteur de Coups",
+        "weightTracker": "Suivi du Poids",
+        "appointmentTracker": "Suivi des Rendez-vous",
+        "babyNames": "Prénoms de Bébé",
+        "hospitalBag": "Liste pour la Maternité"
+    },
+    "forum": {
+        "title": "Forum Communautaire",
+        "subtitle": "Connectez-vous avec d'autres futures mamans",
+        "categories": "Catégories",
+        "recentPosts": "Publications Récentes",
+        "newPost": "Nouvelle Publication",
+        "replies": "réponses",
+        "views": "vues",
+        "login": "Connexion",
+        "register": "Inscription",
+        "postTitle": "Titre",
+        "postContent": "Écrivez votre message...",
+        "submit": "Soumettre",
+        "cancel": "Annuler",
+        "allCategories": "Toutes les Catégories",
+        "firstTrimester": "Premier Trimestre",
+        "secondTrimester": "Deuxième Trimestre",
+        "thirdTrimester": "Troisième Trimestre",
+        "laborDelivery": "Travail et Accouchement",
+        "babyNames": "Prénoms de Bébé",
+        "nutrition": "Nutrition et Santé",
+        "relationships": "Relations",
+        "workLife": "Travail et Carrière",
+        "general": "Discussion Générale"
+    },
+    "privacy": {
+        "subtitle": "Comment nous protégeons vos informations",
+        "lastUpdated": "Dernière mise à jour: Décembre 2025",
+        "intro": "Chez Calculateur de Grossesse, nous prenons votre vie privée au sérieux.",
+        "infoCollect": "Informations Collectées",
+        "personalInfo": "Informations Personnelles",
+        "personalInfoDesc": "Nous pouvons collecter les informations suivantes:",
+        "info1": "Dates liées à la grossesse",
+        "info2": "Données de suivi de santé",
+        "info3": "Préférences linguistiques",
+        "info4": "Publications sur le forum",
+        "autoInfo": "Informations Collectées Automatiquement",
+        "auto1": "Type et version du navigateur",
+        "auto2": "Informations sur l'appareil",
+        "auto3": "Adresse IP",
+        "auto4": "Pages visitées",
+        "howUse": "Utilisation des Informations",
+        "useDesc": "Nous utilisons les informations pour:",
+        "use1": "Fournir nos services",
+        "use2": "Personnaliser votre expérience",
+        "use3": "Sauvegarder vos préférences",
+        "use4": "Analyser l'utilisation",
+        "use5": "Répondre à vos demandes",
+        "dataStorage": "Stockage des Données",
+        "localStorage": "Stockage Local",
+        "localStorageDesc": "Vos données sont stockées localement sur votre appareil.",
+        "security": "Sécurité des Données",
+        "securityDesc": "Nous mettons en œuvre des mesures de sécurité:",
+        "security1": "Cryptage SSL",
+        "security2": "Audits de sécurité réguliers",
+        "security3": "Accès limité aux données",
+        "security4": "Pratiques de stockage sécurisées",
+        "cookies": "Cookies",
+        "cookiesDesc": "Nous utilisons des cookies pour:",
+        "cookie1": "Mémoriser vos préférences",
+        "cookie2": "Vous garder connecté",
+        "cookie3": "Analyser le trafic",
+        "rights": "Vos Droits",
+        "rightsDesc": "Vous avez le droit de:",
+        "right1": "Accéder à vos données",
+        "right2": "Supprimer vos données",
+        "right3": "Refuser le suivi",
+        "right4": "Demander des informations",
+        "children": "Vie Privée des Enfants",
+        "childrenDesc": "Nos services sont destinés aux adultes.",
+        "changes": "Modifications de la Politique",
+        "changesDesc": "Nous pouvons mettre à jour cette politique.",
+        "contact": "Contactez-nous",
+        "contactDesc": "Pour toute question:",
+        "contactPage": "Ou visitez notre"
+    },
+    "terms": {
+        "subtitle": "Veuillez lire attentivement ces conditions",
+        "lastUpdated": "Dernière mise à jour: Décembre 2025",
+        "intro": "Bienvenue sur Calculateur de Grossesse.",
+        "medicalDisclaimer": "Avertissement Médical",
+        "medicalDisclaimerDesc": "Les informations fournies sont à titre informatif uniquement.",
+        "acceptance": "Acceptation des Conditions",
+        "acceptanceDesc": "En utilisant nos services, vous confirmez que vous:",
+        "accept1": "Avez au moins 18 ans",
+        "accept2": "Avez lu ces conditions",
+        "accept3": "Acceptez ces conditions",
+        "accept4": "Utiliserez le service légalement",
+        "useOfService": "Utilisation du Service",
+        "permitted": "Utilisation Autorisée",
+        "permittedDesc": "Vous pouvez utiliser nos services pour:",
+        "perm1": "Calculer et suivre votre grossesse",
+        "perm2": "Accéder au contenu éducatif",
+        "perm3": "Utiliser les outils de grossesse",
+        "perm4": "Participer aux forums",
+        "prohibited": "Utilisation Interdite",
+        "prohibitedDesc": "Vous ne pouvez pas:",
+        "prohib1": "Utiliser le service illégalement",
+        "prohib2": "Publier du contenu inapproprié",
+        "prohib3": "Tenter d'accéder sans autorisation",
+        "prohib4": "Interférer avec le service",
+        "prohib5": "Copier notre contenu",
+        "prohib6": "Utiliser des systèmes automatisés",
+        "accuracy": "Exactitude des Informations",
+        "accuracyDesc": "Bien que nous nous efforcions d'être précis:",
+        "acc1": "Les calculs sont des estimations",
+        "acc2": "Chaque grossesse est unique",
+        "acc3": "Les informations sont éducatives",
+        "acc4": "Consultez votre médecin",
+        "community": "Règles de la Communauté",
+        "communityDesc": "En utilisant le forum:",
+        "comm1": "Soyez respectueux",
+        "comm2": "Ne donnez pas de conseils médicaux",
+        "comm3": "Ne partagez pas d'informations personnelles",
+        "comm4": "Signalez le contenu inapproprié",
+        "comm5": "Pas de spam",
+        "intellectual": "Propriété Intellectuelle",
+        "intellectualDesc": "Tout le contenu est notre propriété.",
+        "liability": "Limitation de Responsabilité",
+        "liabilityDesc": "Nous ne sommes pas responsables de:",
+        "liab1": "Dommages indirects",
+        "liab2": "Erreurs dans les calculs",
+        "liab3": "Décisions basées sur nos informations",
+        "liab4": "Interruptions de service",
+        "liab5": "Perte de données",
+        "changes": "Modifications des Conditions",
+        "changesDesc": "Nous pouvons modifier ces conditions.",
+        "governing": "Loi Applicable",
+        "governingDesc": "Ces conditions sont régies par la loi applicable.",
+        "contact": "Contactez-nous",
+        "contactDesc": "Pour toute question:",
+        "contactPage": "Ou visitez notre"
+    },
+    "contact": {
+        "subtitle": "Nous aimerions avoir de vos nouvelles!",
+        "getInTouch": "Contactez-nous",
+        "description": "Des questions? Nous sommes là pour vous aider!",
+        "email": "Email",
+        "responseTime": "Temps de Réponse",
+        "responseTimeDesc": "Nous répondons sous 24-48 heures",
+        "community": "Communauté",
+        "communityDesc": "Rejoignez notre forum",
+        "sendMessage": "Envoyez-nous un Message",
+        "name": "Votre Nom",
+        "emailLabel": "Adresse Email",
+        "subject": "Sujet",
+        "selectSubject": "Sélectionnez un sujet",
+        "generalInquiry": "Demande Générale",
+        "feedback": "Commentaires",
+        "bugReport": "Signaler un Bug",
+        "featureRequest": "Demande de Fonctionnalité",
+        "partnership": "Partenariat",
+        "other": "Autre",
+        "message": "Votre Message",
+        "messagePlaceholder": "Comment pouvons-nous vous aider?",
+        "send": "Envoyer",
+        "thankYou": "Merci!",
+        "thankYouDesc": "Votre message a été envoyé avec succès!"
+    },
+    "faq": {
+        "q1": "Quelle est la précision du calculateur?",
+        "a1": "Notre calculateur utilise la règle de Naegele. C'est une estimation.",
+        "q2": "Mes données sont-elles sécurisées?",
+        "a2": "Oui! Vos données sont stockées localement.",
+        "q3": "Est-ce un substitut aux conseils médicaux?",
+        "a3": "Non. Consultez toujours votre médecin.",
+        "q4": "Comment suggérer une fonctionnalité?",
+        "a4": "Utilisez le formulaire de contact!"
+    },
+    "weeks": {
+        "4": {
+            "sizeName": "Graine de pavot",
+            "development": [
+                "Le blastocyste s'implante dans la paroi utérine",
+                "Le placenta commence à se former",
+                "Le sac amniotique commence à se développer",
+                "Le tube neural commence à se former"
+            ],
+            "changes": [
+                "De légers saignements peuvent survenir (saignement d'implantation)",
+                "La sensibilité des seins peut commencer",
+                "La fatigue est courante",
+                "Absence de règles"
+            ],
+            "tip": "Commencez à prendre des vitamines prénatales si ce n'est pas déjà fait. Concentrez-vous sur un apport suffisant en acide folique (400-800 mcg par jour)."
+        },
+        "8": {
+            "sizeName": "Framboise",
+            "development": [
+                "Les traits du visage se forment (yeux, nez, bouche)",
+                "Les bras et les jambes se développent",
+                "Le cœur bat à environ 150-170 bpm",
+                "Le cerveau se développe rapidement"
+            ],
+            "changes": [
+                "Les nausées matinales peuvent s'intensifier",
+                "Mictions fréquentes",
+                "Les sautes d'humeur sont courantes",
+                "Les aversions ou envies alimentaires peuvent commencer"
+            ],
+            "tip": "Mangez des petits repas fréquents pour aider avec les nausées. Le gingembre et la vitamine B6 peuvent aider à soulager les nausées matinales."
+        },
+        "12": {
+            "sizeName": "Citron vert",
+            "development": [
+                "Le bébé peut faire des mouvements de succion",
+                "Les ongles se forment",
+                "Tous les organes principaux se sont formés",
+                "Le bébé commence à produire de l'urine"
+            ],
+            "changes": [
+                "Les nausées peuvent commencer à diminuer",
+                "Plus d'énergie revient",
+                "L'utérus s'élève au-dessus de l'os pubien",
+                "Le risque de fausse couche diminue"
+            ],
+            "tip": "Bon moment pour un contrôle dentaire. Planifiez le dépistage du premier trimestre si vous ne l'avez pas déjà fait."
+        },
+        "16": {
+            "sizeName": "Avocat",
+            "development": [
+                "Le bébé peut entendre des sons",
+                "Les os se durcissent",
+                "Les yeux bougent",
+                "Le système circulatoire fonctionne"
+            ],
+            "changes": [
+                "Vous pouvez commencer à sentir les mouvements du bébé",
+                "Des douleurs ligamentaires peuvent survenir",
+                "Éclat de grossesse dû à l'augmentation du flux sanguin",
+                "La congestion nasale est courante"
+            ],
+            "tip": "Commencez à dormir sur le côté pour améliorer le flux sanguin vers le bébé. Utilisez des oreillers pour le soutien."
+        },
+        "20": {
+            "sizeName": "Banane",
+            "development": [
+                "Le bébé développe des papilles gustatives",
+                "Peut reconnaître votre voix",
+                "Les cheveux poussent sur la tête",
+                "Des habitudes de sommeil régulières se développent"
+            ],
+            "changes": [
+                "À mi-chemin de la grossesse!",
+                "Les maux de dos peuvent augmenter",
+                "Les crampes aux jambes peuvent commencer",
+                "Le ventre grossit visiblement"
+            ],
+            "tip": "Restez hydratée et faites des exercices d'étirement doux. C'est généralement le moment de l'échographie anatomique."
+        },
+        "24": {
+            "sizeName": "Épi de maïs",
+            "development": [
+                "Les poumons du bébé se développent",
+                "Peut répondre aux sons",
+                "Le visage est entièrement formé",
+                "Les empreintes de pieds et digitales se forment"
+            ],
+            "changes": [
+                "Les contractions de Braxton Hicks peuvent commencer",
+                "Des vergetures peuvent apparaître",
+                "Gonflement des pieds et des chevilles",
+                "Les brûlures d'estomac peuvent augmenter"
+            ],
+            "tip": "Passez le test de tolérance au glucose. Surveillez les mouvements du bébé - vous devriez sentir des coups réguliers maintenant."
+        },
+        "28": {
+            "sizeName": "Aubergine",
+            "development": [
+                "Les yeux du bébé peuvent s'ouvrir et se fermer",
+                "Le cerveau se développe rapidement",
+                "Peut rêver pendant le sommeil",
+                "Pratique des mouvements respiratoires"
+            ],
+            "changes": [
+                "L'essoufflement est courant",
+                "Difficulté à dormir",
+                "Visites fréquentes aux toilettes",
+                "Rêves vifs"
+            ],
+            "tip": "Commencez à compter les coups quotidiennement. Si vous remarquez une diminution des mouvements, contactez votre médecin."
+        },
+        "32": {
+            "sizeName": "Noix de coco",
+            "development": [
+                "Le bébé prend du poids rapidement",
+                "Pratique des mouvements respiratoires",
+                "Les os se durcissent",
+                "Le bébé peut être en position tête en bas"
+            ],
+            "changes": [
+                "Les mictions fréquentes reviennent",
+                "Les brûlures d'estomac peuvent s'aggraver",
+                "Les Braxton Hicks deviennent plus perceptibles",
+                "Difficulté à trouver une position confortable"
+            ],
+            "tip": "Préparez votre sac pour la maternité. Commencez les cours de préparation à l'accouchement si ce n'est pas déjà fait."
+        },
+        "36": {
+            "sizeName": "Laitue romaine",
+            "development": [
+                "Les poumons du bébé sont presque matures",
+                "La tête peut descendre dans le bassin",
+                "Prend environ une demi-livre par semaine",
+                "La plupart du lanugo (poils fins) est tombé"
+            ],
+            "changes": [
+                "Pression pelvienne accrue",
+                "L'instinct de nidification se déclenche",
+                "Vous pouvez sentir le bébé descendre",
+                "Possible allègement (respiration plus facile)"
+            ],
+            "tip": "Connaissez les signes du travail. Finalisez votre plan de naissance et visitez l'hôpital si possible."
+        },
+        "40": {
+            "sizeName": "Citrouille",
+            "development": [
+                "Le bébé est à terme!",
+                "Poids moyen: 3,4 kg",
+                "Longueur moyenne: 51 cm",
+                "Prêt à naître!"
+            ],
+            "changes": [
+                "Perte possible du bouchon muqueux",
+                "La poche des eaux peut se rompre",
+                "Des contractions régulières signalent le travail",
+                "Forte envie de faire le nid"
+            ],
+            "tip": "Reposez-vous autant que possible. Contactez votre médecin lorsque le travail commence ou si vous avez des inquiétudes."
+        }
+    }
+}

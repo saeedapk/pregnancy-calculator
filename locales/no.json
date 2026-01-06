@@ -1,0 +1,468 @@
+{
+    "app": {
+        "name": "Graviditetskalkulator",
+        "description": "Følg graviditetsreisen din med vår omfattende graviditetskalkulator"
+    },
+    "nav": {
+        "home": "Hjem",
+        "calculator": "Kalkulator",
+        "weeklyGuide": "Ukentlig Guide",
+        "nutrition": "Ernæring",
+        "tools": "Verktøy",
+        "forum": "Forum"
+    },
+    "hero": {
+        "title": "Følg Din Graviditetsreise",
+        "subtitle": "Beregn terminsdatoen din, følg ukentlig fremgang og få personlige tips for en sunn graviditet",
+        "calculateBtn": "Beregn Terminsdato",
+        "weeklyBtn": "Ukentlig Guide"
+    },
+    "quickCalc": {
+        "title": "Rask Graviditetskalkulator",
+        "subtitle": "Skriv inn datoen for siste menstruasjon",
+        "lmpLabel": "Siste Menstruasjon",
+        "calculateBtn": "Beregn",
+        "enterDate": "Vennligst skriv inn datoen for siste menstruasjon",
+        "invalidDate": "Vennligst skriv inn en gyldig dato"
+    },
+    "results": {
+        "dueDate": "Terminsdato",
+        "currentWeek": "Nåværende Uke",
+        "daysRemaining": "Dager Igjen",
+        "trimester": "Trimester"
+    },
+    "common": {
+        "week": "Uke",
+        "weeks": "uker",
+        "days": "dager",
+        "day": "Dag"
+    },
+    "features": {
+        "title": "Funksjoner",
+        "calculator": {
+            "title": "Terminsdato Kalkulator",
+            "desc": "Beregn forventet terminsdato basert på siste menstruasjon"
+        },
+        "weeklyGuide": {
+            "title": "Ukentlig Guide",
+            "desc": "Følg babyens utvikling uke for uke med detaljert informasjon"
+        },
+        "nutrition": {
+            "title": "Ernæringstips",
+            "desc": "Få personlige ernæringsråd for hvert trimester"
+        },
+        "tools": {
+            "title": "Graviditetsverktøy",
+            "desc": "Rietimer, sparketeller, vektsporing og mer"
+        },
+        "forum": {
+            "title": "Fellesskapsforum",
+            "desc": "Få kontakt med andre mødre og del dine erfaringer"
+        },
+        "multilang": {
+            "title": "Flerspråklig",
+            "desc": "Tilgjengelig på 38 språk for mødre verden over"
+        }
+    },
+    "trimester": {
+        "title": "Graviditetsstadier",
+        "first": "Første Trimester",
+        "second": "Andre Trimester",
+        "third": "Tredje Trimester",
+        "firstDesc": "Babyens hovedorganer begynner å dannes. Du kan oppleve morgenkvalme og tretthet.",
+        "secondDesc": "Babyen din vokser raskt og du kan føle de første bevegelsene. Energinivået bedres ofte.",
+        "thirdDesc": "Babyen din forbereder seg på fødsel. Du kan oppleve mer ubehag når terminsdatoen nærmer seg."
+    },
+    "download": {
+        "title": "Last Ned Mobilappen",
+        "subtitle": "Følg graviditeten din på farten med vår mobilapp",
+        "downloadOn": "Last ned på",
+        "getItOn": "Få den på"
+    },
+    "footer": {
+        "description": "Din pålitelige følgesvenn gjennom hele graviditeten.",
+        "quickLinks": "Hurtiglenker",
+        "community": "Fellesskap",
+        "legal": "Juridisk",
+        "blog": "Blogg",
+        "faq": "FAQ",
+        "privacy": "Personvernpolicy",
+        "terms": "Vilkår for bruk",
+        "contact": "Kontakt Oss",
+        "rights": "Alle rettigheter forbeholdt."
+    },
+    "calculator": {
+        "title": "Graviditetskalkulator",
+        "subtitle": "Beregn terminsdatoen din og følg graviditeten",
+        "lmpMethod": "Siste Menstruasjon",
+        "conceptionMethod": "Unnfangelsesdato",
+        "ivfMethod": "IVF Overføringsdato",
+        "ultrasoundMethod": "Ultralyddato",
+        "cycleLength": "Sykluslengde (dager)",
+        "selectMethod": "Velg beregningsmetode",
+        "results": "Dine Resultater",
+        "conception": "Unnfangelsesdato",
+        "firstTrimesterEnd": "Første Trimester Slutter",
+        "secondTrimesterEnd": "Andre Trimester Slutter",
+        "weekByWeek": "Uke-for-Uke Fremgang"
+    },
+    "weeklyGuide": {
+        "title": "Ukentlig Graviditetsguide",
+        "subtitle": "Lær om babyens utvikling hver uke",
+        "babySize": "Babystørrelse",
+        "babyDevelopment": "Babyutvikling",
+        "motherChanges": "Endringer i Kroppen Din",
+        "tips": "Tips for Denne Uken",
+        "selectWeek": "Velg Uke"
+    },
+    "nutrition": {
+        "title": "Graviditetsernæring",
+        "subtitle": "Sunn kostholdsguide for graviditet",
+        "recommended": "Anbefalte Matvarer",
+        "avoid": "Matvarer å Unngå",
+        "supplements": "Kosttilskudd",
+        "mealPlan": "Måltidsplanlegging",
+        "hydration": "Hold Deg Hydrert"
+    },
+    "tools": {
+        "title": "Graviditetsverktøy",
+        "subtitle": "Nyttige verktøy for graviditetsreisen din",
+        "contractionTimer": "Rietimer",
+        "kickCounter": "Sparketeller",
+        "weightTracker": "Vektsporer",
+        "appointmentTracker": "Avtale Sporer",
+        "babyNames": "Babynavn",
+        "hospitalBag": "Sykehusveske Sjekkliste"
+    },
+    "forum": {
+        "title": "Fellesskapsforum",
+        "subtitle": "Få kontakt med andre vordende mødre",
+        "categories": "Kategorier",
+        "recentPosts": "Nylige Innlegg",
+        "newPost": "Nytt Innlegg",
+        "replies": "svar",
+        "views": "visninger",
+        "login": "Logg inn",
+        "register": "Registrer",
+        "postTitle": "Innlegg Tittel",
+        "postContent": "Skriv meldingen din...",
+        "submit": "Send inn",
+        "cancel": "Avbryt",
+        "allCategories": "Alle Kategorier",
+        "firstTrimester": "Første Trimester",
+        "secondTrimester": "Andre Trimester",
+        "thirdTrimester": "Tredje Trimester",
+        "laborDelivery": "Fødsel",
+        "babyNames": "Babynavn",
+        "nutrition": "Ernæring & Helse",
+        "relationships": "Forhold",
+        "workLife": "Jobb & Karriere",
+        "general": "Generell Diskusjon"
+    },
+    "privacy": {
+        "subtitle": "Hvordan vi beskytter og håndterer informasjonen din",
+        "lastUpdated": "Sist Oppdatert: Desember 2025",
+        "intro": "Hos Graviditetskalkulator tar vi personvernet ditt på alvor. Denne Personvernpolicyen forklarer hvordan vi samler inn, bruker og beskytter din personlige informasjon når du bruker nettstedet og tjenestene våre.",
+        "infoCollect": "Informasjon Vi Samler Inn",
+        "personalInfo": "Personlig Informasjon",
+        "personalInfoDesc": "Vi kan samle inn følgende informasjon når du bruker tjenestene våre:",
+        "info1": "Graviditetsrelaterte datoer (siste menstruasjon, terminsdato)",
+        "info2": "Helsesporingsdata (vekt, sparketellinger, rier)",
+        "info3": "Språkpreferanser",
+        "info4": "Foruminnlegg og kommentarer (hvis du bruker fellesskapsfunksjoner)",
+        "autoInfo": "Automatisk Innsamlet Informasjon",
+        "auto1": "Nettlesertype og versjon",
+        "auto2": "Enhetsinformasjon",
+        "auto3": "IP-adresse",
+        "auto4": "Besøkte sider og tid brukt",
+        "howUse": "Hvordan Vi Bruker Informasjonen Din",
+        "useDesc": "Vi bruker informasjonen vi samler inn til å:",
+        "use1": "Tilby og forbedre våre graviditetssporingstjenester",
+        "use2": "Personalisere opplevelsen din basert på graviditetsstadiet ditt",
+        "use3": "Lagre preferansene og fremgangen din lokalt på enheten din",
+        "use4": "Analysere bruksmønstre for å forbedre nettstedet vårt",
+        "use5": "Svare på forespørslene og støttehenvendelsene dine",
+        "dataStorage": "Datalagring",
+        "localStorage": "Lokal Lagring",
+        "localStorageDesc": "Mesteparten av graviditetsdataene dine lagres lokalt på enheten din ved hjelp av nettleser localStorage. Dette betyr at sensitiv helseinformasjon forblir på enheten din og ikke overføres til våre servere.",
+        "security": "Datasikkerhet",
+        "securityDesc": "Vi implementerer passende sikkerhetstiltak for å beskytte informasjonen din, inkludert:",
+        "security1": "SSL-kryptering for all dataoverføring",
+        "security2": "Regelmessige sikkerhetsrevisjoner",
+        "security3": "Begrenset tilgang til personlige data",
+        "security4": "Sikre datalagringspraksis",
+        "cookies": "Informasjonskapsler",
+        "cookiesDesc": "Vi bruker informasjonskapsler og lignende teknologier til å:",
+        "cookie1": "Huske språkpreferansen din",
+        "cookie2": "Holde deg innlogget (hvis aktuelt)",
+        "cookie3": "Analysere nettstedstrafikk",
+        "rights": "Dine Rettigheter",
+        "rightsDesc": "Du har rett til å:",
+        "right1": "Få tilgang til dine personlige data",
+        "right2": "Slette dataene dine (tømme nettleserlagring)",
+        "right3": "Melde deg ut av analysesporing",
+        "right4": "Be om informasjon om data vi har",
+        "children": "Barns Personvern",
+        "childrenDesc": "Våre tjenester er ment for voksne. Vi samler ikke bevisst inn informasjon fra barn under 13 år.",
+        "changes": "Endringer til Denne Policyen",
+        "changesDesc": "Vi kan oppdatere denne Personvernpolicyen fra tid til annen. Vi vil varsle deg om eventuelle endringer ved å legge ut den nye policyen på denne siden og oppdatere datoen \"Sist Oppdatert\".",
+        "contact": "Kontakt Oss",
+        "contactDesc": "Hvis du har spørsmål om denne Personvernpolicyen, vennligst kontakt oss på:",
+        "contactPage": "Eller besøk vår"
+    },
+    "terms": {
+        "subtitle": "Vennligst les disse vilkårene nøye før du bruker tjenestene våre",
+        "lastUpdated": "Sist Oppdatert: Desember 2025",
+        "intro": "Velkommen til Graviditetskalkulator. Ved å få tilgang til eller bruke nettstedet og tjenestene våre, samtykker du til å være bundet av disse Vilkårene for bruk. Hvis du ikke er enig i disse vilkårene, vennligst ikke bruk tjenestene våre.",
+        "medicalDisclaimer": "Medisinsk Ansvarsfraskrivelse",
+        "medicalDisclaimerDesc": "Informasjonen levert av Graviditetskalkulator er kun for generelle informasjonsformål og er ikke ment som erstatning for profesjonell medisinsk rådgivning, diagnose eller behandling. Søk alltid råd fra legen din eller annen kvalifisert helsepersonell med spørsmål du måtte ha angående en medisinsk tilstand.",
+        "acceptance": "Aksept av Vilkår",
+        "acceptanceDesc": "Ved å bruke tjenestene våre bekrefter du at du:",
+        "accept1": "Er minst 18 år eller bruker tjenesten under foreldretilsyn",
+        "accept2": "Har lest og forstått disse Vilkårene for bruk",
+        "accept3": "Samtykker til å være bundet av disse vilkårene og vår Personvernpolicy",
+        "accept4": "Kun vil bruke tjenesten til lovlige formål",
+        "useOfService": "Bruk av Tjeneste",
+        "permitted": "Tillatt Bruk",
+        "permittedDesc": "Du kan bruke tjenestene våre til å:",
+        "perm1": "Beregne og følge graviditetsfremgangen din",
+        "perm2": "Få tilgang til undervisningsinnhold om graviditet",
+        "perm3": "Bruke graviditetsverktøy (sparketeller, rietimer osv.)",
+        "perm4": "Delta i fellesskapsfora (underlagt fellesskapsretningslinjer)",
+        "prohibited": "Forbudt Bruk",
+        "prohibitedDesc": "Du kan ikke:",
+        "prohib1": "Bruke tjenesten til ulovlige formål",
+        "prohib2": "Legge ut skadelig, støtende eller upassende innhold",
+        "prohib3": "Forsøke å få uautorisert tilgang til systemene våre",
+        "prohib4": "Forstyrre eller avbryte tjenesten",
+        "prohib5": "Kopiere, endre eller distribuere innholdet vårt uten tillatelse",
+        "prohib6": "Bruke automatiserte systemer for å få tilgang til tjenesten",
+        "accuracy": "Nøyaktighet av Informasjon",
+        "accuracyDesc": "Selv om vi streber etter å gi nøyaktige graviditetsberegninger og informasjon:",
+        "acc1": "Terminsdato beregninger er estimater basert på standard graviditetsvarighet (40 uker)",
+        "acc2": "Hver graviditet er unik og kan variere fra våre beregninger",
+        "acc3": "Medisinsk informasjon leveres kun for utdanningsformål",
+        "acc4": "Bekreft alltid viktige datoer og informasjon med helsetjenesteleverandøren din",
+        "community": "Fellesskapsretningslinjer",
+        "communityDesc": "Når du bruker forumet og fellesskapsfunksjonene våre:",
+        "comm1": "Vær respektfull og støttende overfor andre brukere",
+        "comm2": "Ikke gi medisinsk råd - oppmuntre til å søke profesjonell hjelp",
+        "comm3": "Ikke del personlig informasjon om andre",
+        "comm4": "Rapporter upassende innhold til moderatorer",
+        "comm5": "Ikke send spam eller reklameinnhold",
+        "intellectual": "Immaterielle Rettigheter",
+        "intellectualDesc": "Alt innhold på Graviditetskalkulator, inkludert men ikke begrenset til tekst, grafikk, logoer, ikoner, bilder og programvare, er eiendom til Graviditetskalkulator og er beskyttet av lover om immaterielle rettigheter.",
+        "liability": "Ansvarsbegrensning",
+        "liabilityDesc": "I det fulle omfang tillatt ved lov skal Graviditetskalkulator ikke være ansvarlig for:",
+        "liab1": "Eventuelle indirekte, tilfeldige eller følgeskader",
+        "liab2": "Feil eller unøyaktigheter i beregninger eller innhold",
+        "liab3": "Beslutninger tatt basert på informasjon fra tjenesten vår",
+        "liab4": "Tjenesteavbrudd eller tekniske problemer",
+        "liab5": "Tap av data lagret lokalt på enheten din",
+        "changes": "Endringer til Vilkår",
+        "changesDesc": "Vi forbeholder oss retten til å endre disse Vilkårene for bruk når som helst. Endringer trer i kraft umiddelbart etter publisering på nettstedet. Din fortsatte bruk av tjenesten etter eventuelle endringer utgjør aksept av de nye vilkårene.",
+        "governing": "Gjeldende Lov",
+        "governingDesc": "Disse Vilkårene for bruk skal styres av og tolkes i samsvar med gjeldende lover, uten hensyn til lovkonflikt prinsipper.",
+        "contact": "Kontakt Oss",
+        "contactDesc": "Hvis du har spørsmål om disse Vilkårene for bruk, vennligst kontakt oss:",
+        "contactPage": "Eller besøk vår"
+    },
+    "contact": {
+        "subtitle": "Vi vil gjerne høre fra deg. Kontakt oss!",
+        "getInTouch": "Kontakt Oss",
+        "description": "Har du spørsmål, tilbakemeldinger eller forslag? Vi er her for å hjelpe! Fyll ut skjemaet eller kontakt oss direkte gjennom kanalene nedenfor.",
+        "email": "E-post",
+        "responseTime": "Svartid",
+        "responseTimeDesc": "Vi svarer vanligvis innen 24-48 timer",
+        "community": "Fellesskap",
+        "communityDesc": "Bli med i fellesskapsforumet vårt for å komme i kontakt med andre mødre",
+        "sendMessage": "Send oss en Melding",
+        "name": "Ditt Navn",
+        "emailLabel": "E-postadresse",
+        "subject": "Emne",
+        "selectSubject": "Velg et emne",
+        "generalInquiry": "Generell Henvendelse",
+        "feedback": "Tilbakemelding",
+        "bugReport": "Feilrapport",
+        "featureRequest": "Funksjonsforespørsel",
+        "partnership": "Partnerskap",
+        "other": "Annet",
+        "message": "Din Melding",
+        "messagePlaceholder": "Fortell oss hvordan vi kan hjelpe deg...",
+        "send": "Send Melding",
+        "thankYou": "Takk!",
+        "thankYouDesc": "Meldingen din er sendt. Vi kontakter deg snart!"
+    },
+    "faq": {
+        "q1": "Hvor nøyaktig er terminsdato kalkulatoren?",
+        "a1": "Vår kalkulator bruker standard Naegeles regel (siste menstruasjon + 280 dager). Den gir et estimat, men bare omkring 5% av babyer fødes på sin nøyaktige terminsdato. Helsetjenesteleverandøren din kan justere terminsdatoen din basert på ultralydmålinger.",
+        "q2": "Er dataene mine sikre?",
+        "a2": "Ja! Mesteparten av graviditetsdataene dine lagres lokalt på enheten din ved hjelp av nettleser localStorage. Dette betyr at sensitiv helseinformasjon forblir på enheten din og ikke overføres til våre servere.",
+        "q3": "Er denne appen en erstatning for medisinsk råd?",
+        "a3": "Nei. Graviditetskalkulator er kun for informasjonsformål. Konsulter alltid helsetjenesteleverandøren din for medisinsk råd, diagnose eller behandling relatert til graviditeten din.",
+        "q4": "Hvordan kan jeg foreslå en ny funksjon?",
+        "a4": "Vi elsker å høre fra brukerne våre! Bruk kontaktskjemaet ovenfor og velg \"Funksjonsforespørsel\" som emne. Vi vurderer alle forslag og prioriterer funksjoner basert på brukerforespørsel."
+    },
+    "weeks": {
+        "4": {
+            "sizeName": "Valmuefrø",
+            "development": [
+                "Blastocysten implanterer seg i livmorveggen",
+                "Morkaken begynner å danne seg",
+                "Fosterhinnene begynner å utvikle seg",
+                "Nevralrøret begynner å danne seg"
+            ],
+            "changes": [
+                "Lett blødning kan forekomme (innfestingsblødning)",
+                "Brystømhet kan begynne",
+                "Tretthet er vanlig",
+                "Uteblivende menstruasjon"
+            ],
+            "tip": "Begynn å ta prenatale vitaminer hvis du ikke allerede har gjort det. Fokuser på å få nok folsyre (400-800 mcg daglig)."
+        },
+        "8": {
+            "sizeName": "Bringebær",
+            "development": [
+                "Ansiktstrekk dannes (øyne, nese, munn)",
+                "Armer og ben utvikler seg",
+                "Hjertet slår rundt 150-170 slag per minutt",
+                "Hjernen vokser raskt"
+            ],
+            "changes": [
+                "Morgenkvalme kan forverres",
+                "Hyppig vannlating",
+                "Humørsvingninger er vanlige",
+                "Mataversjoner eller -trang kan begynne"
+            ],
+            "tip": "Spis små, hyppige måltider for å hjelpe med kvalme. Ingefær og vitamin B6 kan lindre morgenkvalme."
+        },
+        "12": {
+            "sizeName": "Lime",
+            "development": [
+                "Baby kan gjøre sugebevegelser",
+                "Fingernegler dannes",
+                "Alle hovedorganer er dannet",
+                "Baby begynner å produsere urin"
+            ],
+            "changes": [
+                "Kvalme kan begynne å avta",
+                "Mer energi kommer tilbake",
+                "Livmoren hever seg over skambeinet",
+                "Risikoen for spontanabort reduseres"
+            ],
+            "tip": "Godt tidspunkt for tannlegekontroll. Planlegg første trimester screening hvis du ikke allerede har gjort det."
+        },
+        "16": {
+            "sizeName": "Avokado",
+            "development": [
+                "Baby kan høre lyder",
+                "Beinene hardner",
+                "Øynene beveger seg",
+                "Sirkulasjonssystemet fungerer"
+            ],
+            "changes": [
+                "Du kan begynne å føle babys bevegelser",
+                "Rundt ligamentsmerter kan oppstå",
+                "Graviditetsglød fra økt blodgjennomstrømming",
+                "Nesetethet er vanlig"
+            ],
+            "tip": "Begynn å sove på siden for å forbedre blodgjennomstrømmingen til baby. Bruk puter til støtte."
+        },
+        "20": {
+            "sizeName": "Banan",
+            "development": [
+                "Baby utvikler smaksknopper",
+                "Kan gjenkjenne stemmen din",
+                "Hår vokser på hodet",
+                "Regelmessige søvnmønstre utvikler seg"
+            ],
+            "changes": [
+                "Halvveis i svangerskapet!",
+                "Ryggsmerter kan øke",
+                "Beinkramper kan begynne",
+                "Magen vokser merkbart"
+            ],
+            "tip": "Hold deg hydrert og gjør milde tøyeøvelser. Dette er vanligvis når anatomiultralyd utføres."
+        },
+        "24": {
+            "sizeName": "Maiskolbe",
+            "development": [
+                "Babys lunger utvikler seg",
+                "Kan reagere på lyder",
+                "Ansiktet er fullt formet",
+                "Fot- og fingeravtrykk dannes"
+            ],
+            "changes": [
+                "Braxton Hicks-rier kan begynne",
+                "Strekkmærker kan oppstå",
+                "Hovning i føtter og ankler",
+                "Halsbrann kan øke"
+            ],
+            "tip": "Ta glukosetoleranse test. Overvåk babys bevegelser - du bør føle regelmessige spark nå."
+        },
+        "28": {
+            "sizeName": "Aubergine",
+            "development": [
+                "Babys øyne kan åpne og lukke seg",
+                "Hjernen vokser raskt",
+                "Kan drømme under søvn",
+                "Øver pustedretten"
+            ],
+            "changes": [
+                "Kortpustethet er vanlig",
+                "Vanskelig å sove",
+                "Hyppige toalettbesøk",
+                "Livlige drømmer"
+            ],
+            "tip": "Begynn å telle spark daglig. Hvis du merker redusert bevegelse, ta kontakt med helsetjenesteleverandøren din."
+        },
+        "32": {
+            "sizeName": "Kokosnøtt",
+            "development": [
+                "Baby tar raskt på i vekt",
+                "Øver pustedretten",
+                "Beinene hardner",
+                "Baby kan være i hodestilling"
+            ],
+            "changes": [
+                "Hyppig vannlating kommer tilbake",
+                "Halsbrann kan forverres",
+                "Braxton Hicks blir mer merkbare",
+                "Vanskelig å finne komfortabel posisjon"
+            ],
+            "tip": "Pakk sykehusveska. Begynn å delta på fødselsforberedende kurs hvis du ikke allerede har gjort det."
+        },
+        "36": {
+            "sizeName": "Romaine salat",
+            "development": [
+                "Babys lunger er nesten modne",
+                "Hodet kan senke seg i bekkenet",
+                "Tar på rundt et halvt pund per uke",
+                "Det meste av dunhår har falt av"
+            ],
+            "changes": [
+                "Økt bekkenpress",
+                "Redebyggingsinstinkt slår inn",
+                "Du kan føle baby senke seg",
+                "Mulig lettelse (lettere pust)"
+            ],
+            "tip": "Kjenn tegnene på fødsel. Ferdigstill fødselsplanen din og besøk sykehuset hvis mulig."
+        },
+        "40": {
+            "sizeName": "Gresskar",
+            "development": [
+                "Baby er fullbåren!",
+                "Gjennomsnittsvekt: 3,4 kg",
+                "Gjennomsnittslengde: 51 cm",
+                "Klar til å bli født!"
+            ],
+            "changes": [
+                "Mulig tap av slimplugg",
+                "Vannet kan gå",
+                "Regelmessige rier signalerer fødsel",
+                "Sterk redebyggingstrang"
+            ],
+            "tip": "Hvil så mye som mulig. Kontakt helsetjenesteleverandøren din når fødselen starter eller hvis du har bekymringer."
+        }
+    }
+}

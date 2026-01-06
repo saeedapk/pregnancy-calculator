@@ -1,0 +1,468 @@
+{
+    "app": {
+        "name": "Pregnancy Calculator",
+        "description": "Track your pregnancy journey with our comprehensive pregnancy calculator"
+    },
+    "nav": {
+        "home": "Home",
+        "calculator": "Calculator",
+        "weeklyGuide": "Weekly Guide",
+        "nutrition": "Nutrition",
+        "tools": "Tools",
+        "forum": "Forum"
+    },
+    "hero": {
+        "title": "Track Your Pregnancy Journey",
+        "subtitle": "Calculate your due date, track weekly progress, and get personalized tips for a healthy pregnancy",
+        "calculateBtn": "Calculate Due Date",
+        "weeklyBtn": "Weekly Guide"
+    },
+    "quickCalc": {
+        "title": "Quick Pregnancy Calculator",
+        "subtitle": "Enter your last menstrual period date",
+        "lmpLabel": "Last Menstrual Period",
+        "calculateBtn": "Calculate",
+        "enterDate": "Please enter your last menstrual period date",
+        "invalidDate": "Please enter a valid date"
+    },
+    "results": {
+        "dueDate": "Due Date",
+        "currentWeek": "Current Week",
+        "daysRemaining": "Days Remaining",
+        "trimester": "Trimester"
+    },
+    "common": {
+        "week": "Week",
+        "weeks": "weeks",
+        "days": "days",
+        "day": "Day"
+    },
+    "features": {
+        "title": "Features",
+        "calculator": {
+            "title": "Due Date Calculator",
+            "desc": "Calculate your expected due date based on your last menstrual period"
+        },
+        "weeklyGuide": {
+            "title": "Weekly Guide",
+            "desc": "Track your baby's development week by week with detailed information"
+        },
+        "nutrition": {
+            "title": "Nutrition Tips",
+            "desc": "Get personalized nutrition advice for each trimester"
+        },
+        "tools": {
+            "title": "Pregnancy Tools",
+            "desc": "Contraction timer, kick counter, weight tracker and more"
+        },
+        "forum": {
+            "title": "Community Forum",
+            "desc": "Connect with other moms and share your experiences"
+        },
+        "multilang": {
+            "title": "Multi-Language",
+            "desc": "Available in 38 languages for mothers worldwide"
+        }
+    },
+    "trimester": {
+        "title": "Pregnancy Stages",
+        "first": "First Trimester",
+        "second": "Second Trimester",
+        "third": "Third Trimester",
+        "firstDesc": "Your baby's major organs begin to form. You may experience morning sickness and fatigue.",
+        "secondDesc": "Your baby grows rapidly and you may feel the first movements. Energy levels often improve.",
+        "thirdDesc": "Your baby prepares for birth. You may experience more discomfort as your due date approaches."
+    },
+    "download": {
+        "title": "Get the Mobile App",
+        "subtitle": "Track your pregnancy on the go with our mobile app",
+        "downloadOn": "Download on the",
+        "getItOn": "Get it on"
+    },
+    "footer": {
+        "description": "Your trusted companion throughout your pregnancy journey.",
+        "quickLinks": "Quick Links",
+        "community": "Community",
+        "legal": "Legal",
+        "blog": "Blog",
+        "faq": "FAQ",
+        "privacy": "Privacy Policy",
+        "terms": "Terms of Service",
+        "contact": "Contact Us",
+        "rights": "All rights reserved."
+    },
+    "calculator": {
+        "title": "Pregnancy Calculator",
+        "subtitle": "Calculate your due date and track your pregnancy",
+        "lmpMethod": "Last Menstrual Period",
+        "conceptionMethod": "Conception Date",
+        "ivfMethod": "IVF Transfer Date",
+        "ultrasoundMethod": "Ultrasound Date",
+        "cycleLength": "Cycle Length (days)",
+        "selectMethod": "Select calculation method",
+        "results": "Your Results",
+        "conception": "Conception Date",
+        "firstTrimesterEnd": "First Trimester Ends",
+        "secondTrimesterEnd": "Second Trimester Ends",
+        "weekByWeek": "Week by Week Progress"
+    },
+    "weeklyGuide": {
+        "title": "Weekly Pregnancy Guide",
+        "subtitle": "Learn about your baby's development each week",
+        "babySize": "Baby Size",
+        "babyDevelopment": "Baby Development",
+        "motherChanges": "Changes in Your Body",
+        "tips": "Tips for This Week",
+        "selectWeek": "Select Week"
+    },
+    "nutrition": {
+        "title": "Pregnancy Nutrition",
+        "subtitle": "Healthy eating guide for pregnancy",
+        "recommended": "Recommended Foods",
+        "avoid": "Foods to Avoid",
+        "supplements": "Supplements",
+        "mealPlan": "Meal Planning",
+        "hydration": "Stay Hydrated"
+    },
+    "tools": {
+        "title": "Pregnancy Tools",
+        "subtitle": "Helpful tools for your pregnancy journey",
+        "contractionTimer": "Contraction Timer",
+        "kickCounter": "Kick Counter",
+        "weightTracker": "Weight Tracker",
+        "appointmentTracker": "Appointment Tracker",
+        "babyNames": "Baby Names",
+        "hospitalBag": "Hospital Bag Checklist"
+    },
+    "forum": {
+        "title": "Community Forum",
+        "subtitle": "Connect with other expecting mothers",
+        "categories": "Categories",
+        "recentPosts": "Recent Posts",
+        "newPost": "New Post",
+        "replies": "replies",
+        "views": "views",
+        "login": "Login",
+        "register": "Register",
+        "postTitle": "Post Title",
+        "postContent": "Write your message...",
+        "submit": "Submit",
+        "cancel": "Cancel",
+        "allCategories": "All Categories",
+        "firstTrimester": "First Trimester",
+        "secondTrimester": "Second Trimester",
+        "thirdTrimester": "Third Trimester",
+        "laborDelivery": "Labor & Delivery",
+        "babyNames": "Baby Names",
+        "nutrition": "Nutrition & Health",
+        "relationships": "Relationships",
+        "workLife": "Work & Career",
+        "general": "General Discussion"
+    },
+    "privacy": {
+        "subtitle": "How we protect and handle your information",
+        "lastUpdated": "Last Updated: December 2025",
+        "intro": "At Pregnancy Calculator, we take your privacy seriously. This Privacy Policy explains how we collect, use, and protect your personal information when you use our website and services.",
+        "infoCollect": "Information We Collect",
+        "personalInfo": "Personal Information",
+        "personalInfoDesc": "We may collect the following information when you use our services:",
+        "info1": "Pregnancy-related dates (last menstrual period, due date)",
+        "info2": "Health tracking data (weight, kick counts, contractions)",
+        "info3": "Language preferences",
+        "info4": "Forum posts and comments (if using community features)",
+        "autoInfo": "Automatically Collected Information",
+        "auto1": "Browser type and version",
+        "auto2": "Device information",
+        "auto3": "IP address",
+        "auto4": "Pages visited and time spent",
+        "howUse": "How We Use Your Information",
+        "useDesc": "We use the information we collect to:",
+        "use1": "Provide and improve our pregnancy tracking services",
+        "use2": "Personalize your experience based on your pregnancy stage",
+        "use3": "Save your preferences and progress locally on your device",
+        "use4": "Analyze usage patterns to improve our website",
+        "use5": "Respond to your inquiries and support requests",
+        "dataStorage": "Data Storage",
+        "localStorage": "Local Storage",
+        "localStorageDesc": "Most of your pregnancy data is stored locally on your device using browser localStorage. This means your sensitive health information stays on your device and is not transmitted to our servers.",
+        "security": "Data Security",
+        "securityDesc": "We implement appropriate security measures to protect your information, including:",
+        "security1": "SSL encryption for all data transmission",
+        "security2": "Regular security audits",
+        "security3": "Limited access to personal data",
+        "security4": "Secure data storage practices",
+        "cookies": "Cookies",
+        "cookiesDesc": "We use cookies and similar technologies to:",
+        "cookie1": "Remember your language preference",
+        "cookie2": "Keep you logged in (if applicable)",
+        "cookie3": "Analyze website traffic",
+        "rights": "Your Rights",
+        "rightsDesc": "You have the right to:",
+        "right1": "Access your personal data",
+        "right2": "Delete your data (clear browser storage)",
+        "right3": "Opt out of analytics tracking",
+        "right4": "Request information about data we hold",
+        "children": "Children's Privacy",
+        "childrenDesc": "Our services are intended for adults. We do not knowingly collect information from children under 13 years of age.",
+        "changes": "Changes to This Policy",
+        "changesDesc": "We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new policy on this page and updating the \"Last Updated\" date.",
+        "contact": "Contact Us",
+        "contactDesc": "If you have any questions about this Privacy Policy, please contact us at:",
+        "contactPage": "Or visit our"
+    },
+    "terms": {
+        "subtitle": "Please read these terms carefully before using our services",
+        "lastUpdated": "Last Updated: December 2025",
+        "intro": "Welcome to Pregnancy Calculator. By accessing or using our website and services, you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our services.",
+        "medicalDisclaimer": "Medical Disclaimer",
+        "medicalDisclaimerDesc": "The information provided by Pregnancy Calculator is for general informational purposes only and is not intended as a substitute for professional medical advice, diagnosis, or treatment. Always seek the advice of your physician or other qualified health provider with any questions you may have regarding a medical condition.",
+        "acceptance": "Acceptance of Terms",
+        "acceptanceDesc": "By using our services, you confirm that you:",
+        "accept1": "Are at least 18 years of age or using the service under parental supervision",
+        "accept2": "Have read and understood these Terms of Service",
+        "accept3": "Agree to be bound by these terms and our Privacy Policy",
+        "accept4": "Will use the service for lawful purposes only",
+        "useOfService": "Use of Service",
+        "permitted": "Permitted Use",
+        "permittedDesc": "You may use our services to:",
+        "perm1": "Calculate and track your pregnancy progress",
+        "perm2": "Access educational content about pregnancy",
+        "perm3": "Use pregnancy tools (kick counter, contraction timer, etc.)",
+        "perm4": "Participate in community forums (subject to community guidelines)",
+        "prohibited": "Prohibited Use",
+        "prohibitedDesc": "You may not:",
+        "prohib1": "Use the service for any illegal purpose",
+        "prohib2": "Post harmful, offensive, or inappropriate content",
+        "prohib3": "Attempt to gain unauthorized access to our systems",
+        "prohib4": "Interfere with or disrupt the service",
+        "prohib5": "Copy, modify, or distribute our content without permission",
+        "prohib6": "Use automated systems to access the service",
+        "accuracy": "Accuracy of Information",
+        "accuracyDesc": "While we strive to provide accurate pregnancy calculations and information:",
+        "acc1": "Due date calculations are estimates based on standard pregnancy duration (40 weeks)",
+        "acc2": "Every pregnancy is unique and may vary from our calculations",
+        "acc3": "Medical information provided is for educational purposes only",
+        "acc4": "Always confirm important dates and information with your healthcare provider",
+        "community": "Community Guidelines",
+        "communityDesc": "When using our forum and community features:",
+        "comm1": "Be respectful and supportive of other users",
+        "comm2": "Do not provide medical advice - encourage seeking professional help",
+        "comm3": "Do not share personal information of others",
+        "comm4": "Report inappropriate content to moderators",
+        "comm5": "Do not spam or post promotional content",
+        "intellectual": "Intellectual Property",
+        "intellectualDesc": "All content on Pregnancy Calculator, including but not limited to text, graphics, logos, icons, images, and software, is the property of Pregnancy Calculator and is protected by intellectual property laws.",
+        "liability": "Limitation of Liability",
+        "liabilityDesc": "To the fullest extent permitted by law, Pregnancy Calculator shall not be liable for:",
+        "liab1": "Any indirect, incidental, or consequential damages",
+        "liab2": "Errors or inaccuracies in calculations or content",
+        "liab3": "Decisions made based on information from our service",
+        "liab4": "Service interruptions or technical issues",
+        "liab5": "Loss of data stored locally on your device",
+        "changes": "Changes to Terms",
+        "changesDesc": "We reserve the right to modify these Terms of Service at any time. Changes will be effective immediately upon posting to the website. Your continued use of the service after any changes constitutes acceptance of the new terms.",
+        "governing": "Governing Law",
+        "governingDesc": "These Terms of Service shall be governed by and construed in accordance with applicable laws, without regard to conflicts of law principles.",
+        "contact": "Contact Us",
+        "contactDesc": "If you have any questions about these Terms of Service, please contact us:",
+        "contactPage": "Or visit our"
+    },
+    "contact": {
+        "subtitle": "We'd love to hear from you. Get in touch with us!",
+        "getInTouch": "Get in Touch",
+        "description": "Have questions, feedback, or suggestions? We're here to help! Fill out the form or reach out to us directly through the channels below.",
+        "email": "Email",
+        "responseTime": "Response Time",
+        "responseTimeDesc": "We typically respond within 24-48 hours",
+        "community": "Community",
+        "communityDesc": "Join our community forum to connect with other moms",
+        "sendMessage": "Send us a Message",
+        "name": "Your Name",
+        "emailLabel": "Email Address",
+        "subject": "Subject",
+        "selectSubject": "Select a subject",
+        "generalInquiry": "General Inquiry",
+        "feedback": "Feedback",
+        "bugReport": "Bug Report",
+        "featureRequest": "Feature Request",
+        "partnership": "Partnership",
+        "other": "Other",
+        "message": "Your Message",
+        "messagePlaceholder": "Tell us how we can help you...",
+        "send": "Send Message",
+        "thankYou": "Thank You!",
+        "thankYouDesc": "Your message has been sent successfully. We'll get back to you soon!"
+    },
+    "faq": {
+        "q1": "How accurate is the due date calculator?",
+        "a1": "Our calculator uses the standard Naegele's rule (LMP + 280 days). It provides an estimate, but only about 5% of babies are born on their exact due date. Your healthcare provider may adjust your due date based on ultrasound measurements.",
+        "q2": "Is my data secure?",
+        "a2": "Yes! Most of your pregnancy data is stored locally on your device using browser localStorage. This means your sensitive health information stays on your device and is not transmitted to our servers.",
+        "q3": "Is this app a substitute for medical advice?",
+        "a3": "No. Pregnancy Calculator is for informational purposes only. Always consult with your healthcare provider for medical advice, diagnosis, or treatment related to your pregnancy.",
+        "q4": "How can I suggest a new feature?",
+        "a4": "We love hearing from our users! Use the contact form above and select \"Feature Request\" as the subject. We review all suggestions and prioritize features based on user demand."
+    },
+    "weeks": {
+        "4": {
+            "sizeName": "Poppy seed",
+            "development": [
+                "The blastocyst implants in the uterine lining",
+                "The placenta begins to form",
+                "Amniotic sac starts developing",
+                "Neural tube begins forming"
+            ],
+            "changes": [
+                "Light spotting may occur (implantation bleeding)",
+                "Breast tenderness may begin",
+                "Fatigue is common",
+                "Missed period"
+            ],
+            "tip": "Start taking prenatal vitamins if you haven't already. Focus on getting enough folic acid (400-800 mcg daily)."
+        },
+        "8": {
+            "sizeName": "Raspberry",
+            "development": [
+                "Facial features are forming (eyes, nose, mouth)",
+                "Arms and legs are developing",
+                "Heart is beating at about 150-170 beats per minute",
+                "Brain is developing rapidly"
+            ],
+            "changes": [
+                "Morning sickness may intensify",
+                "Frequent urination",
+                "Mood swings are common",
+                "Food aversions or cravings may start"
+            ],
+            "tip": "Eat small, frequent meals to help with nausea. Ginger and vitamin B6 may help reduce morning sickness."
+        },
+        "12": {
+            "sizeName": "Lime",
+            "development": [
+                "Baby can make sucking movements",
+                "Fingernails are forming",
+                "All major organs are formed",
+                "Baby starts producing urine"
+            ],
+            "changes": [
+                "Nausea may start to decrease",
+                "More energy returning",
+                "Uterus rises above pubic bone",
+                "Risk of miscarriage decreases"
+            ],
+            "tip": "Good time for a dental checkup. Schedule your first trimester screening if you haven't already."
+        },
+        "16": {
+            "sizeName": "Avocado",
+            "development": [
+                "Baby can hear sounds",
+                "Bones are hardening",
+                "Eyes are moving",
+                "Circulatory system is working"
+            ],
+            "changes": [
+                "You may start to feel baby movements (quickening)",
+                "Round ligament pain may occur",
+                "Pregnancy glow from increased blood flow",
+                "Nasal congestion is common"
+            ],
+            "tip": "Start sleeping on your side for better blood flow to baby. Use pillows for support."
+        },
+        "20": {
+            "sizeName": "Banana",
+            "development": [
+                "Baby is developing taste buds",
+                "Can recognize your voice",
+                "Hair is growing on head",
+                "Regular sleep patterns developing"
+            ],
+            "changes": [
+                "Halfway point of pregnancy!",
+                "Backaches may increase",
+                "Leg cramps may begin",
+                "Belly is visibly growing"
+            ],
+            "tip": "Stay hydrated and do gentle stretches. This is typically when the anatomy scan ultrasound is done."
+        },
+        "24": {
+            "sizeName": "Ear of corn",
+            "development": [
+                "Baby's lungs are developing",
+                "Can respond to sounds",
+                "Face is fully formed",
+                "Footprints and fingerprints forming"
+            ],
+            "changes": [
+                "Braxton Hicks contractions may begin",
+                "Stretch marks may appear",
+                "Swelling in feet and ankles",
+                "Heartburn may increase"
+            ],
+            "tip": "Take your glucose tolerance test. Monitor baby's movements - you should feel regular kicks now."
+        },
+        "28": {
+            "sizeName": "Eggplant",
+            "development": [
+                "Baby's eyes can open and close",
+                "Brain is growing rapidly",
+                "Can dream during sleep",
+                "Practicing breathing movements"
+            ],
+            "changes": [
+                "Shortness of breath is common",
+                "Trouble sleeping",
+                "More frequent bathroom trips",
+                "Vivid dreams"
+            ],
+            "tip": "Start counting kicks daily. If you notice decreased movement, contact your healthcare provider."
+        },
+        "32": {
+            "sizeName": "Coconut",
+            "development": [
+                "Baby is gaining weight rapidly",
+                "Practicing breathing movements",
+                "Bones are hardening",
+                "Baby may be in head-down position"
+            ],
+            "changes": [
+                "Frequent urination returns",
+                "Heartburn may increase",
+                "Braxton Hicks become more noticeable",
+                "Difficulty finding comfortable position"
+            ],
+            "tip": "Pack your hospital bag. Start attending childbirth classes if you haven't already."
+        },
+        "36": {
+            "sizeName": "Romaine lettuce",
+            "development": [
+                "Baby's lungs are nearly mature",
+                "Head may engage in pelvis",
+                "Gaining about half a pound per week",
+                "Most of the lanugo (fine hair) has shed"
+            ],
+            "changes": [
+                "Increased pelvic pressure",
+                "Nesting instinct kicks in",
+                "May feel baby \"drop\"",
+                "Possible lightening (breathing easier)"
+            ],
+            "tip": "Know the signs of labor. Finalize your birth plan and tour the hospital if possible."
+        },
+        "40": {
+            "sizeName": "Pumpkin",
+            "development": [
+                "Baby is full term!",
+                "Average weight: 7.5 pounds",
+                "Average length: 20 inches",
+                "Ready for birth!"
+            ],
+            "changes": [
+                "Possible loss of mucus plug",
+                "Water may break",
+                "Regular contractions signal labor",
+                "Extreme nesting urge"
+            ],
+            "tip": "Rest as much as possible. Contact your healthcare provider if labor begins or if you have any concerns."
+        }
+    }
+}

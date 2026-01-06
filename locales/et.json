@@ -1,0 +1,468 @@
+{
+    "app": {
+        "name": "Raseduse kalkulaator",
+        "description": "Jälgige oma raseduse teekonda meie põhjaliku raseduse kalkulaatoriga"
+    },
+    "nav": {
+        "home": "Avaleht",
+        "calculator": "Kalkulaator",
+        "weeklyGuide": "Nädala juhend",
+        "nutrition": "Toitumine",
+        "tools": "Tööriistad",
+        "forum": "Foorum"
+    },
+    "hero": {
+        "title": "Jälgige oma raseduse teekonda",
+        "subtitle": "Arvutage sünnituse kuupäev, jälgige nädala edenemist ja saage isikupärastatud nõuandeid tervislikuks raseduseks",
+        "calculateBtn": "Arvuta sünnituse kuupäev",
+        "weeklyBtn": "Nädala juhend"
+    },
+    "quickCalc": {
+        "title": "Kiire raseduse kalkulaator",
+        "subtitle": "Sisestage viimase menstruatsiooni kuupäev",
+        "lmpLabel": "Viimane menstruatsioon",
+        "calculateBtn": "Arvuta",
+        "enterDate": "Palun sisestage viimase menstruatsiooni kuupäev",
+        "invalidDate": "Palun sisestage kehtiv kuupäev"
+    },
+    "results": {
+        "dueDate": "Sünnituse kuupäev",
+        "currentWeek": "Praegune nädal",
+        "daysRemaining": "Jäänud päevad",
+        "trimester": "Trimester"
+    },
+    "common": {
+        "week": "Nädal",
+        "weeks": "nädalat",
+        "days": "päeva",
+        "day": "Päev"
+    },
+    "features": {
+        "title": "Funktsioonid",
+        "calculator": {
+            "title": "Sünnituse kuupäeva kalkulaator",
+            "desc": "Arvutage eeldatav sünnituse kuupäev viimase menstruatsiooni põhjal"
+        },
+        "weeklyGuide": {
+            "title": "Nädala juhend",
+            "desc": "Jälgige oma beebi arengut nädal-nädalalt üksikasjaliku teabega"
+        },
+        "nutrition": {
+            "title": "Toitumise nõuanded",
+            "desc": "Saage isikupärastatud toitumise nõuandeid iga trimestri jaoks"
+        },
+        "tools": {
+            "title": "Raseduse tööriistad",
+            "desc": "Tõmmete taimer, löögi loendur, kaalujälgimine ja palju muud"
+        },
+        "forum": {
+            "title": "Kogukonna foorum",
+            "desc": "Võtke ühendust teiste emadega ja jagage oma kogemusi"
+        },
+        "multilang": {
+            "title": "Mitmekeelne",
+            "desc": "Saadaval 38 keeles emadele üle maailma"
+        }
+    },
+    "trimester": {
+        "title": "Raseduse etapid",
+        "first": "Esimene trimester",
+        "second": "Teine trimester",
+        "third": "Kolmas trimester",
+        "firstDesc": "Teie beebi põhielundid hakkavad kujunema. Võite kogeda hommikust iiveldust ja väsimust.",
+        "secondDesc": "Teie beebi kasvab kiiresti ja võite tunda esimesi liikumisi. Energiatase paraneb sageli.",
+        "thirdDesc": "Teie beebi valmistub sünniks. Võite kogeda rohkem ebamugavust, kui sünnituse kuupäev läheneb."
+    },
+    "download": {
+        "title": "Laadige alla mobiilirakendus",
+        "subtitle": "Jälgige oma rasedust teel olles meie mobiilirakendusega",
+        "downloadOn": "Laadige alla",
+        "getItOn": "Hankige see"
+    },
+    "footer": {
+        "description": "Teie usaldusväärne kaaslane kogu raseduse teekonna jooksul.",
+        "quickLinks": "Kiirlingid",
+        "community": "Kogukond",
+        "legal": "Juriidiline teave",
+        "blog": "Ajaveeb",
+        "faq": "KKK",
+        "privacy": "Privaatsuspoliitika",
+        "terms": "Kasutustingimused",
+        "contact": "Võtke meiega ühendust",
+        "rights": "Kõik õigused kaitstud."
+    },
+    "calculator": {
+        "title": "Raseduse kalkulaator",
+        "subtitle": "Arvutage sünnituse kuupäev ja jälgige oma rasedust",
+        "lmpMethod": "Viimane menstruatsioon",
+        "conceptionMethod": "Viljastumise kuupäev",
+        "ivfMethod": "IVF ülekande kuupäev",
+        "ultrasoundMethod": "Ultraheliuuringu kuupäev",
+        "cycleLength": "Tsükli pikkus (päevad)",
+        "selectMethod": "Valige arvutamismeetod",
+        "results": "Teie tulemused",
+        "conception": "Viljastumise kuupäev",
+        "firstTrimesterEnd": "Esimese trimestri lõpp",
+        "secondTrimesterEnd": "Teise trimestri lõpp",
+        "weekByWeek": "Nädal-nädalalised edusammud"
+    },
+    "weeklyGuide": {
+        "title": "Nädala raseduse juhend",
+        "subtitle": "Õppige oma beebi arengu kohta igal nädalal",
+        "babySize": "Beebi suurus",
+        "babyDevelopment": "Beebi areng",
+        "motherChanges": "Muutused teie kehas",
+        "tips": "Nõuanded selleks nädalaks",
+        "selectWeek": "Valige nädal"
+    },
+    "nutrition": {
+        "title": "Toitumine raseduse ajal",
+        "subtitle": "Tervisliku toitumise juhend raseduse ajal",
+        "recommended": "Soovitatavad toidud",
+        "avoid": "Toidud, mida vältida",
+        "supplements": "Toidulisandid",
+        "mealPlan": "Söögikordade planeerimine",
+        "hydration": "Jääge niisutatud"
+    },
+    "tools": {
+        "title": "Raseduse tööriistad",
+        "subtitle": "Kasulikud tööriistad teie raseduse teekonnaks",
+        "contractionTimer": "Tõmmete taimer",
+        "kickCounter": "Löögi loendur",
+        "weightTracker": "Kaalujälgimine",
+        "appointmentTracker": "Visiitide jälgimine",
+        "babyNames": "Beebi nimed",
+        "hospitalBag": "Haigla koti nimekiri"
+    },
+    "forum": {
+        "title": "Kogukonna foorum",
+        "subtitle": "Võtke ühendust teiste ootavate emadega",
+        "categories": "Kategooriad",
+        "recentPosts": "Viimased postitused",
+        "newPost": "Uus postitus",
+        "replies": "vastused",
+        "views": "vaatamised",
+        "login": "Logi sisse",
+        "register": "Registreeru",
+        "postTitle": "Postituse pealkiri",
+        "postContent": "Kirjutage oma sõnum...",
+        "submit": "Esita",
+        "cancel": "Tühista",
+        "allCategories": "Kõik kategooriad",
+        "firstTrimester": "Esimene trimester",
+        "secondTrimester": "Teine trimester",
+        "thirdTrimester": "Kolmas trimester",
+        "laborDelivery": "Sünnitus",
+        "babyNames": "Beebi nimed",
+        "nutrition": "Toitumine ja tervis",
+        "relationships": "Suhted",
+        "workLife": "Töö ja karjäär",
+        "general": "Üldine arutelu"
+    },
+    "privacy": {
+        "subtitle": "Kuidas me kaitsta ja käsitleme teie teavet",
+        "lastUpdated": "Viimati uuendatud: detsember 2025",
+        "intro": "Raseduse kalkulaatoris suhtume teie privaatsusesse tõsiselt. See privaatsuspoliitika selgitab, kuidas me kogume, kasutame ja kaitseme teie isikuandmeid, kui kasutate meie veebisaiti ja teenuseid.",
+        "infoCollect": "Teave, mida me kogume",
+        "personalInfo": "Isikuandmed",
+        "personalInfoDesc": "Kui kasutate meie teenuseid, võime koguda järgmist teavet:",
+        "info1": "Rasedusega seotud kuupäevad (viimane menstruatsioon, sünnituse kuupäev)",
+        "info2": "Tervise jälgimise andmed (kaal, löögi loendamine, tõmbed)",
+        "info3": "Keeleeelistused",
+        "info4": "Foorumi postitused ja kommentaarid (kui kasutate kogukonna funktsioone)",
+        "autoInfo": "Automaatselt kogutud teave",
+        "auto1": "Brauseri tüüp ja versioon",
+        "auto2": "Seadme teave",
+        "auto3": "IP-aadress",
+        "auto4": "Külastatud leheküljed ja veedetud aeg",
+        "howUse": "Kuidas me kasutame teie teavet",
+        "useDesc": "Me kasutame kogutud teavet:",
+        "use1": "Meie raseduse jälgimise teenuste pakkumiseks ja parandamiseks",
+        "use2": "Teie kogemuse isikupärastamiseks raseduse etapi põhjal",
+        "use3": "Teie eelistuste ja edusammude salvestamiseks kohalikult teie seadmes",
+        "use4": "Kasutamismustrite analüüsimiseks meie veebisaidi parandamiseks",
+        "use5": "Teie päringutele ja tugitaotlustele vastamiseks",
+        "dataStorage": "Andmete salvestamine",
+        "localStorage": "Kohalik salvestamine",
+        "localStorageDesc": "Enamik teie raseduse andmeid salvestatakse kohalikult teie seadmes brauseri localStorage abil. See tähendab, et teie tundlikud tervisandmed jäävad teie seadmesse ega edastata meie serveritesse.",
+        "security": "Andmete turvalisus",
+        "securityDesc": "Rakendame teie teabe kaitsmiseks sobivaid turvameetmeid, sealhulgas:",
+        "security1": "SSL-krüptimine kogu andmeedastuse jaoks",
+        "security2": "Regulaarsed turvaauditid",
+        "security3": "Piiratud juurdepääs isikuandmetele",
+        "security4": "Turvalised andmete salvestamise tavad",
+        "cookies": "Küpsised",
+        "cookiesDesc": "Kasutame küpsiseid ja sarnaseid tehnoloogiaid:",
+        "cookie1": "Teie keeleeelistuse meelespidamiseks",
+        "cookie2": "Teie sisselogimise hoidmiseks (kui kohaldatav)",
+        "cookie3": "Veebisaidi liikluse analüüsimiseks",
+        "rights": "Teie õigused",
+        "rightsDesc": "Teil on õigus:",
+        "right1": "Pääseda juurde oma isikuandmetele",
+        "right2": "Kustutada oma andmed (tühjendada brauseri salvestusruum)",
+        "right3": "Loobuda analüütika jälgimisest",
+        "right4": "Taotleda teavet säilitatavate andmete kohta",
+        "children": "Laste privaatsus",
+        "childrenDesc": "Meie teenused on mõeldud täiskasvanutele. Me ei kogu teadlikult teavet alla 13-aastastelt lastelt.",
+        "changes": "Selle poliitika muudatused",
+        "changesDesc": "Võime aeg-ajalt seda privaatsuspoliitikat uuendada. Teavitame teid kõigist muudatustest, avaldades uue poliitika sellel lehel ja uuendades kuupäeva 'Viimati uuendatud'.",
+        "contact": "Võtke meiega ühendust",
+        "contactDesc": "Kui teil on küsimusi selle privaatsuspoliitika kohta, võtke meiega ühendust:",
+        "contactPage": "Või külastage meie"
+    },
+    "terms": {
+        "subtitle": "Palun lugege need tingimused hoolikalt läbi enne meie teenuste kasutamist",
+        "lastUpdated": "Viimati uuendatud: detsember 2025",
+        "intro": "Tere tulemast raseduse kalkulaatorisse. Meie veebisaidi ja teenuste kasutamisega nõustute järgima neid kasutustingimusi. Kui te ei nõustu nende tingimustega, ärge kasutage meie teenuseid.",
+        "medicalDisclaimer": "Meditsiiniline vastutusest loobumine",
+        "medicalDisclaimerDesc": "Raseduse kalkulaatori pakutav teave on mõeldud ainult üldiseks teabeks ega ole mõeldud professionaalse meditsiinilise nõuande, diagnoosi või ravi asendamiseks. Konsulteerige alati oma arsti või muu kvalifitseeritud tervishoiuteenuse osutajaga kõigi meditsiinilise seisundiga seotud küsimuste puhul.",
+        "acceptance": "Tingimuste aktsepteerimine",
+        "acceptanceDesc": "Meie teenuste kasutamisel kinnitate, et:",
+        "accept1": "Olete vähemalt 18-aastane või kasutate teenust vanemate järelevalve all",
+        "accept2": "Olete lugenud ja mõistnud neid kasutustingimusi",
+        "accept3": "Nõustute nende tingimuste ja meie privaatsuspoliitikaga",
+        "accept4": "Kasutate teenust ainult seaduslikel eesmärkidel",
+        "useOfService": "Teenuse kasutamine",
+        "permitted": "Lubatud kasutamine",
+        "permittedDesc": "Võite kasutada meie teenuseid:",
+        "perm1": "Raseduse edenemise arvutamiseks ja jälgimiseks",
+        "perm2": "Hariduslikule sisule juurdepääsuks raseduse kohta",
+        "perm3": "Raseduse tööriistade kasutamiseks (löögi loendur, tõmmete taimer jne)",
+        "perm4": "Kogukonna foorumites osalemiseks (kogukonna juhiste järgimisel)",
+        "prohibited": "Keelatud kasutamine",
+        "prohibitedDesc": "Te ei tohi:",
+        "prohib1": "Kasutada teenust ebaseaduslikel eesmärkidel",
+        "prohib2": "Postitada kahjulikku, solvavat või ebasobivat sisu",
+        "prohib3": "Üritada saada volitamata juurdepääsu meie süsteemidele",
+        "prohib4": "Häirida või segada teenust",
+        "prohib5": "Kopeerida, muuta või levitada meie sisu ilma loata",
+        "prohib6": "Kasutada automatiseeritud süsteeme teenusele juurdepääsuks",
+        "accuracy": "Teabe täpsus",
+        "accuracyDesc": "Kuigi püüame pakkuda täpseid raseduse arvutusi ja teavet:",
+        "acc1": "Sünnituse kuupäeva arvutused on hinnangud, mis põhinevad standardsel raseduse kestvusel (40 nädalat)",
+        "acc2": "Iga rasedus on ainulaadne ja võib erineda meie arvutustest",
+        "acc3": "Meditsiiniline teave on esitatud ainult hariduslikel eesmärkidel",
+        "acc4": "Kinnitage alati olulised kuupäevad ja teave oma tervishoiuteenuse osutajaga",
+        "community": "Kogukonna juhised",
+        "communityDesc": "Meie foorumi ja kogukonna funktsioonide kasutamisel:",
+        "comm1": "Olge lugupidav ja toetav teiste kasutajate vastu",
+        "comm2": "Ärge andke meditsiinilisi nõuandeid - julgustage professionaalse abi otsimist",
+        "comm3": "Ärge jagage teiste isikuandmeid",
+        "comm4": "Teatage ebasobivast sisust moderaatoritele",
+        "comm5": "Ärge saatke rämpsposti ega reklaamsisu",
+        "intellectual": "Intellektuaalne omand",
+        "intellectualDesc": "Kogu raseduse kalkulaatori sisu, sealhulgas tekst, graafika, logod, ikoonid, pildid ja tarkvara, on raseduse kalkulaatori omand ja kaitstud intellektuaalse omandi seadustega.",
+        "liability": "Vastutuse piiramine",
+        "liabilityDesc": "Seadusega lubatud täies ulatuses ei vastuta raseduse kalkulaator:",
+        "liab1": "Mis tahes kaudse, juhusliku või tuleneva kahju eest",
+        "liab2": "Vigade või ebatäpsuste eest arvutustes või sisus",
+        "liab3": "Meie teenuse teabe põhjal tehtud otsuste eest",
+        "liab4": "Teenuse katkestuste või tehniliste probleemide eest",
+        "liab5": "Teie seadmes kohalikult salvestatud andmete kaotsimineku eest",
+        "changes": "Tingimuste muudatused",
+        "changesDesc": "Jätame endale õiguse muuta neid kasutustingimusi igal ajal. Muudatused jõustuvad kohe pärast veebisaidile postitamist. Teie teenuse jätkuv kasutamine pärast muudatusi tähendab uute tingimuste aktsepteerimist.",
+        "governing": "Kohaldatav õigus",
+        "governingDesc": "Neid kasutustingimusi reguleeritakse ja tõlgendatakse vastavalt kohaldatavatele seadustele, arvestamata õiguse kollisioonipõhimõtteid.",
+        "contact": "Võtke meiega ühendust",
+        "contactDesc": "Kui teil on küsimusi nende kasutustingimuste kohta, võtke meiega ühendust:",
+        "contactPage": "Või külastage meie"
+    },
+    "contact": {
+        "subtitle": "Meil oleks hea kuulda teist. Võtke meiega ühendust!",
+        "getInTouch": "Võtke ühendust",
+        "description": "Kas teil on küsimusi, tagasisidet või ettepanekuid? Me oleme siin, et aidata! Täitke vorm või võtke meiega otse ühendust allpool toodud kanalite kaudu.",
+        "email": "E-post",
+        "responseTime": "Vastamise aeg",
+        "responseTimeDesc": "Vastame tavaliselt 24-48 tunni jooksul",
+        "community": "Kogukond",
+        "communityDesc": "Liituge meie kogukonna foorumiga, et ühenduda teiste emadega",
+        "sendMessage": "Saatke meile sõnum",
+        "name": "Teie nimi",
+        "emailLabel": "E-posti aadress",
+        "subject": "Teema",
+        "selectSubject": "Valige teema",
+        "generalInquiry": "Üldine päring",
+        "feedback": "Tagasiside",
+        "bugReport": "Vea teade",
+        "featureRequest": "Funktsiooni soov",
+        "partnership": "Partnerlus",
+        "other": "Muu",
+        "message": "Teie sõnum",
+        "messagePlaceholder": "Öelge meile, kuidas saame teid aidata...",
+        "send": "Saada sõnum",
+        "thankYou": "Täname!",
+        "thankYouDesc": "Teie sõnum on edukalt saadetud. Võtame teiega peagi ühendust!"
+    },
+    "faq": {
+        "q1": "Kui täpne on sünnituse kuupäeva kalkulaator?",
+        "a1": "Meie kalkulaator kasutab standardset Naegele reeglit (viimane menstruatsioon + 280 päeva). See annab hinnangu, kuid ainult umbes 5% beebitest sünnib täpselt oodatud sünnituse kuupäeval. Teie tervishoiuteenuse osutaja võib kohandada teie sünnituse kuupäeva ultraheliuuringu mõõtmiste põhjal.",
+        "q2": "Kas minu andmed on turvalised?",
+        "a2": "Jah! Enamik teie raseduse andmeid salvestatakse kohalikult teie seadmes brauseri localStorage abil. See tähendab, et teie tundlikud tervisandmed jäävad teie seadmesse ega edastata meie serveritesse.",
+        "q3": "Kas see rakendus asendab meditsiinilist nõu?",
+        "a3": "Ei. Raseduse kalkulaator on mõeldud ainult teabeks. Konsulteerige alati oma tervishoiuteenuse osutajaga meditsiinilise nõuande, diagnoosi või raviga seotud küsimustes seoses oma rasedusega.",
+        "q4": "Kuidas saan soovitada uut funktsiooni?",
+        "a4": "Meil on hea kuulda oma kasutajatelt! Kasutage ülaltoodud kontaktivormi ja valige 'Funktsiooni soov' teemaks. Vaatame läbi kõik ettepanekud ja seame funktsioonid esikohale kasutajate nõudluse põhjal."
+    },
+    "weeks": {
+        "4": {
+            "sizeName": "Mooniseeme",
+            "development": [
+                "Blastotsüst kinnitub emaka seinale",
+                "Platsenta hakkab kujunema",
+                "Lootekott areneb",
+                "Närvitrubi hakkab kujunema"
+            ],
+            "changes": [
+                "Kerget määrimist võib esineda",
+                "Rinnanäärme tundlikkus",
+                "Väsimus ja suurenenud vajadus une järele",
+                "Menstruatsiooni hilinemine"
+            ],
+            "tip": "Alustage sünnieelsete vitamiinide võtmist, eriti need, mis sisaldavad foolhapet. See on ülioluline teie beebi närvisüsteemi arengule."
+        },
+        "8": {
+            "sizeName": "Vaarikas",
+            "development": [
+                "Näojooned kujunevad - silmad, nina, suu",
+                "Käed ja jalad arenevad",
+                "Südame löögisagedus on 150-170 lööki minutis",
+                "Aju areneb kiiresti"
+            ],
+            "changes": [
+                "Suurenenud hommikune iiveldus",
+                "Sage urineerimine",
+                "Meeleolu kõikumised",
+                "Toiduihad ja vastumeelsused"
+            ],
+            "tip": "Sööge väikeseid, sagedasi portsjoneid iivelduse haldamiseks. Püsige kogu päeva hüdreerituna ja broneeri esimene sünnieelne visiit, kui te pole seda veel teinud."
+        },
+        "12": {
+            "sizeName": "Laim",
+            "development": [
+                "Imemise liigutused algavad",
+                "Küüned hakkavad moodustuma",
+                "Kõik põhilised organid on moodustunud",
+                "Teie beebi hakkab uriini tootma"
+            ],
+            "changes": [
+                "Iiveldus hakkab vähenema",
+                "Energiatasemed hakkavad naasma",
+                "Teie emakas tõuseb vaagnaluu kohale",
+                "Raseduse katkemise risk väheneb märkimisväärselt"
+            ],
+            "tip": "Broneeri esimene ultraheli enne teise trimestri algust. See aitab kinnitada arengut ja kohandada teie sünniaega."
+        },
+        "16": {
+            "sizeName": "Avokaado",
+            "development": [
+                "Teie beebi võib kuulda helisid",
+                "Luud tugevnevad",
+                "Silmad hakkavad liikuma",
+                "Vereringesüsteem toimib"
+            ],
+            "changes": [
+                "Võite tunda esimesi beebi liigutusi",
+                "Valu emakat toetavatest sidemestest",
+                "Raseduse sära - särav nahk hormoonide tõttu",
+                "Ninakinnisus"
+            ],
+            "tip": "Alustage rasedusohutuid harjutusi nagu kõndimine või rasedusjooga. See aitab mugavuse ja lihasjõu osas."
+        },
+        "20": {
+            "sizeName": "Banaan",
+            "development": [
+                "Maitseretseptorid kujunevad",
+                "Teie beebi hakkab ära tundma teie häält",
+                "Juuksed kasvavad peanahale",
+                "Une ja ärkveloleku mustrid kujunevad"
+            ],
+            "changes": [
+                "Teie raseduse poolaeg!",
+                "Seljavalu lisarasusest",
+                "Jalakrembid",
+                "Teie kõht kasvab nüüd nähtavalt"
+            ],
+            "tip": "See on tavaliselt teie teise trimestri anatoomia ultraheli aeg. Soovitatav on tuua partner kaasa visiidile."
+        },
+        "24": {
+            "sizeName": "Maisikobar",
+            "development": [
+                "Kopsud arenevad",
+                "Teie beebi hakkab reageerima helidele",
+                "Nägu on täielikult kujunenud",
+                "Sõrme- ja varbasjäljed kujunevad"
+            ],
+            "changes": [
+                "Braxton Hicksi tõmblused - 'harjutus' tõmblused",
+                "Rasedusriibad võivad ilmneda",
+                "Käte ja jalgade turse",
+                "Kõrvetised ja happeline reflüks"
+            ],
+            "tip": "Magada vasakul küljel optimaalse verevarustuse tagamiseks teie beebile. Alustage naha niisutamist rasedusriipade ennetamiseks."
+        },
+        "28": {
+            "sizeName": "Baklažaan",
+            "development": [
+                "Silmad hakkavad avanema ja sulguma",
+                "Aju areneb kiiresti",
+                "Teie beebi võib näha unenägusid",
+                "Harjutab hingamisliigutusi"
+            ],
+            "changes": [
+                "Õhupuudus, kui emakas surub vastu vahelihast",
+                "Magamisraskused",
+                "Rohkem tualetikäike",
+                "Elavatest unenäod"
+            ],
+            "tip": "See on teie esimene kolmanda trimestri kontroll. Teid testitakse glükootsümptomi diabeedi suhtes."
+        },
+        "32": {
+            "sizeName": "Kookospähkel",
+            "development": [
+                "Teie beebi juurde kaalu",
+                "Harjutab hingamisliigutusi",
+                "Luud on täielikult moodustunud, kuid veel pehmed",
+                "Enamik beebid on nüüd pea all asendis"
+            ],
+            "changes": [
+                "Sage urineerimine suureneb",
+                "Kõrvetised sagedamad",
+                "Braxton Hicksi tõmblused tavalised",
+                "Raske leida mugavaid asendeid"
+            ],
+            "tip": "Alustage beebi liigutuste loendamist vähemalt kord nädalas. Alustage haigla koti loetelu koostamist."
+        },
+        "36": {
+            "sizeName": "Romainesalat",
+            "development": [
+                "Kopsud on täielikult küpsed",
+                "Pea laskub vaagnapiirkonda",
+                "Teie beebi juurde pool naela nädalas",
+                "Lanugo (udune karv) langeb maha"
+            ],
+            "changes": [
+                "Vaagnarõhk, kui beebi laskub",
+                "Pesitsemisinstinkt - soov asju korraldada",
+                "Beebi võib hakata 'laskuma' vaagnapiirkonda",
+                "Hingamine võib muutuda lihtsamaks, kui beebi laskub"
+            ],
+            "tip": "Siit edasi algavad iganädalased arstivisiidid. Arutage sünnituse märke ja millal minna haiglasse oma tervishoiuteenuse pakkujaga."
+        },
+        "40": {
+            "sizeName": "Kõrvits",
+            "development": [
+                "Täisaeg - teie beebi on valmis sündima",
+                "Keskmine kaal 3,4 kg",
+                "Keskmine pikkus 51 cm",
+                "Kõik süsteemid on valmis iseseisvaks eluks"
+            ],
+            "changes": [
+                "Lima korgi kaotus - emakakael korgi eraldumise",
+                "Vesi võib puruneda",
+                "Tõmblused sagedamad ja tugevamad iga 5-10 minuti tagant",
+                "Tugev pesitsemisinstinkt ja sünnituseks valmistumine"
+            ],
+            "tip": "Tundke ära tõelised sünnituse märgid - korrapärased tõmblused, vee purunemine või vaginaalne verejooks. Helistage kohe oma haiglasse nende märkide korral."
+        }
+    }
+}

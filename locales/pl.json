@@ -1,0 +1,468 @@
+{
+    "app": {
+        "name": "Kalkulator Ciąży",
+        "description": "Śledź swoją ciążę dzięki naszemu kompleksowemu kalkulatorowi ciąży"
+    },
+    "nav": {
+        "home": "Strona Główna",
+        "calculator": "Kalkulator",
+        "weeklyGuide": "Przewodnik Tygodniowy",
+        "nutrition": "Odżywianie",
+        "tools": "Narzędzia",
+        "forum": "Forum"
+    },
+    "hero": {
+        "title": "Śledź Swoją Ciążę",
+        "subtitle": "Oblicz termin porodu, śledź cotygodniowe postępy i otrzymuj spersonalizowane wskazówki dla zdrowej ciąży",
+        "calculateBtn": "Oblicz Termin Porodu",
+        "weeklyBtn": "Przewodnik Tygodniowy"
+    },
+    "quickCalc": {
+        "title": "Szybki Kalkulator Ciąży",
+        "subtitle": "Wprowadź datę ostatniej miesiączki",
+        "lmpLabel": "Ostatnia Miesiączka",
+        "calculateBtn": "Oblicz",
+        "enterDate": "Proszę wprowadzić datę ostatniej miesiączki",
+        "invalidDate": "Proszę wprowadzić poprawną datę"
+    },
+    "results": {
+        "dueDate": "Termin Porodu",
+        "currentWeek": "Obecny Tydzień",
+        "daysRemaining": "Pozostało Dni",
+        "trimester": "Trymestr"
+    },
+    "common": {
+        "week": "Tydzień",
+        "weeks": "tygodni",
+        "days": "dni",
+        "day": "Dzień"
+    },
+    "features": {
+        "title": "Funkcje",
+        "calculator": {
+            "title": "Kalkulator Terminu Porodu",
+            "desc": "Oblicz przewidywany termin porodu na podstawie ostatniej miesiączki"
+        },
+        "weeklyGuide": {
+            "title": "Przewodnik Tygodniowy",
+            "desc": "Śledź rozwój dziecka tydzień po tygodniu ze szczegółowymi informacjami"
+        },
+        "nutrition": {
+            "title": "Wskazówki Żywieniowe",
+            "desc": "Otrzymuj spersonalizowane porady żywieniowe dla każdego trymestru"
+        },
+        "tools": {
+            "title": "Narzędzia Ciążowe",
+            "desc": "Stoper skurczów, licznik kopnięć, monitor wagi i więcej"
+        },
+        "forum": {
+            "title": "Forum Społeczności",
+            "desc": "Połącz się z innymi mamami i podziel się swoimi doświadczeniami"
+        },
+        "multilang": {
+            "title": "Wielojęzyczność",
+            "desc": "Dostępne w 38 językach dla matek na całym świecie"
+        }
+    },
+    "trimester": {
+        "title": "Etapy Ciąży",
+        "first": "Pierwszy Trymestr",
+        "second": "Drugi Trymestr",
+        "third": "Trzeci Trymestr",
+        "firstDesc": "Główne narządy dziecka zaczynają się formować. Możesz doświadczać porannych mdłości i zmęczenia.",
+        "secondDesc": "Dziecko szybko rośnie i możesz poczuć pierwsze ruchy. Poziom energii często się poprawia.",
+        "thirdDesc": "Dziecko przygotowuje się do narodzin. Możesz odczuwać więcej dyskomfortu w miarę zbliżania się terminu porodu."
+    },
+    "download": {
+        "title": "Pobierz Aplikację Mobilną",
+        "subtitle": "Śledź swoją ciążę w podróży dzięki naszej aplikacji mobilnej",
+        "downloadOn": "Pobierz z",
+        "getItOn": "Dostępne w"
+    },
+    "footer": {
+        "description": "Twój zaufany towarzysz przez całą ciążę.",
+        "quickLinks": "Szybkie Linki",
+        "community": "Społeczność",
+        "legal": "Prawne",
+        "blog": "Blog",
+        "faq": "Często Zadawane Pytania",
+        "privacy": "Polityka Prywatności",
+        "terms": "Warunki Usługi",
+        "contact": "Kontakt",
+        "rights": "Wszelkie prawa zastrzeżone."
+    },
+    "calculator": {
+        "title": "Kalkulator Ciąży",
+        "subtitle": "Oblicz termin porodu i śledź swoją ciążę",
+        "lmpMethod": "Ostatnia Miesiączka",
+        "conceptionMethod": "Data Poczęcia",
+        "ivfMethod": "Data Transferu IVF",
+        "ultrasoundMethod": "Data USG",
+        "cycleLength": "Długość Cyklu (dni)",
+        "selectMethod": "Wybierz metodę obliczania",
+        "results": "Twoje Wyniki",
+        "conception": "Data Poczęcia",
+        "firstTrimesterEnd": "Koniec Pierwszego Trymestru",
+        "secondTrimesterEnd": "Koniec Drugiego Trymestru",
+        "weekByWeek": "Postęp Tydzień po Tygodniu"
+    },
+    "weeklyGuide": {
+        "title": "Tygodniowy Przewodnik Ciąży",
+        "subtitle": "Dowiedz się o rozwoju dziecka w każdym tygodniu",
+        "babySize": "Rozmiar Dziecka",
+        "babyDevelopment": "Rozwój Dziecka",
+        "motherChanges": "Zmiany w Twoim Ciele",
+        "tips": "Wskazówki na Ten Tydzień",
+        "selectWeek": "Wybierz Tydzień"
+    },
+    "nutrition": {
+        "title": "Odżywianie w Ciąży",
+        "subtitle": "Przewodnik po zdrowym odżywianiu w ciąży",
+        "recommended": "Zalecane Produkty",
+        "avoid": "Produkty do Unikania",
+        "supplements": "Suplementy",
+        "mealPlan": "Planowanie Posiłków",
+        "hydration": "Nawadnianie"
+    },
+    "tools": {
+        "title": "Narzędzia Ciążowe",
+        "subtitle": "Pomocne narzędzia dla Twojej ciąży",
+        "contractionTimer": "Stoper Skurczów",
+        "kickCounter": "Licznik Kopnięć",
+        "weightTracker": "Monitor Wagi",
+        "appointmentTracker": "Monitor Wizyt",
+        "babyNames": "Imiona dla Dziecka",
+        "hospitalBag": "Lista Rzeczy do Szpitala"
+    },
+    "forum": {
+        "title": "Forum Społeczności",
+        "subtitle": "Połącz się z innymi przyszłymi mamami",
+        "categories": "Kategorie",
+        "recentPosts": "Najnowsze Posty",
+        "newPost": "Nowy Post",
+        "replies": "odpowiedzi",
+        "views": "wyświetleń",
+        "login": "Zaloguj się",
+        "register": "Zarejestruj się",
+        "postTitle": "Tytuł Posta",
+        "postContent": "Napisz swoją wiadomość...",
+        "submit": "Wyślij",
+        "cancel": "Anuluj",
+        "allCategories": "Wszystkie Kategorie",
+        "firstTrimester": "Pierwszy Trymestr",
+        "secondTrimester": "Drugi Trymestr",
+        "thirdTrimester": "Trzeci Trymestr",
+        "laborDelivery": "Poród",
+        "babyNames": "Imiona dla Dziecka",
+        "nutrition": "Odżywianie i Zdrowie",
+        "relationships": "Relacje",
+        "workLife": "Praca i Kariera",
+        "general": "Ogólna Dyskusja"
+    },
+    "privacy": {
+        "subtitle": "Jak chronimy i obsługujemy Twoje informacje",
+        "lastUpdated": "Ostatnia Aktualizacja: Grudzień 2025",
+        "intro": "W Kalkulatorze Ciąży poważnie traktujemy Twoją prywatność. Niniejsza Polityka Prywatności wyjaśnia, jak zbieramy, wykorzystujemy i chronimy Twoje dane osobowe podczas korzystania z naszej strony internetowej i usług.",
+        "infoCollect": "Informacje, Które Zbieramy",
+        "personalInfo": "Dane Osobowe",
+        "personalInfoDesc": "Możemy zbierać następujące informacje podczas korzystania z naszych usług:",
+        "info1": "Daty związane z ciążą (ostatnia miesiączka, termin porodu)",
+        "info2": "Dane dotyczące zdrowia (waga, liczba kopnięć, skurcze)",
+        "info3": "Preferencje językowe",
+        "info4": "Posty i komentarze na forum (jeśli korzystasz z funkcji społecznościowych)",
+        "autoInfo": "Automatycznie Zbierane Informacje",
+        "auto1": "Typ i wersja przeglądarki",
+        "auto2": "Informacje o urządzeniu",
+        "auto3": "Adres IP",
+        "auto4": "Odwiedzane strony i spędzony czas",
+        "howUse": "Jak Wykorzystujemy Twoje Informacje",
+        "useDesc": "Wykorzystujemy zebrane informacje do:",
+        "use1": "Świadczenia i ulepszania naszych usług śledzenia ciąży",
+        "use2": "Personalizacji doświadczenia na podstawie etapu ciąży",
+        "use3": "Zapisywania preferencji i postępów lokalnie na urządzeniu",
+        "use4": "Analizowania wzorców użytkowania w celu poprawy strony",
+        "use5": "Odpowiadania na zapytania i prośby o wsparcie",
+        "dataStorage": "Przechowywanie Danych",
+        "localStorage": "Pamięć Lokalna",
+        "localStorageDesc": "Większość danych o ciąży jest przechowywana lokalnie na urządzeniu za pomocą localStorage przeglądarki. Oznacza to, że wrażliwe informacje o zdrowiu pozostają na urządzeniu i nie są przesyłane na nasze serwery.",
+        "security": "Bezpieczeństwo Danych",
+        "securityDesc": "Wdrażamy odpowiednie środki bezpieczeństwa w celu ochrony informacji, w tym:",
+        "security1": "Szyfrowanie SSL dla całej transmisji danych",
+        "security2": "Regularne audyty bezpieczeństwa",
+        "security3": "Ograniczony dostęp do danych osobowych",
+        "security4": "Bezpieczne praktyki przechowywania danych",
+        "cookies": "Pliki Cookie",
+        "cookiesDesc": "Używamy plików cookie i podobnych technologii do:",
+        "cookie1": "Zapamiętywania preferencji językowych",
+        "cookie2": "Utrzymywania zalogowania (jeśli dotyczy)",
+        "cookie3": "Analizowania ruchu na stronie",
+        "rights": "Twoje Prawa",
+        "rightsDesc": "Masz prawo do:",
+        "right1": "Dostępu do swoich danych osobowych",
+        "right2": "Usunięcia swoich danych (wyczyszczenie pamięci przeglądarki)",
+        "right3": "Rezygnacji ze śledzenia analitycznego",
+        "right4": "Żądania informacji o przechowywanych danych",
+        "children": "Prywatność Dzieci",
+        "childrenDesc": "Nasze usługi są przeznaczone dla osób dorosłych. Nie zbieramy świadomie informacji od dzieci poniżej 13 roku życia.",
+        "changes": "Zmiany w Tej Polityce",
+        "changesDesc": "Możemy okresowo aktualizować niniejszą Politykę Prywatności. Powiadomimy Cię o wszelkich zmianach, publikując nową politykę na tej stronie i aktualizując datę \"Ostatnia Aktualizacja\".",
+        "contact": "Kontakt",
+        "contactDesc": "Jeśli masz pytania dotyczące niniejszej Polityki Prywatności, skontaktuj się z nami:",
+        "contactPage": "Lub odwiedź naszą"
+    },
+    "terms": {
+        "subtitle": "Prosimy o uważne przeczytanie tych warunków przed korzystaniem z naszych usług",
+        "lastUpdated": "Ostatnia Aktualizacja: Grudzień 2025",
+        "intro": "Witamy w Kalkulatorze Ciąży. Uzyskując dostęp lub korzystając z naszej strony internetowej i usług, zgadzasz się być związanym niniejszymi Warunkami Usługi. Jeśli nie zgadzasz się z tymi warunkami, nie korzystaj z naszych usług.",
+        "medicalDisclaimer": "Zastrzeżenie Medyczne",
+        "medicalDisclaimerDesc": "Informacje udostępniane przez Kalkulator Ciąży służą wyłącznie celom informacyjnym i nie są przeznaczone jako zamiennik profesjonalnej porady medycznej, diagnozy lub leczenia. Zawsze zasięgaj porady swojego lekarza lub innego wykwalifikowanego pracownika służby zdrowia w przypadku jakichkolwiek pytań dotyczących stanu zdrowia.",
+        "acceptance": "Akceptacja Warunków",
+        "acceptanceDesc": "Korzystając z naszych usług, potwierdzasz, że:",
+        "accept1": "Masz co najmniej 18 lat lub korzystasz z usługi pod opieką rodziców",
+        "accept2": "Przeczytałeś i zrozumiałeś niniejsze Warunki Usługi",
+        "accept3": "Zgadzasz się być związanym tymi warunkami i naszą Polityką Prywatności",
+        "accept4": "Będziesz korzystać z usługi tylko w celach zgodnych z prawem",
+        "useOfService": "Korzystanie z Usługi",
+        "permitted": "Dozwolone Użycie",
+        "permittedDesc": "Możesz korzystać z naszych usług do:",
+        "perm1": "Obliczania i śledzenia postępów ciąży",
+        "perm2": "Dostępu do treści edukacyjnych o ciąży",
+        "perm3": "Korzystania z narzędzi ciążowych (licznik kopnięć, stoper skurczów itp.)",
+        "perm4": "Uczestnictwa w forach społeczności (z zastrzeżeniem wytycznych społeczności)",
+        "prohibited": "Zabronione Użycie",
+        "prohibitedDesc": "Nie możesz:",
+        "prohib1": "Używać usługi w jakimkolwiek nielegalnym celu",
+        "prohib2": "Publikować szkodliwych, obraźliwych lub nieodpowiednich treści",
+        "prohib3": "Próbować uzyskać nieautoryzowanego dostępu do naszych systemów",
+        "prohib4": "Zakłócać lub przerywać działanie usługi",
+        "prohib5": "Kopiować, modyfikować lub dystrybuować nasze treści bez pozwolenia",
+        "prohib6": "Używać zautomatyzowanych systemów do dostępu do usługi",
+        "accuracy": "Dokładność Informacji",
+        "accuracyDesc": "Chociaż staramy się zapewniać dokładne obliczenia i informacje o ciąży:",
+        "acc1": "Obliczenia terminu porodu są szacunkami opartymi na standardowym czasie trwania ciąży (40 tygodni)",
+        "acc2": "Każda ciąża jest wyjątkowa i może różnić się od naszych obliczeń",
+        "acc3": "Informacje medyczne są dostarczane wyłącznie w celach edukacyjnych",
+        "acc4": "Zawsze potwierdzaj ważne daty i informacje u swojego lekarza",
+        "community": "Wytyczne Społeczności",
+        "communityDesc": "Korzystając z naszego forum i funkcji społecznościowych:",
+        "comm1": "Bądź szanująca i wspierająca dla innych użytkowników",
+        "comm2": "Nie udzielaj porad medycznych - zachęcaj do szukania profesjonalnej pomocy",
+        "comm3": "Nie udostępniaj danych osobowych innych osób",
+        "comm4": "Zgłaszaj nieodpowiednie treści moderatorom",
+        "comm5": "Nie publikuj spamu ani treści promocyjnych",
+        "intellectual": "Własność Intelektualna",
+        "intellectualDesc": "Wszystkie treści w Kalkulatorze Ciąży, w tym między innymi tekst, grafika, loga, ikony, obrazy i oprogramowanie, są własnością Kalkulatora Ciąży i są chronione prawami własności intelektualnej.",
+        "liability": "Ograniczenie Odpowiedzialności",
+        "liabilityDesc": "W maksymalnym zakresie dozwolonym przez prawo, Kalkulator Ciąży nie ponosi odpowiedzialności za:",
+        "liab1": "Jakiekolwiek szkody pośrednie, przypadkowe lub wynikowe",
+        "liab2": "Błędy lub nieścisłości w obliczeniach lub treściach",
+        "liab3": "Decyzje podjęte na podstawie informacji z naszej usługi",
+        "liab4": "Przerwy w działaniu usługi lub problemy techniczne",
+        "liab5": "Utratę danych przechowywanych lokalnie na urządzeniu",
+        "changes": "Zmiany w Warunkach",
+        "changesDesc": "Zastrzegamy sobie prawo do modyfikacji niniejszych Warunków Usługi w dowolnym momencie. Zmiany będą obowiązywać natychmiast po opublikowaniu na stronie internetowej. Dalsze korzystanie z usługi po wprowadzeniu zmian oznacza akceptację nowych warunków.",
+        "governing": "Prawo Właściwe",
+        "governingDesc": "Niniejsze Warunki Usługi podlegają prawu właściwemu i będą interpretowane zgodnie z tym prawem, bez uwzględnienia zasad kolizji praw.",
+        "contact": "Kontakt",
+        "contactDesc": "Jeśli masz pytania dotyczące niniejszych Warunków Usługi, skontaktuj się z nami:",
+        "contactPage": "Lub odwiedź naszą"
+    },
+    "contact": {
+        "subtitle": "Chcielibyśmy usłyszeć od Ciebie. Skontaktuj się z nami!",
+        "getInTouch": "Skontaktuj Się",
+        "description": "Masz pytania, uwagi lub sugestie? Jesteśmy tu, aby pomóc! Wypełnij formularz lub skontaktuj się z nami bezpośrednio przez poniższe kanały.",
+        "email": "E-mail",
+        "responseTime": "Czas Odpowiedzi",
+        "responseTimeDesc": "Zazwyczaj odpowiadamy w ciągu 24-48 godzin",
+        "community": "Społeczność",
+        "communityDesc": "Dołącz do naszego forum społeczności, aby połączyć się z innymi mamami",
+        "sendMessage": "Wyślij Nam Wiadomość",
+        "name": "Twoje Imię",
+        "emailLabel": "Adres E-mail",
+        "subject": "Temat",
+        "selectSubject": "Wybierz temat",
+        "generalInquiry": "Ogólne Zapytanie",
+        "feedback": "Opinia",
+        "bugReport": "Zgłoszenie Błędu",
+        "featureRequest": "Prośba o Funkcję",
+        "partnership": "Partnerstwo",
+        "other": "Inne",
+        "message": "Twoja Wiadomość",
+        "messagePlaceholder": "Powiedz nam, jak możemy Ci pomóc...",
+        "send": "Wyślij Wiadomość",
+        "thankYou": "Dziękujemy!",
+        "thankYouDesc": "Twoja wiadomość została wysłana pomyślnie. Wkrótce się z Tobą skontaktujemy!"
+    },
+    "faq": {
+        "q1": "Jak dokładny jest kalkulator terminu porodu?",
+        "a1": "Nasz kalkulator wykorzystuje standardową regułę Naegele (ostatnia miesiączka + 280 dni). Dostarcza oszacowanie, ale tylko około 5% dzieci rodzi się dokładnie w przewidywanym terminie. Lekarz może dostosować termin porodu na podstawie pomiarów USG.",
+        "q2": "Czy moje dane są bezpieczne?",
+        "a2": "Tak! Większość danych o ciąży jest przechowywana lokalnie na urządzeniu za pomocą localStorage przeglądarki. Oznacza to, że wrażliwe informacje o zdrowiu pozostają na urządzeniu i nie są przesyłane na nasze serwery.",
+        "q3": "Czy ta aplikacja zastępuje porady medyczne?",
+        "a3": "Nie. Kalkulator Ciąży służy wyłącznie celom informacyjnym. Zawsze konsultuj się ze swoim lekarzem w sprawie porad medycznych, diagnozy lub leczenia związanego z ciążą.",
+        "q4": "Jak mogę zasugerować nową funkcję?",
+        "a4": "Uwielbiamy słuchać naszych użytkowników! Użyj powyższego formularza kontaktowego i wybierz \"Prośba o Funkcję\" jako temat. Przeglądamy wszystkie sugestie i ustalamy priorytety funkcji na podstawie zapotrzebowania użytkowników."
+    },
+    "weeks": {
+        "4": {
+            "sizeName": "Ziarno maku",
+            "development": [
+                "Blastocysta implantuje się w wyściółce macicy",
+                "Łożysko zaczyna się formować",
+                "Woreczek owodniowy zaczyna się rozwijać",
+                "Rurka nerwowa zaczyna się tworzyć"
+            ],
+            "changes": [
+                "Może wystąpić lekkie plamienie (krwawienie implantacyjne)",
+                "Może zacząć się tkliwość piersi",
+                "Zmęczenie jest powszechne",
+                "Brak miesiączki"
+            ],
+            "tip": "Zacznij przyjmować witaminy prenatalne, jeśli jeszcze tego nie robisz. Skup się na dostarczaniu wystarczającej ilości kwasu foliowego (400-800 mcg dziennie)."
+        },
+        "8": {
+            "sizeName": "Malina",
+            "development": [
+                "Kształtują się rysy twarzy (oczy, nos, usta)",
+                "Rozwijają się ręce i nogi",
+                "Serce bije około 150-170 uderzeń na minutę",
+                "Mózg rozwija się szybko"
+            ],
+            "changes": [
+                "Poranne mdłości mogą się nasilić",
+                "Częste oddawanie moczu",
+                "Zmiany nastroju są powszechne",
+                "Mogą pojawić się awersje lub zachcianki żywieniowe"
+            ],
+            "tip": "Jedz małe, częste posiłki, aby pomóc w nudnościach. Imbir i witamina B6 mogą pomóc zmniejszyć poranne mdłości."
+        },
+        "12": {
+            "sizeName": "Limonka",
+            "development": [
+                "Dziecko może wykonywać ruchy ssania",
+                "Tworzą się paznokcie",
+                "Wszystkie główne organy są uformowane",
+                "Dziecko zaczyna wytwarzać mocz"
+            ],
+            "changes": [
+                "Nudności mogą zacząć maleć",
+                "Powraca więcej energii",
+                "Macica unosi się ponad kość łonową",
+                "Ryzyko poronienia maleje"
+            ],
+            "tip": "Dobry czas na wizytę u dentysty. Zaplanuj badanie przesiewowe pierwszego trymestru, jeśli jeszcze tego nie zrobiłaś."
+        },
+        "16": {
+            "sizeName": "Awokado",
+            "development": [
+                "Dziecko może słyszeć dźwięki",
+                "Kości twardnieją",
+                "Oczy się poruszają",
+                "Układ krążenia działa"
+            ],
+            "changes": [
+                "Możesz zacząć odczuwać ruchy dziecka",
+                "Może wystąpić ból więzadła okrągłego",
+                "Blask ciąży dzięki zwiększonemu przepływowi krwi",
+                "Zatkany nos jest powszechny"
+            ],
+            "tip": "Zacznij spać na boku dla lepszego przepływu krwi do dziecka. Używaj poduszek do wsparcia."
+        },
+        "20": {
+            "sizeName": "Banan",
+            "development": [
+                "Dziecko rozwija kubki smakowe",
+                "Może rozpoznać twój głos",
+                "Włosy rosną na głowie",
+                "Rozwijają się regularne wzorce snu"
+            ],
+            "changes": [
+                "Połowa ciąży!",
+                "Bóle pleców mogą się nasilić",
+                "Mogą zacząć się skurcze nóg",
+                "Brzuch wyraźnie rośnie"
+            ],
+            "tip": "Nawadniaj się i wykonuj delikatne rozciąganie. To zwykle wtedy wykonuje się USG anatomiczne."
+        },
+        "24": {
+            "sizeName": "Kolba kukurydzy",
+            "development": [
+                "Płuca dziecka się rozwijają",
+                "Może reagować na dźwięki",
+                "Twarz jest w pełni ukształtowana",
+                "Tworzą się odciski stóp i palców"
+            ],
+            "changes": [
+                "Mogą zacząć się skurcze Braxtona-Hicksa",
+                "Mogą pojawić się rozstępy",
+                "Obrzęk stóp i kostek",
+                "Zgaga może się nasilić"
+            ],
+            "tip": "Wykonaj test tolerancji glukozy. Monitoruj ruchy dziecka - powinna odczuwać regularne kopnięcia."
+        },
+        "28": {
+            "sizeName": "Bakłażan",
+            "development": [
+                "Oczy dziecka mogą się otwierać i zamykać",
+                "Mózg szybko rośnie",
+                "Może śnić podczas snu",
+                "Ćwiczy ruchy oddechowe"
+            ],
+            "changes": [
+                "Duszność jest powszechna",
+                "Problemy ze snem",
+                "Częstsze wizyty w łazience",
+                "Żywe sny"
+            ],
+            "tip": "Zacznij codziennie liczyć kopnięcia. Jeśli zauważysz zmniejszone ruchy, skontaktuj się z lekarzem."
+        },
+        "32": {
+            "sizeName": "Kokos",
+            "development": [
+                "Dziecko szybko przybiera na wadze",
+                "Ćwiczy ruchy oddechowe",
+                "Kości twardnieją",
+                "Dziecko może być w pozycji główką w dół"
+            ],
+            "changes": [
+                "Częste oddawanie moczu powraca",
+                "Zgaga może się nasilić",
+                "Skurcze Braxtona-Hicksa stają się bardziej zauważalne",
+                "Trudności ze znalezieniem wygodnej pozycji"
+            ],
+            "tip": "Spakuj torbę do szpitala. Zacznij uczęszczać na zajęcia przedporodowe, jeśli jeszcze tego nie zrobiłaś."
+        },
+        "36": {
+            "sizeName": "Sałata rzymska",
+            "development": [
+                "Płuca dziecka są prawie dojrzałe",
+                "Główka może zaangażować się w miednicę",
+                "Przybiera około pół funta tygodniowo",
+                "Większość lanugo (delikatnych włosków) została zrzucona"
+            ],
+            "changes": [
+                "Zwiększony ucisk na miednicę",
+                "Pojawia się instynkt gniazdowania",
+                "Możesz poczuć, jak dziecko \"opada\"",
+                "Możliwe złagodzenie (łatwiejsze oddychanie)"
+            ],
+            "tip": "Poznaj oznaki porodu. Sfinalizuj plan porodu i odwiedź szpital, jeśli to możliwe."
+        },
+        "40": {
+            "sizeName": "Dynia",
+            "development": [
+                "Dziecko jest w pełni rozwinięte!",
+                "Średnia waga: 3,4 kg",
+                "Średnia długość: 51 cm",
+                "Gotowe do narodzin!"
+            ],
+            "changes": [
+                "Możliwa utrata korka śluzowego",
+                "Wody mogą odpłynąć",
+                "Regularne skurcze sygnalizują poród",
+                "Skrajny impuls gniazdowania"
+            ],
+            "tip": "Odpoczywaj tak dużo, jak to możliwe. Skontaktuj się z lekarzem, jeśli zaczyna się poród lub masz jakiekolwiek obawy."
+        }
+    }
+}

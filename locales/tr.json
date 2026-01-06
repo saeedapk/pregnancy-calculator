@@ -1,0 +1,468 @@
+{
+    "app": {
+        "name": "Hamilelik Hesaplayıcı",
+        "description": "Kapsamlı hamilelik hesaplayıcımızla hamilelik yolculuğunuzu takip edin"
+    },
+    "nav": {
+        "home": "Ana Sayfa",
+        "calculator": "Hesaplayıcı",
+        "weeklyGuide": "Haftalık Rehber",
+        "nutrition": "Beslenme",
+        "tools": "Araçlar",
+        "forum": "Forum"
+    },
+    "hero": {
+        "title": "Hamilelik Yolculuğunuzu Takip Edin",
+        "subtitle": "Tahmini doğum tarihinizi hesaplayın, haftalık ilerlemenizi takip edin ve sağlıklı bir hamilelik için kişiselleştirilmiş ipuçları alın",
+        "calculateBtn": "Doğum Tarihini Hesapla",
+        "weeklyBtn": "Haftalık Rehber"
+    },
+    "quickCalc": {
+        "title": "Hızlı Hamilelik Hesaplayıcı",
+        "subtitle": "Son adet tarihinizi girin",
+        "lmpLabel": "Son Adet Tarihi",
+        "calculateBtn": "Hesapla",
+        "enterDate": "Lütfen son adet tarihinizi girin",
+        "invalidDate": "Lütfen geçerli bir tarih girin"
+    },
+    "results": {
+        "dueDate": "Tahmini Doğum Tarihi",
+        "currentWeek": "Mevcut Hafta",
+        "daysRemaining": "Kalan Gün",
+        "trimester": "Trimester"
+    },
+    "common": {
+        "week": "Hafta",
+        "weeks": "hafta",
+        "days": "gün",
+        "day": "Gün"
+    },
+    "features": {
+        "title": "Özellikler",
+        "calculator": {
+            "title": "Doğum Tarihi Hesaplayıcı",
+            "desc": "Son adet tarihinize göre tahmini doğum tarihinizi hesaplayın"
+        },
+        "weeklyGuide": {
+            "title": "Haftalık Rehber",
+            "desc": "Detaylı bilgilerle bebeğinizin gelişimini hafta hafta takip edin"
+        },
+        "nutrition": {
+            "title": "Beslenme İpuçları",
+            "desc": "Her trimester için kişiselleştirilmiş beslenme tavsiyeleri alın"
+        },
+        "tools": {
+            "title": "Hamilelik Araçları",
+            "desc": "Kasılma zamanlayıcısı, tekme sayacı, kilo takibi ve daha fazlası"
+        },
+        "forum": {
+            "title": "Topluluk Forumu",
+            "desc": "Diğer annelerle bağlantı kurun ve deneyimlerinizi paylaşın"
+        },
+        "multilang": {
+            "title": "Çoklu Dil",
+            "desc": "Dünya çapında anneler için 38 dilde kullanılabilir"
+        }
+    },
+    "trimester": {
+        "title": "Hamilelik Evreleri",
+        "first": "İlk Trimester",
+        "second": "İkinci Trimester",
+        "third": "Üçüncü Trimester",
+        "firstDesc": "Bebeğinizin ana organları oluşmaya başlar. Sabah bulantısı ve yorgunluk yaşayabilirsiniz.",
+        "secondDesc": "Bebeğiniz hızla büyür ve ilk hareketleri hissedebilirsiniz. Enerji seviyeleri genellikle iyileşir.",
+        "thirdDesc": "Bebeğiniz doğuma hazırlanır. Tahmini doğum tarihiniz yaklaştıkça daha fazla rahatsızlık yaşayabilirsiniz."
+    },
+    "download": {
+        "title": "Mobil Uygulamayı İndirin",
+        "subtitle": "Mobil uygulamamızla hamileliğinizi hareket halindeyken takip edin",
+        "downloadOn": "İndir",
+        "getItOn": "Edinin"
+    },
+    "footer": {
+        "description": "Hamilelik yolculuğunuz boyunca güvenilir arkadaşınız.",
+        "quickLinks": "Hızlı Bağlantılar",
+        "community": "Topluluk",
+        "legal": "Yasal",
+        "blog": "Blog",
+        "faq": "SSS",
+        "privacy": "Gizlilik Politikası",
+        "terms": "Hizmet Şartları",
+        "contact": "İletişim",
+        "rights": "Tüm hakları saklıdır."
+    },
+    "calculator": {
+        "title": "Hamilelik Hesaplayıcı",
+        "subtitle": "Tahmini doğum tarihinizi hesaplayın ve hamileliğinizi takip edin",
+        "lmpMethod": "Son Adet Tarihi",
+        "conceptionMethod": "Gebe Kalma Tarihi",
+        "ivfMethod": "Tüp Bebek Transfer Tarihi",
+        "ultrasoundMethod": "Ultrason Tarihi",
+        "cycleLength": "Döngü Uzunluğu (gün)",
+        "selectMethod": "Hesaplama yöntemini seçin",
+        "results": "Sonuçlarınız",
+        "conception": "Gebe Kalma Tarihi",
+        "firstTrimesterEnd": "İlk Trimester Sonu",
+        "secondTrimesterEnd": "İkinci Trimester Sonu",
+        "weekByWeek": "Hafta Hafta İlerleme"
+    },
+    "weeklyGuide": {
+        "title": "Haftalık Hamilelik Rehberi",
+        "subtitle": "Her hafta bebeğinizin gelişimi hakkında bilgi edinin",
+        "babySize": "Bebek Boyutu",
+        "babyDevelopment": "Bebek Gelişimi",
+        "motherChanges": "Vücudunuzdaki Değişiklikler",
+        "tips": "Bu Hafta İçin İpuçları",
+        "selectWeek": "Hafta Seçin"
+    },
+    "nutrition": {
+        "title": "Hamilelik Beslenmesi",
+        "subtitle": "Hamilelik için sağlıklı beslenme rehberi",
+        "recommended": "Önerilen Yiyecekler",
+        "avoid": "Kaçınılması Gereken Yiyecekler",
+        "supplements": "Takviyeler",
+        "mealPlan": "Öğün Planlaması",
+        "hydration": "Hidrate Kalın"
+    },
+    "tools": {
+        "title": "Hamilelik Araçları",
+        "subtitle": "Hamilelik yolculuğunuz için yararlı araçlar",
+        "contractionTimer": "Kasılma Zamanlayıcısı",
+        "kickCounter": "Tekme Sayacı",
+        "weightTracker": "Kilo Takibi",
+        "appointmentTracker": "Randevu Takibi",
+        "babyNames": "Bebek İsimleri",
+        "hospitalBag": "Hastane Çantası Kontrol Listesi"
+    },
+    "forum": {
+        "title": "Topluluk Forumu",
+        "subtitle": "Diğer hamile annelerle bağlantı kurun",
+        "categories": "Kategoriler",
+        "recentPosts": "Son Gönderiler",
+        "newPost": "Yeni Gönderi",
+        "replies": "yanıt",
+        "views": "görüntüleme",
+        "login": "Giriş Yap",
+        "register": "Kayıt Ol",
+        "postTitle": "Gönderi Başlığı",
+        "postContent": "Mesajınızı yazın...",
+        "submit": "Gönder",
+        "cancel": "İptal",
+        "allCategories": "Tüm Kategoriler",
+        "firstTrimester": "İlk Trimester",
+        "secondTrimester": "İkinci Trimester",
+        "thirdTrimester": "Üçüncü Trimester",
+        "laborDelivery": "Doğum",
+        "babyNames": "Bebek İsimleri",
+        "nutrition": "Beslenme ve Sağlık",
+        "relationships": "İlişkiler",
+        "workLife": "İş ve Kariyer",
+        "general": "Genel Tartışma"
+    },
+    "privacy": {
+        "subtitle": "Bilgilerinizi nasıl koruyup yönettiğimiz",
+        "lastUpdated": "Son Güncelleme: Aralık 2025",
+        "intro": "Hamilelik Hesaplayıcı'da gizliliğinizi ciddiye alıyoruz. Bu Gizlilik Politikası, web sitemizi ve hizmetlerimizi kullandığınızda kişisel bilgilerinizi nasıl topladığımızı, kullandığımızı ve koruduğumuzu açıklar.",
+        "infoCollect": "Topladığımız Bilgiler",
+        "personalInfo": "Kişisel Bilgiler",
+        "personalInfoDesc": "Hizmetlerimizi kullandığınızda aşağıdaki bilgileri toplayabiliriz:",
+        "info1": "Hamilelikle ilgili tarihler (son adet tarihi, tahmini doğum tarihi)",
+        "info2": "Sağlık takip verileri (kilo, tekme sayısı, kasılmalar)",
+        "info3": "Dil tercihleri",
+        "info4": "Forum gönderileri ve yorumları (topluluk özelliklerini kullanıyorsanız)",
+        "autoInfo": "Otomatik Olarak Toplanan Bilgiler",
+        "auto1": "Tarayıcı türü ve sürümü",
+        "auto2": "Cihaz bilgileri",
+        "auto3": "IP adresi",
+        "auto4": "Ziyaret edilen sayfalar ve geçirilen süre",
+        "howUse": "Bilgilerinizi Nasıl Kullanıyoruz",
+        "useDesc": "Topladığımız bilgileri şu amaçlarla kullanıyoruz:",
+        "use1": "Hamilelik takip hizmetlerimizi sağlamak ve geliştirmek",
+        "use2": "Hamilelik evrenize göre deneyiminizi kişiselleştirmek",
+        "use3": "Tercihlerinizi ve ilerlemenizi cihazınızda yerel olarak kaydetmek",
+        "use4": "Web sitemizi geliştirmek için kullanım kalıplarını analiz etmek",
+        "use5": "Sorularınıza ve destek taleplerinize yanıt vermek",
+        "dataStorage": "Veri Depolama",
+        "localStorage": "Yerel Depolama",
+        "localStorageDesc": "Hamilelik verilerinizin çoğu, tarayıcı localStorage kullanılarak cihazınızda yerel olarak saklanır. Bu, hassas sağlık bilgilerinizin cihazınızda kalması ve sunucularımıza iletilmemesi anlamına gelir.",
+        "security": "Veri Güvenliği",
+        "securityDesc": "Bilgilerinizi korumak için aşağıdakiler dahil uygun güvenlik önlemleri uyguluyoruz:",
+        "security1": "Tüm veri iletimi için SSL şifreleme",
+        "security2": "Düzenli güvenlik denetimleri",
+        "security3": "Kişisel verilere sınırlı erişim",
+        "security4": "Güvenli veri saklama uygulamaları",
+        "cookies": "Çerezler",
+        "cookiesDesc": "Çerezleri ve benzer teknolojileri şu amaçlarla kullanıyoruz:",
+        "cookie1": "Dil tercihinizi hatırlamak",
+        "cookie2": "Oturumunuzu açık tutmak (varsa)",
+        "cookie3": "Web sitesi trafiğini analiz etmek",
+        "rights": "Haklarınız",
+        "rightsDesc": "Aşağıdaki haklara sahipsiniz:",
+        "right1": "Kişisel verilerinize erişim",
+        "right2": "Verilerinizi silme (tarayıcı depolamayı temizleme)",
+        "right3": "Analiz takibinden çıkma",
+        "right4": "Sakladığımız veriler hakkında bilgi talep etme",
+        "children": "Çocuk Gizliliği",
+        "childrenDesc": "Hizmetlerimiz yetişkinlere yöneliktir. 13 yaşın altındaki çocuklardan bilerek bilgi toplamıyoruz.",
+        "changes": "Bu Politikadaki Değişiklikler",
+        "changesDesc": "Bu Gizlilik Politikasını zaman zaman güncelleyebiliriz. Herhangi bir değişikliği bu sayfada yeni politikayı yayınlayarak ve \"Son Güncelleme\" tarihini güncelleyerek size bildireceğiz.",
+        "contact": "Bize Ulaşın",
+        "contactDesc": "Bu Gizlilik Politikası hakkında sorularınız varsa, lütfen bizimle iletişime geçin:",
+        "contactPage": "Veya ziyaret edin"
+    },
+    "terms": {
+        "subtitle": "Lütfen hizmetlerimizi kullanmadan önce bu şartları dikkatlice okuyun",
+        "lastUpdated": "Son Güncelleme: Aralık 2025",
+        "intro": "Hamilelik Hesaplayıcı'ya hoş geldiniz. Web sitemize ve hizmetlerimize erişerek veya bunları kullanarak, bu Hizmet Şartlarına bağlı kalmayı kabul etmiş olursunuz. Bu şartları kabul etmiyorsanız, lütfen hizmetlerimizi kullanmayın.",
+        "medicalDisclaimer": "Tıbbi Sorumluluk Reddi",
+        "medicalDisclaimerDesc": "Hamilelik Hesaplayıcı tarafından sağlanan bilgiler yalnızca genel bilgilendirme amaçlıdır ve profesyonel tıbbi tavsiye, teşhis veya tedavinin yerine geçmesi amaçlanmamıştır. Tıbbi bir durumla ilgili sorularınız için her zaman doktorunuzun veya diğer nitelikli bir sağlık sağlayıcısının tavsiyesini alın.",
+        "acceptance": "Şartların Kabulü",
+        "acceptanceDesc": "Hizmetlerimizi kullanarak şunları onaylamış olursunuz:",
+        "accept1": "En az 18 yaşındasınız veya ebeveyn gözetiminde hizmeti kullanıyorsunuz",
+        "accept2": "Bu Hizmet Şartlarını okuduğunuzu ve anladığınızı",
+        "accept3": "Bu şartlara ve Gizlilik Politikamıza bağlı kalmayı kabul ettiğinizi",
+        "accept4": "Hizmeti yalnızca yasal amaçlar için kullanacağınızı",
+        "useOfService": "Hizmet Kullanımı",
+        "permitted": "İzin Verilen Kullanım",
+        "permittedDesc": "Hizmetlerimizi şu amaçlarla kullanabilirsiniz:",
+        "perm1": "Hamilelik ilerlemenizi hesaplama ve takip etme",
+        "perm2": "Hamilelik hakkında eğitim içeriğine erişim",
+        "perm3": "Hamilelik araçlarını kullanma (tekme sayacı, kasılma zamanlayıcısı vb.)",
+        "perm4": "Topluluk forumlarına katılma (topluluk kurallarına tabi)",
+        "prohibited": "Yasak Kullanım",
+        "prohibitedDesc": "Şunları yapamazsınız:",
+        "prohib1": "Hizmeti herhangi bir yasadışı amaç için kullanmak",
+        "prohib2": "Zararlı, saldırgan veya uygunsuz içerik yayınlamak",
+        "prohib3": "Sistemlerimize yetkisiz erişim kazanmaya çalışmak",
+        "prohib4": "Hizmeti engellemek veya kesintiye uğratmak",
+        "prohib5": "İzinsiz içeriğimizi kopyalamak, değiştirmek veya dağıtmak",
+        "prohib6": "Hizmete erişmek için otomatik sistemler kullanmak",
+        "accuracy": "Bilgi Doğruluğu",
+        "accuracyDesc": "Doğru hamilelik hesaplamaları ve bilgiler sağlamaya çalışsak da:",
+        "acc1": "Tahmini doğum tarihi hesaplamaları, standart hamilelik süresine (40 hafta) dayalı tahminlerdir",
+        "acc2": "Her hamilelik benzersizdir ve hesaplamalarımızdan farklılık gösterebilir",
+        "acc3": "Sağlanan tıbbi bilgiler yalnızca eğitim amaçlıdır",
+        "acc4": "Önemli tarihleri ve bilgileri her zaman sağlık sağlayıcınızla onaylayın",
+        "community": "Topluluk Kuralları",
+        "communityDesc": "Forum ve topluluk özelliklerimizi kullanırken:",
+        "comm1": "Diğer kullanıcılara saygılı ve destekleyici olun",
+        "comm2": "Tıbbi tavsiye vermeyin - profesyonel yardım aramayı teşvik edin",
+        "comm3": "Başkalarının kişisel bilgilerini paylaşmayın",
+        "comm4": "Uygunsuz içeriği moderatörlere bildirin",
+        "comm5": "Spam veya tanıtım içeriği göndermeyin",
+        "intellectual": "Fikri Mülkiyet",
+        "intellectualDesc": "Hamilelik Hesaplayıcı'daki metin, grafikler, logolar, simgeler, resimler ve yazılım dahil ancak bunlarla sınırlı olmamak üzere tüm içerikler Hamilelik Hesaplayıcı'nın mülkiyetindedir ve fikri mülkiyet yasalarıyla korunmaktadır.",
+        "liability": "Sorumluluk Sınırlaması",
+        "liabilityDesc": "Yasaların izin verdiği azami ölçüde, Hamilelik Hesaplayıcı şunlardan sorumlu olmayacaktır:",
+        "liab1": "Herhangi bir dolaylı, arızi veya sonuç olarak ortaya çıkan zararlar",
+        "liab2": "Hesaplamalardaki veya içerikteki hatalar veya yanlışlıklar",
+        "liab3": "Hizmetimizden alınan bilgilere dayalı kararlar",
+        "liab4": "Hizmet kesintileri veya teknik sorunlar",
+        "liab5": "Cihazınızda yerel olarak saklanan veri kaybı",
+        "changes": "Şartlardaki Değişiklikler",
+        "changesDesc": "Bu Hizmet Şartlarını istediğimiz zaman değiştirme hakkını saklı tutarız. Değişiklikler web sitesinde yayınlandıktan hemen sonra yürürlüğe girecektir. Herhangi bir değişiklikten sonra hizmeti kullanmaya devam etmeniz yeni şartları kabul ettiğiniz anlamına gelir.",
+        "governing": "Geçerli Hukuk",
+        "governingDesc": "Bu Hizmet Şartları, hukuk çatışması ilkelerini dikkate almaksızın geçerli yasalara göre yönetilir ve yorumlanır.",
+        "contact": "Bize Ulaşın",
+        "contactDesc": "Bu Hizmet Şartları hakkında sorularınız varsa, lütfen bizimle iletişime geçin:",
+        "contactPage": "Veya ziyaret edin"
+    },
+    "contact": {
+        "subtitle": "Sizden haber almak isteriz. Bizimle iletişime geçin!",
+        "getInTouch": "İletişime Geçin",
+        "description": "Sorularınız, geri bildirimleriniz veya önerileriniz mi var? Yardım etmek için buradayız! Formu doldurun veya aşağıdaki kanallardan doğrudan bize ulaşın.",
+        "email": "E-posta",
+        "responseTime": "Yanıt Süresi",
+        "responseTimeDesc": "Genellikle 24-48 saat içinde yanıt veriyoruz",
+        "community": "Topluluk",
+        "communityDesc": "Diğer annelerle bağlantı kurmak için topluluk forumumuza katılın",
+        "sendMessage": "Bize Mesaj Gönderin",
+        "name": "Adınız",
+        "emailLabel": "E-posta Adresi",
+        "subject": "Konu",
+        "selectSubject": "Bir konu seçin",
+        "generalInquiry": "Genel Sorgu",
+        "feedback": "Geri Bildirim",
+        "bugReport": "Hata Bildirimi",
+        "featureRequest": "Özellik İsteği",
+        "partnership": "Ortaklık",
+        "other": "Diğer",
+        "message": "Mesajınız",
+        "messagePlaceholder": "Size nasıl yardımcı olabileceğimizi söyleyin...",
+        "send": "Mesaj Gönder",
+        "thankYou": "Teşekkürler!",
+        "thankYouDesc": "Mesajınız başarıyla gönderildi. Yakında size geri döneceğiz!"
+    },
+    "faq": {
+        "q1": "Tahmini doğum tarihi hesaplayıcısı ne kadar doğru?",
+        "a1": "Hesaplayıcımız standart Naegele kuralını (Son adet + 280 gün) kullanır. Bir tahmin sağlar, ancak bebeklerin yalnızca %5'i tam doğum tarihlerinde doğar. Sağlık sağlayıcınız ultrason ölçümlerine göre doğum tarihinizi ayarlayabilir.",
+        "q2": "Verilerim güvende mi?",
+        "a2": "Evet! Hamilelik verilerinizin çoğu, tarayıcı localStorage kullanılarak cihazınızda yerel olarak saklanır. Bu, hassas sağlık bilgilerinizin cihazınızda kalması ve sunucularımıza iletilmemesi anlamına gelir.",
+        "q3": "Bu uygulama tıbbi tavsiyenin yerine geçer mi?",
+        "a3": "Hayır. Hamilelik Hesaplayıcı yalnızca bilgilendirme amaçlıdır. Hamileliğinizle ilgili tıbbi tavsiye, teşhis veya tedavi için her zaman sağlık sağlayıcınıza danışın.",
+        "q4": "Nasıl yeni bir özellik önerebilirim?",
+        "a4": "Kullanıcılarımızdan haber almayı seviyoruz! Yukarıdaki iletişim formunu kullanın ve konu olarak \"Özellik İsteği\"ni seçin. Tüm önerileri inceliyor ve kullanıcı talebine göre özelliklere öncelik veriyoruz."
+    },
+    "weeks": {
+        "4": {
+            "sizeName": "Haşhaş tohumu",
+            "development": [
+                "Blastosist rahim duvarına yerleşir",
+                "Plasenta oluşmaya başlar",
+                "Amniyotik kesecik gelişmeye başlar",
+                "Nöral tüp oluşmaya başlar"
+            ],
+            "changes": [
+                "Hafif lekelenme görülebilir (implantasyon kanaması)",
+                "Göğüs hassasiyeti başlayabilir",
+                "Yorgunluk yaygındır",
+                "Adet gecikmesi"
+            ],
+            "tip": "Henüz başlamadıysanız prenatal vitaminler almaya başlayın. Yeterli folik asit almaya odaklanın (günde 400-800 mcg)."
+        },
+        "8": {
+            "sizeName": "Ahududu",
+            "development": [
+                "Yüz özellikleri oluşuyor (gözler, burun, ağız)",
+                "Kollar ve bacaklar gelişiyor",
+                "Kalp dakikada yaklaşık 150-170 atış yapıyor",
+                "Beyin hızla gelişiyor"
+            ],
+            "changes": [
+                "Sabah bulantısı artabilir",
+                "Sık idrara çıkma",
+                "Ruh hali değişimleri yaygındır",
+                "Yemek isteksizliği veya istekleri başlayabilir"
+            ],
+            "tip": "Bulantıya yardımcı olmak için küçük, sık öğünler yiyin. Zencefil ve B6 vitamini sabah bulantısını azaltmaya yardımcı olabilir."
+        },
+        "12": {
+            "sizeName": "Misket limonu",
+            "development": [
+                "Bebek emme hareketleri yapabilir",
+                "Tırnaklar oluşuyor",
+                "Tüm ana organlar oluşmuştur",
+                "Bebek idrar üretmeye başlar"
+            ],
+            "changes": [
+                "Bulantı azalmaya başlayabilir",
+                "Daha fazla enerji geri dönüyor",
+                "Rahim kasık kemiğinin üzerine çıkıyor",
+                "Düşük riski azalıyor"
+            ],
+            "tip": "Diş kontrolü için iyi bir zaman. Henüz yapmadıysanız ilk trimester taramanızı planlayın."
+        },
+        "16": {
+            "sizeName": "Avokado",
+            "development": [
+                "Bebek sesleri duyabilir",
+                "Kemikler sertleşiyor",
+                "Gözler hareket ediyor",
+                "Dolaşım sistemi çalışıyor"
+            ],
+            "changes": [
+                "Bebek hareketlerini hissetmeye başlayabilirsiniz",
+                "Yuvarlak bağ ağrısı oluşabilir",
+                "Artan kan akışından hamilelik parıltısı",
+                "Burun tıkanıklığı yaygındır"
+            ],
+            "tip": "Bebeğe daha iyi kan akışı için yan yatmaya başlayın. Destek için yastık kullanın."
+        },
+        "20": {
+            "sizeName": "Muz",
+            "development": [
+                "Bebek tat tomurcukları geliştiriyor",
+                "Sesinizi tanıyabilir",
+                "Başında saç büyüyor",
+                "Düzenli uyku düzeni gelişiyor"
+            ],
+            "changes": [
+                "Hamileliğin yarı noktası!",
+                "Sırt ağrıları artabilir",
+                "Bacak krampları başlayabilir",
+                "Karın gözle görülür şekilde büyüyor"
+            ],
+            "tip": "Hidrate kalın ve hafif esneme yapın. Genellikle anatomi tarama ultrasonu bu zamanda yapılır."
+        },
+        "24": {
+            "sizeName": "Mısır koçanı",
+            "development": [
+                "Bebeğin akciğerleri gelişiyor",
+                "Seslere tepki verebilir",
+                "Yüz tamamen oluşmuştur",
+                "Ayak izleri ve parmak izleri oluşuyor"
+            ],
+            "changes": [
+                "Braxton Hicks kasılmaları başlayabilir",
+                "Çatlaklar görünebilir",
+                "Ayaklarda ve ayak bileklerinde şişlik",
+                "Mide yanması artabilir"
+            ],
+            "tip": "Glikoz tolerans testinizi yaptırın. Bebeğin hareketlerini izleyin - şimdi düzenli tekmeler hissetmelisiniz."
+        },
+        "28": {
+            "sizeName": "Patlıcan",
+            "development": [
+                "Bebeğin gözleri açılıp kapanabilir",
+                "Beyin hızla büyüyor",
+                "Uyku sırasında rüya görebilir",
+                "Nefes alma hareketlerini pratik ediyor"
+            ],
+            "changes": [
+                "Nefes darlığı yaygındır",
+                "Uyku sorunu",
+                "Daha sık tuvalete gitme",
+                "Canlı rüyalar"
+            ],
+            "tip": "Tekmeleri her gün saymaya başlayın. Azalmış hareket fark ederseniz, sağlık sağlayıcınızla iletişime geçin."
+        },
+        "32": {
+            "sizeName": "Hindistan cevizi",
+            "development": [
+                "Bebek hızla kilo alıyor",
+                "Nefes alma hareketlerini pratik ediyor",
+                "Kemikler sertleşiyor",
+                "Bebek baş aşağı pozisyonda olabilir"
+            ],
+            "changes": [
+                "Sık idrara çıkma geri dönüyor",
+                "Mide yanması artabilir",
+                "Braxton Hicks daha belirgin hale geliyor",
+                "Rahat pozisyon bulmakta zorluk"
+            ],
+            "tip": "Hastane çantanızı hazırlayın. Henüz başlamadıysanız doğum derslerine katılmaya başlayın."
+        },
+        "36": {
+            "sizeName": "Marul",
+            "development": [
+                "Bebeğin akciğerleri neredeyse olgunlaştı",
+                "Baş pelvise yerleşebilir",
+                "Haftada yaklaşık yarım kilo alıyor",
+                "Lanugo'nun (ince tüy) çoğu döküldü"
+            ],
+            "changes": [
+                "Artan pelvik baskı",
+                "Yuva yapma içgüdüsü başlar",
+                "Bebeğin \"düştüğünü\" hissedebilirsiniz",
+                "Olası hafiflik (daha kolay nefes alma)"
+            ],
+            "tip": "Doğum belirtilerini bilin. Doğum planınızı sonlandırın ve mümkünse hastaneyi gezin."
+        },
+        "40": {
+            "sizeName": "Balkabağı",
+            "development": [
+                "Bebek tamamen gelişti!",
+                "Ortalama ağırlık: 3.4 kg",
+                "Ortalama uzunluk: 50 cm",
+                "Doğmaya hazır!"
+            ],
+            "changes": [
+                "Mukus tıkacının olası kaybı",
+                "Su kesesı patlyabilir",
+                "Düzenli kasılmalar doğumu işaret eder",
+                "Aşırı yuva yapma dürtüsü"
+            ],
+            "tip": "Mümkün olduğunca dinlenin. Doğum başlarsa veya herhangi bir endişeniz varsa sağlık sağlayıcınızla iletişime geçin."
+        }
+    }
+}

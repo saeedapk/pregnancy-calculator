@@ -1,0 +1,468 @@
+{
+    "app": {
+        "name": "Graviditetskalkylator",
+        "description": "Följ din graviditetsresa med vår omfattande graviditetskalkylator"
+    },
+    "nav": {
+        "home": "Hem",
+        "calculator": "Kalkylator",
+        "weeklyGuide": "Veckoguid",
+        "nutrition": "Näring",
+        "tools": "Verktyg",
+        "forum": "Forum"
+    },
+    "hero": {
+        "title": "Följ Din Graviditetsresa",
+        "subtitle": "Beräkna ditt förlossningsdatum, följ veckovis framsteg och få personliga tips för en hälsosam graviditet",
+        "calculateBtn": "Beräkna Förlossningsdatum",
+        "weeklyBtn": "Veckoguid"
+    },
+    "quickCalc": {
+        "title": "Snabb Graviditetskalkylator",
+        "subtitle": "Ange datum för din senaste mens",
+        "lmpLabel": "Senaste Mens",
+        "calculateBtn": "Beräkna",
+        "enterDate": "Vänligen ange datum för din senaste mens",
+        "invalidDate": "Vänligen ange ett giltigt datum"
+    },
+    "results": {
+        "dueDate": "Förlossningsdatum",
+        "currentWeek": "Nuvarande Vecka",
+        "daysRemaining": "Återstående Dagar",
+        "trimester": "Trimester"
+    },
+    "common": {
+        "week": "Vecka",
+        "weeks": "veckor",
+        "days": "dagar",
+        "day": "Dag"
+    },
+    "features": {
+        "title": "Funktioner",
+        "calculator": {
+            "title": "Förlossningsdatumkalkylator",
+            "desc": "Beräkna ditt förväntade förlossningsdatum baserat på din senaste mens"
+        },
+        "weeklyGuide": {
+            "title": "Veckoguid",
+            "desc": "Följ ditt barns utveckling vecka för vecka med detaljerad information"
+        },
+        "nutrition": {
+            "title": "Näringsdtips",
+            "desc": "Få personliga näringsråd för varje trimester"
+        },
+        "tools": {
+            "title": "Graviditetsverktyg",
+            "desc": "Värkräknare, sparktävling, viktkontroll och mer"
+        },
+        "forum": {
+            "title": "Gemenskapsforum",
+            "desc": "Anslut med andra mammor och dela dina upplevelser"
+        },
+        "multilang": {
+            "title": "Flerspråkig",
+            "desc": "Tillgänglig på 38 språk för mödrar över hela världen"
+        }
+    },
+    "trimester": {
+        "title": "Graviditetsstadier",
+        "first": "Första Trimestern",
+        "second": "Andra Trimestern",
+        "third": "Tredje Trimestern",
+        "firstDesc": "Ditt barns huvudorgan börjar bildas. Du kan uppleva morgonillamående och trötthet.",
+        "secondDesc": "Ditt barn växer snabbt och du kan känna de första rörelserna. Energinivåerna förbättras ofta.",
+        "thirdDesc": "Ditt barn förbereder sig för födseln. Du kan uppleva mer obehag när ditt förlossningsdatum närmar sig."
+    },
+    "download": {
+        "title": "Ladda Ner Mobilappen",
+        "subtitle": "Följ din graviditet på språng med vår mobilapp",
+        "downloadOn": "Ladda ner på",
+        "getItOn": "Hämta på"
+    },
+    "footer": {
+        "description": "Din pålitliga följeslagare genom hela din graviditetsresa.",
+        "quickLinks": "Snabblänkar",
+        "community": "Gemenskap",
+        "legal": "Juridisk",
+        "blog": "Blogg",
+        "faq": "Vanliga Frågor",
+        "privacy": "Sekretesspolicy",
+        "terms": "Användarvillkor",
+        "contact": "Kontakta Oss",
+        "rights": "Alla rättigheter förbehållna."
+    },
+    "calculator": {
+        "title": "Graviditetskalkylator",
+        "subtitle": "Beräkna ditt förlossningsdatum och följ din graviditet",
+        "lmpMethod": "Senaste Mens",
+        "conceptionMethod": "Befruktningsdatum",
+        "ivfMethod": "IVF-överföringsdatum",
+        "ultrasoundMethod": "Ultraljudsdatum",
+        "cycleLength": "Cykellängd (dagar)",
+        "selectMethod": "Välj beräkningsmetod",
+        "results": "Dina Resultat",
+        "conception": "Befruktningsdatum",
+        "firstTrimesterEnd": "Första Trimestern Slutar",
+        "secondTrimesterEnd": "Andra Trimestern Slutar",
+        "weekByWeek": "Vecka för Vecka Framsteg"
+    },
+    "weeklyGuide": {
+        "title": "Veckovis Graviditetsguide",
+        "subtitle": "Lär dig om ditt barns utveckling varje vecka",
+        "babySize": "Barnstorlek",
+        "babyDevelopment": "Barnutveckling",
+        "motherChanges": "Förändringar i Din Kropp",
+        "tips": "Tips för Denna Vecka",
+        "selectWeek": "Välj Vecka"
+    },
+    "nutrition": {
+        "title": "Graviditetsnäring",
+        "subtitle": "Guide för hälsosam kost under graviditet",
+        "recommended": "Rekommenderade Livsmedel",
+        "avoid": "Livsmedel att Undvika",
+        "supplements": "Kosttillskott",
+        "mealPlan": "Måltidsplanering",
+        "hydration": "Håll Dig Hydrerad"
+    },
+    "tools": {
+        "title": "Graviditetsverktyg",
+        "subtitle": "Användbara verktyg för din graviditetsresa",
+        "contractionTimer": "Värkräknare",
+        "kickCounter": "Sparkräknare",
+        "weightTracker": "Viktkontroll",
+        "appointmentTracker": "Tidsbokning",
+        "babyNames": "Barnnamn",
+        "hospitalBag": "Sjukhusväska Checklista"
+    },
+    "forum": {
+        "title": "Gemenskapsforum",
+        "subtitle": "Anslut med andra blivande mammor",
+        "categories": "Kategorier",
+        "recentPosts": "Senaste Inlägg",
+        "newPost": "Nytt Inlägg",
+        "replies": "svar",
+        "views": "visningar",
+        "login": "Logga In",
+        "register": "Registrera",
+        "postTitle": "Inläggstitel",
+        "postContent": "Skriv ditt meddelande...",
+        "submit": "Skicka",
+        "cancel": "Avbryt",
+        "allCategories": "Alla Kategorier",
+        "firstTrimester": "Första Trimestern",
+        "secondTrimester": "Andra Trimestern",
+        "thirdTrimester": "Tredje Trimestern",
+        "laborDelivery": "Förlossning",
+        "babyNames": "Barnnamn",
+        "nutrition": "Näring & Hälsa",
+        "relationships": "Relationer",
+        "workLife": "Arbete & Karriär",
+        "general": "Allmän Diskussion"
+    },
+    "privacy": {
+        "subtitle": "Hur vi skyddar och hanterar din information",
+        "lastUpdated": "Senast Uppdaterad: December 2025",
+        "intro": "På Graviditetskalkylator tar vi din integritet på allvar. Denna Integritetspolicy förklarar hur vi samlar in, använder och skyddar din personliga information när du använder vår webbplats och tjänster.",
+        "infoCollect": "Information Vi Samlar In",
+        "personalInfo": "Personlig Information",
+        "personalInfoDesc": "Vi kan samla in följande information när du använder våra tjänster:",
+        "info1": "Graviditetsrelaterade datum (senaste mens, förlossningsdatum)",
+        "info2": "Hälsodata (vikt, antal sparkar, värkar)",
+        "info3": "Språkpreferenser",
+        "info4": "Foruminlägg och kommentarer (om du använder gemenskapsfunktioner)",
+        "autoInfo": "Automatiskt Insamlad Information",
+        "auto1": "Webbläsartyp och version",
+        "auto2": "Enhetsinformation",
+        "auto3": "IP-adress",
+        "auto4": "Besökta sidor och tid som spenderas",
+        "howUse": "Hur Vi Använder Din Information",
+        "useDesc": "Vi använder den information vi samlar in för att:",
+        "use1": "Tillhandahålla och förbättra våra graviditetsspårningstjänster",
+        "use2": "Personalisera din upplevelse baserat på din graviditetsfas",
+        "use3": "Spara dina preferenser och framsteg lokalt på din enhet",
+        "use4": "Analysera användningsmönster för att förbättra vår webbplats",
+        "use5": "Svara på dina frågor och supportförfrågningar",
+        "dataStorage": "Datalagring",
+        "localStorage": "Lokal Lagring",
+        "localStorageDesc": "Det mesta av din graviditetsdata lagras lokalt på din enhet med hjälp av webbläsarens localStorage. Detta innebär att din känsliga hälsoinformation stannar på din enhet och inte överförs till våra servrar.",
+        "security": "Datasäkerhet",
+        "securityDesc": "Vi implementerar lämpliga säkerhetsåtgärder för att skydda din information, inklusive:",
+        "security1": "SSL-kryptering för all dataöverföring",
+        "security2": "Regelbundna säkerhetsgranskningar",
+        "security3": "Begränsad åtkomst till personuppgifter",
+        "security4": "Säkra datalagringspraxis",
+        "cookies": "Cookies",
+        "cookiesDesc": "Vi använder cookies och liknande teknologier för att:",
+        "cookie1": "Komma ihåg din språkpreferens",
+        "cookie2": "Hålla dig inloggad (om tillämpligt)",
+        "cookie3": "Analysera webbplatstrafik",
+        "rights": "Dina Rättigheter",
+        "rightsDesc": "Du har rätt att:",
+        "right1": "Få tillgång till dina personuppgifter",
+        "right2": "Ta bort dina data (rensa webbläsarlagring)",
+        "right3": "Välja bort analysspårning",
+        "right4": "Begära information om data vi innehar",
+        "children": "Barns Integritet",
+        "childrenDesc": "Våra tjänster är avsedda för vuxna. Vi samlar inte medvetet in information från barn under 13 år.",
+        "changes": "Ändringar i Denna Policy",
+        "changesDesc": "Vi kan uppdatera denna Integritetspolicy då och då. Vi kommer att meddela dig om eventuella ändringar genom att publicera den nya policyn på denna sida och uppdatera datumet \"Senast Uppdaterad\".",
+        "contact": "Kontakta Oss",
+        "contactDesc": "Om du har frågor om denna Integritetspolicy, vänligen kontakta oss:",
+        "contactPage": "Eller besök vår"
+    },
+    "terms": {
+        "subtitle": "Vänligen läs dessa villkor noggrant innan du använder våra tjänster",
+        "lastUpdated": "Senast Uppdaterad: December 2025",
+        "intro": "Välkommen till Graviditetskalkylator. Genom att få tillgång till eller använda vår webbplats och tjänster godkänner du att vara bunden av dessa Användarvillkor. Om du inte godkänner dessa villkor, vänligen använd inte våra tjänster.",
+        "medicalDisclaimer": "Medicinskt Ansvarsfriskrivning",
+        "medicalDisclaimerDesc": "Informationen som tillhandahålls av Graviditetskalkylator är endast för allmänna informationssyften och är inte avsedd som ersättning för professionell medicinsk rådgivning, diagnos eller behandling. Sök alltid råd från din läkare eller annan kvalificerad vårdgivare med frågor du kan ha angående ett medicinskt tillstånd.",
+        "acceptance": "Godkännande av Villkor",
+        "acceptanceDesc": "Genom att använda våra tjänster bekräftar du att du:",
+        "accept1": "Är minst 18 år gammal eller använder tjänsten under föräldratillsyn",
+        "accept2": "Har läst och förstått dessa Användarvillkor",
+        "accept3": "Godkänner att vara bunden av dessa villkor och vår Integritetspolicy",
+        "accept4": "Kommer att använda tjänsten endast för lagliga ändamål",
+        "useOfService": "Användning av Tjänsten",
+        "permitted": "Tillåten Användning",
+        "permittedDesc": "Du får använda våra tjänster för att:",
+        "perm1": "Beräkna och följa din graviditetsframsteg",
+        "perm2": "Få tillgång till utbildningsinnehåll om graviditet",
+        "perm3": "Använda graviditetsverktyg (sparkräknare, värkräknare, etc.)",
+        "perm4": "Delta i gemenskapsforum (under förutsättning av gemenskapsriktlinjer)",
+        "prohibited": "Förbjuden Användning",
+        "prohibitedDesc": "Du får inte:",
+        "prohib1": "Använda tjänsten för något olagligt syfte",
+        "prohib2": "Publicera skadligt, stötande eller olämpligt innehåll",
+        "prohib3": "Försöka få obehörig åtkomst till våra system",
+        "prohib4": "Störa eller avbryta tjänsten",
+        "prohib5": "Kopiera, ändra eller distribuera vårt innehåll utan tillstånd",
+        "prohib6": "Använda automatiserade system för att komma åt tjänsten",
+        "accuracy": "Informationens Noggrannhet",
+        "accuracyDesc": "Även om vi strävar efter att tillhandahålla korrekta graviditetsberäkningar och information:",
+        "acc1": "Förlossningsdatumberäkningar är uppskattningar baserade på standardgraviditetslängd (40 veckor)",
+        "acc2": "Varje graviditet är unik och kan skilja sig från våra beräkningar",
+        "acc3": "Medicinsk information tillhandahålls endast för utbildningssyften",
+        "acc4": "Bekräfta alltid viktiga datum och information med din vårdgivare",
+        "community": "Gemenskapsriktlinjer",
+        "communityDesc": "När du använder vårt forum och gemenskapsfunktioner:",
+        "comm1": "Var respektfull och stödjande mot andra användare",
+        "comm2": "Ge inte medicinsk rådgivning - uppmuntra att söka professionell hjälp",
+        "comm3": "Dela inte personlig information om andra",
+        "comm4": "Rapportera olämpligt innehåll till moderatorer",
+        "comm5": "Skicka inte spam eller marknadsföringsinnehåll",
+        "intellectual": "Immateriell Egendom",
+        "intellectualDesc": "Allt innehåll på Graviditetskalkylator, inklusive men inte begränsat till text, grafik, logotyper, ikoner, bilder och programvara, är egendom tillhörande Graviditetskalkylator och är skyddat av immateriella rättigheter.",
+        "liability": "Ansvarsbegränsning",
+        "liabilityDesc": "I den utsträckning som lagen tillåter ska Graviditetskalkylator inte hållas ansvarig för:",
+        "liab1": "Eventuella indirekta, oavsiktliga eller följdskador",
+        "liab2": "Fel eller felaktigheter i beräkningar eller innehåll",
+        "liab3": "Beslut som fattas baserat på information från vår tjänst",
+        "liab4": "Tjänstavbrott eller tekniska problem",
+        "liab5": "Förlust av data som lagras lokalt på din enhet",
+        "changes": "Ändringar i Villkoren",
+        "changesDesc": "Vi förbehåller oss rätten att ändra dessa Användarvillkor när som helst. Ändringar träder i kraft omedelbart efter publicering på webbplatsen. Din fortsatta användning av tjänsten efter eventuella ändringar utgör godkännande av de nya villkoren.",
+        "governing": "Tillämplig Lag",
+        "governingDesc": "Dessa Användarvillkor ska styras av och tolkas i enlighet med tillämplig lag, utan hänsyn till lagkonfliktsprinciper.",
+        "contact": "Kontakta Oss",
+        "contactDesc": "Om du har frågor om dessa Användarvillkor, vänligen kontakta oss:",
+        "contactPage": "Eller besök vår"
+    },
+    "contact": {
+        "subtitle": "Vi skulle älska att höra från dig. Kontakta oss!",
+        "getInTouch": "Kontakta Oss",
+        "description": "Har du frågor, feedback eller förslag? Vi är här för att hjälpa! Fyll i formuläret eller kontakta oss direkt via kanalerna nedan.",
+        "email": "E-post",
+        "responseTime": "Svarstid",
+        "responseTimeDesc": "Vi svarar vanligtvis inom 24-48 timmar",
+        "community": "Gemenskap",
+        "communityDesc": "Gå med i vårt gemenskapsforum för att ansluta med andra mammor",
+        "sendMessage": "Skicka Oss ett Meddelande",
+        "name": "Ditt Namn",
+        "emailLabel": "E-postadress",
+        "subject": "Ämne",
+        "selectSubject": "Välj ett ämne",
+        "generalInquiry": "Allmän Förfrågan",
+        "feedback": "Feedback",
+        "bugReport": "Felrapport",
+        "featureRequest": "Funktionsförfrågan",
+        "partnership": "Partnerskap",
+        "other": "Annat",
+        "message": "Ditt Meddelande",
+        "messagePlaceholder": "Berätta hur vi kan hjälpa dig...",
+        "send": "Skicka Meddelande",
+        "thankYou": "Tack!",
+        "thankYouDesc": "Ditt meddelande har skickats framgångsrikt. Vi återkommer snart!"
+    },
+    "faq": {
+        "q1": "Hur noggrann är förlossningsdatumkalkylatorn?",
+        "a1": "Vår kalkylator använder den standardiserade Naegeles regel (sista mens + 280 dagar). Den ger en uppskattning, men endast cirka 5% av barnen föds på sitt exakta förlossningsdatum. Din vårdgivare kan justera ditt förlossningsdatum baserat på ultraljudsmätningar.",
+        "q2": "Är mina data säkra?",
+        "a2": "Ja! Det mesta av din graviditetsdata lagras lokalt på din enhet med hjälp av webbläsarens localStorage. Detta innebär att din känsliga hälsoinformation stannar på din enhet och inte överförs till våra servrar.",
+        "q3": "Ersätter denna app medicinsk rådgivning?",
+        "a3": "Nej. Graviditetskalkylator är endast för informationssyften. Rådgör alltid med din vårdgivare för medicinsk rådgivning, diagnos eller behandling relaterad till din graviditet.",
+        "q4": "Hur kan jag föreslå en ny funktion?",
+        "a4": "Vi älskar att höra från våra användare! Använd kontaktformuläret ovan och välj \"Funktionsförfrågan\" som ämne. Vi granskar alla förslag och prioriterar funktioner baserat på användarefterfrågan."
+    },
+    "weeks": {
+        "4": {
+            "sizeName": "Vallmofrö",
+            "development": [
+                "Blastocysten implanteras i livmoderslemhinnan",
+                "Placentan börjar bildas",
+                "Fosterhinnesäcken börjar utvecklas",
+                "Neuralröret börjar bildas"
+            ],
+            "changes": [
+                "Lätt blödning kan förekomma (implantationsblödning)",
+                "Bröstömhet kan börja",
+                "Trötthet är vanligt",
+                "Utebliven mens"
+            ],
+            "tip": "Börja ta graviditetsvitaminer om du inte redan gjort det. Fokusera på att få tillräckligt med folsyra (400-800 mcg dagligen)."
+        },
+        "8": {
+            "sizeName": "Hallon",
+            "development": [
+                "Ansiktsdrag bildas (ögon, näsa, mun)",
+                "Armar och ben utvecklas",
+                "Hjärtat slår cirka 150-170 slag per minut",
+                "Hjärnan växer snabbt"
+            ],
+            "changes": [
+                "Morgonillamående kan förvärras",
+                "Täta urinträngningar",
+                "Humörsvängningar är vanliga",
+                "Mataversioner eller sug kan börja"
+            ],
+            "tip": "Ät små, täta måltider för att hjälpa mot illamående. Ingefära och vitamin B6 kan lindra morgonillamående."
+        },
+        "12": {
+            "sizeName": "Lime",
+            "development": [
+                "Barnet kan göra sugrörelser",
+                "Naglar bildas",
+                "Alla huvudorgan har bildats",
+                "Barnet börjar producera urin"
+            ],
+            "changes": [
+                "Illamående kan börja minska",
+                "Mer energi återvänder",
+                "Livmodern höjer sig över blygdbenet",
+                "Risken för missfall minskar"
+            ],
+            "tip": "Bra tid för tandläkarkontroll. Boka första trimesterns screening om du inte redan gjort det."
+        },
+        "16": {
+            "sizeName": "Avokado",
+            "development": [
+                "Barnet kan höra ljud",
+                "Benen hårdnar",
+                "Ögonen rör sig",
+                "Cirkulationssystemet fungerar"
+            ],
+            "changes": [
+                "Du kan börja känna barnets rörelser",
+                "Runda ligamentsmärtor kan uppstå",
+                "Graviditetsglöd från ökad blodcirkulation",
+                "Nästäppa är vanligt"
+            ],
+            "tip": "Börja sova på sidan för att förbättra blodflödet till barnet. Använd kuddar för stöd."
+        },
+        "20": {
+            "sizeName": "Banan",
+            "development": [
+                "Barnet utvecklar smaklökar",
+                "Kan känna igen din röst",
+                "Hår växer på huvudet",
+                "Regelbundna sömnmönster utvecklas"
+            ],
+            "changes": [
+                "Halvvägs genom graviditeten!",
+                "Ryggsmärtor kan öka",
+                "Benkramper kan börja",
+                "Magen växer märkbart"
+            ],
+            "tip": "Håll dig hydrerad och gör försiktiga stretching-övningar. Detta är vanligtvis när anatomi-ultraljudet görs."
+        },
+        "24": {
+            "sizeName": "Majskolv",
+            "development": [
+                "Barnets lungor utvecklas",
+                "Kan reagera på ljud",
+                "Ansiktet är fullständigt format",
+                "Fot- och fingeravtryck bildas"
+            ],
+            "changes": [
+                "Braxton Hicks-sammandragningar kan börja",
+                "Bristningar kan uppstå",
+                "Svullnad i fötter och vrister",
+                "Halsbränna kan öka"
+            ],
+            "tip": "Gör glukostoleranstest. Övervaka barnets rörelser - du bör känna regelbundna sparkar nu."
+        },
+        "28": {
+            "sizeName": "Aubergine",
+            "development": [
+                "Barnets ögon kan öppnas och stängas",
+                "Hjärnan växer snabbt",
+                "Kan drömma under sömnen",
+                "Övar andningsrörelser"
+            ],
+            "changes": [
+                "Andfåddhet är vanligt",
+                "Svårt att sova",
+                "Täta toalettbesök",
+                "Livliga drömmar"
+            ],
+            "tip": "Börja räkna sparkar dagligen. Om du märker minskade rörelser, kontakta din vårdgivare."
+        },
+        "32": {
+            "sizeName": "Kokosnöt",
+            "development": [
+                "Barnet går upp snabbt i vikt",
+                "Övar andningsrörelser",
+                "Benen hårdnar",
+                "Barnet kan vara i huvudläge"
+            ],
+            "changes": [
+                "Täta urinträngningar återkommer",
+                "Halsbränna kan förvärras",
+                "Braxton Hicks blir mer märkbara",
+                "Svårt att hitta bekväm position"
+            ],
+            "tip": "Packa din sjukhusväska. Börja gå på förlossningsförberedande kurser om du inte redan gjort det."
+        },
+        "36": {
+            "sizeName": "Romansallad",
+            "development": [
+                "Barnets lungor är nästan mogna",
+                "Huvudet kan sjunka ner i bäckenet",
+                "Går upp cirka ett halvt pund per vecka",
+                "Det mesta av luddhåret har fallit av"
+            ],
+            "changes": [
+                "Ökat bäckentryck",
+                "Häckningsinstinkt slår till",
+                "Du kan känna barnet sjunka",
+                "Möjlig lättnad (lättare andning)"
+            ],
+            "tip": "Lär känna tecknen på förlossning. Slutför din förlossningsplan och besök sjukhuset om möjligt."
+        },
+        "40": {
+            "sizeName": "Pumpa",
+            "development": [
+                "Barnet är fullgånget!",
+                "Genomsnittsvikt: 3,4 kg",
+                "Genomsnittslängd: 51 cm",
+                "Redo att födas!"
+            ],
+            "changes": [
+                "Möjlig förlust av slempropp",
+                "Vattnet kan gå",
+                "Regelbundna sammandragningar signalerar förlossning",
+                "Stark häckningsdrift"
+            ],
+            "tip": "Vila så mycket som möjligt. Kontakta din vårdgivare när förlossningen börjar eller om du har funderingar."
+        }
+    }
+}

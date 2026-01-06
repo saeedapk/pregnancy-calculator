@@ -1,0 +1,468 @@
+{
+    "app": {
+        "name": "Terhességi Kalkulátor",
+        "description": "Kövesse nyomon terhességi útját átfogó terhességi kalkulátorunkkal"
+    },
+    "nav": {
+        "home": "Kezdőlap",
+        "calculator": "Kalkulátor",
+        "weeklyGuide": "Heti Útmutató",
+        "nutrition": "Táplálkozás",
+        "tools": "Eszközök",
+        "forum": "Fórum"
+    },
+    "hero": {
+        "title": "Kövesse nyomon terhességi útját",
+        "subtitle": "Számítsa ki a születési időpontot, kövesse nyomon a heti haladást és kapjon személyre szabott tanácsokat az egészséges terhességhez",
+        "calculateBtn": "Születési időpont kiszámítása",
+        "weeklyBtn": "Heti Útmutató"
+    },
+    "quickCalc": {
+        "title": "Gyors Terhességi Kalkulátor",
+        "subtitle": "Adja meg az utolsó menstruáció dátumát",
+        "lmpLabel": "Utolsó menstruáció",
+        "calculateBtn": "Számítás",
+        "enterDate": "Kérjük, adja meg az utolsó menstruáció dátumát",
+        "invalidDate": "Kérjük, adjon meg egy érvényes dátumot"
+    },
+    "results": {
+        "dueDate": "Születési időpont",
+        "currentWeek": "Jelenlegi hét",
+        "daysRemaining": "Hátralévő napok",
+        "trimester": "Trimeszter"
+    },
+    "common": {
+        "week": "Hét",
+        "weeks": "hét",
+        "days": "nap",
+        "day": "Nap"
+    },
+    "features": {
+        "title": "Funkciók",
+        "calculator": {
+            "title": "Születési időpont kalkulátor",
+            "desc": "Számítsa ki a várható születési időpontot az utolsó menstruáció alapján"
+        },
+        "weeklyGuide": {
+            "title": "Heti útmutató",
+            "desc": "Kövesse nyomon babája fejlődését hétről hétre részletes információkkal"
+        },
+        "nutrition": {
+            "title": "Táplálkozási tanácsok",
+            "desc": "Kapjon személyre szabott táplálkozási tanácsokat minden trimeszterre"
+        },
+        "tools": {
+            "title": "Terhességi eszközök",
+            "desc": "Összehúzódás időmérő, rúgásszámláló, súlykövető és még sok más"
+        },
+        "forum": {
+            "title": "Közösségi fórum",
+            "desc": "Kapcsolódjon más anyákhoz és ossza meg tapasztalatait"
+        },
+        "multilang": {
+            "title": "Többnyelvű",
+            "desc": "Elérhető 38 nyelven anyák számára világszerte"
+        }
+    },
+    "trimester": {
+        "title": "Terhesség szakaszai",
+        "first": "Első trimeszter",
+        "second": "Második trimeszter",
+        "third": "Harmadik trimeszter",
+        "firstDesc": "Babája fő szervei kezdenek kialakulni. Reggeli rosszullét és fáradtság jelentkezhet.",
+        "secondDesc": "Babája gyorsan növekszik, és érezheti az első mozgásokat. Az energiaszint gyakran javul.",
+        "thirdDesc": "Babája felkészül a születésre. Több kényelmetlenséget tapasztalhat, ahogy közeledik a születési időpont."
+    },
+    "download": {
+        "title": "Töltse le a mobilalkalmazást",
+        "subtitle": "Kövesse nyomon terhességét útközben mobilalkalmazásunkkal",
+        "downloadOn": "Letöltés",
+        "getItOn": "Szerezze be"
+    },
+    "footer": {
+        "description": "Megbízható társa az egész terhesség alatt.",
+        "quickLinks": "Gyors linkek",
+        "community": "Közösség",
+        "legal": "Jogi",
+        "blog": "Blog",
+        "faq": "GYIK",
+        "privacy": "Adatvédelmi szabályzat",
+        "terms": "Felhasználási feltételek",
+        "contact": "Kapcsolat",
+        "rights": "Minden jog fenntartva."
+    },
+    "calculator": {
+        "title": "Terhességi kalkulátor",
+        "subtitle": "Számítsa ki a születési időpontot és kövesse nyomon terhességét",
+        "lmpMethod": "Utolsó menstruáció",
+        "conceptionMethod": "Fogantatás dátuma",
+        "ivfMethod": "IVF átültetés dátuma",
+        "ultrasoundMethod": "Ultrahang dátuma",
+        "cycleLength": "Ciklus hossza (napok)",
+        "selectMethod": "Válassza ki a számítási módszert",
+        "results": "Az Ön eredményei",
+        "conception": "Fogantatás dátuma",
+        "firstTrimesterEnd": "Első trimeszter vége",
+        "secondTrimesterEnd": "Második trimeszter vége",
+        "weekByWeek": "Heti haladás"
+    },
+    "weeklyGuide": {
+        "title": "Heti terhességi útmutató",
+        "subtitle": "Tudjon meg többet babája fejlődéséről minden héten",
+        "babySize": "Baba mérete",
+        "babyDevelopment": "Baba fejlődése",
+        "motherChanges": "Változások a testében",
+        "tips": "Tippek erre a hétre",
+        "selectWeek": "Válasszon hetet"
+    },
+    "nutrition": {
+        "title": "Táplálkozás terhesség alatt",
+        "subtitle": "Egészséges táplálkozási útmutató terhességhez",
+        "recommended": "Ajánlott ételek",
+        "avoid": "Kerülendő ételek",
+        "supplements": "Táplálékkiegészítők",
+        "mealPlan": "Étkezés tervezés",
+        "hydration": "Maradjon hidratált"
+    },
+    "tools": {
+        "title": "Terhességi eszközök",
+        "subtitle": "Hasznos eszközök terhességi útjához",
+        "contractionTimer": "Összehúzódás időmérő",
+        "kickCounter": "Rúgásszámláló",
+        "weightTracker": "Súlykövető",
+        "appointmentTracker": "Időpontkövető",
+        "babyNames": "Babanevek",
+        "hospitalBag": "Kórházi táska ellenőrző lista"
+    },
+    "forum": {
+        "title": "Közösségi fórum",
+        "subtitle": "Kapcsolódjon más várandós anyákhoz",
+        "categories": "Kategóriák",
+        "recentPosts": "Legutóbbi bejegyzések",
+        "newPost": "Új bejegyzés",
+        "replies": "válasz",
+        "views": "megtekintés",
+        "login": "Bejelentkezés",
+        "register": "Regisztráció",
+        "postTitle": "Bejegyzés címe",
+        "postContent": "Írja meg üzenetét...",
+        "submit": "Küldés",
+        "cancel": "Mégse",
+        "allCategories": "Minden kategória",
+        "firstTrimester": "Első trimeszter",
+        "secondTrimester": "Második trimeszter",
+        "thirdTrimester": "Harmadik trimeszter",
+        "laborDelivery": "Szülés",
+        "babyNames": "Babanevek",
+        "nutrition": "Táplálkozás és egészség",
+        "relationships": "Kapcsolatok",
+        "workLife": "Munka és karrier",
+        "general": "Általános beszélgetés"
+    },
+    "privacy": {
+        "subtitle": "Hogyan védjük és kezeljük az Ön adatait",
+        "lastUpdated": "Utoljára frissítve: 2025 december",
+        "intro": "A Terhességi Kalkulátornál komolyan vesszük az Ön adatvédelmét. Ez az Adatvédelmi szabályzat elmagyarázza, hogyan gyűjtjük, használjuk és védjük személyes adatait, amikor weboldalunkat és szolgáltatásainkat használja.",
+        "infoCollect": "Gyűjtött információk",
+        "personalInfo": "Személyes információk",
+        "personalInfoDesc": "A következő információkat gyűjthetjük, amikor szolgáltatásainkat használja:",
+        "info1": "Terhességgel kapcsolatos dátumok (utolsó menstruáció, születési időpont)",
+        "info2": "Egészségkövető adatok (súly, rúgásszámlálás, összehúzódások)",
+        "info3": "Nyelvi beállítások",
+        "info4": "Fórum bejegyzések és hozzászólások (ha közösségi funkciókat használ)",
+        "autoInfo": "Automatikusan gyűjtött információk",
+        "auto1": "Böngésző típusa és verziója",
+        "auto2": "Eszközinformációk",
+        "auto3": "IP cím",
+        "auto4": "Meglátogatott oldalak és eltöltött idő",
+        "howUse": "Hogyan használjuk az Ön adatait",
+        "useDesc": "A gyűjtött információkat a következőkre használjuk:",
+        "use1": "Terhességkövető szolgáltatásaink nyújtása és fejlesztése",
+        "use2": "Élményének személyre szabása a terhesség szakasza alapján",
+        "use3": "Beállításainak és előrehaladásának helyi mentése az eszközén",
+        "use4": "Használati minták elemzése weboldalunk fejlesztéséhez",
+        "use5": "Válaszolás kérdéseire és támogatási kéréseire",
+        "dataStorage": "Adattárolás",
+        "localStorage": "Helyi tárolás",
+        "localStorageDesc": "Terhességi adatainak többsége helyileg tárolódik az eszközén a böngésző localStorage használatával. Ez azt jelenti, hogy érzékeny egészségügyi információi az eszközén maradnak, és nem kerülnek át szervereinkre.",
+        "security": "Adatbiztonság",
+        "securityDesc": "Megfelelő biztonsági intézkedéseket alkalmazunk információi védelme érdekében, beleértve:",
+        "security1": "SSL titkosítás minden adatátvitelhez",
+        "security2": "Rendszeres biztonsági ellenőrzések",
+        "security3": "Korlátozott hozzáférés a személyes adatokhoz",
+        "security4": "Biztonságos adattárolási gyakorlatok",
+        "cookies": "Sütik",
+        "cookiesDesc": "Sütiket és hasonló technológiákat használunk a következőkre:",
+        "cookie1": "Nyelvi beállításának megjegyzése",
+        "cookie2": "Bejelentkezve tartás (ha alkalmazható)",
+        "cookie3": "Weboldal forgalmának elemzése",
+        "rights": "Az Ön jogai",
+        "rightsDesc": "Jogában áll:",
+        "right1": "Hozzáférni személyes adataihoz",
+        "right2": "Törölni adatait (böngésző tárolójának törlése)",
+        "right3": "Lemondani az analitikai követésről",
+        "right4": "Információt kérni az általunk tárolt adatokról",
+        "children": "Gyermekek adatvédelme",
+        "childrenDesc": "Szolgáltatásaink felnőtteknek szólnak. Nem gyűjtünk tudatosan információt 13 év alatti gyermekektől.",
+        "changes": "Változások ebben a szabályzatban",
+        "changesDesc": 'Időről időre frissíthetjük ezt az Adatvédelmi szabályzatot. Értesítjük Önt bármilyen változásról az új szabályzat ezen az oldalon történő közzétételével és az 'Utoljára frissítve" dátum frissítésével.",
+        "contact": "Kapcsolat",
+        "contactDesc": "Ha kérdése van ezzel az Adatvédelmi szabályzattal kapcsolatban, kérjük, lépjen kapcsolatba velünk:",
+        "contactPage": "Vagy látogassa meg"
+    },
+    "terms": {
+        "subtitle": "Kérjük, figyelmesen olvassa el ezeket a feltételeket szolgáltatásaink használata előtt",
+        "lastUpdated": "Utoljára frissítve: 2025 december",
+        "intro": "Üdvözöljük a Terhességi Kalkulátornál. Weboldalunk és szolgáltatásaink elérésével vagy használatával Ön elfogadja ezeket a Felhasználási feltételeket. Ha nem ért egyet ezekkel a feltételekkel, kérjük, ne használja szolgáltatásainkat.",
+        "medicalDisclaimer": "Orvosi felelősség kizárása",
+        "medicalDisclaimerDesc": "A Terhességi Kalkulátor által nyújtott információk csak általános tájékoztatási célokat szolgálnak, és nem helyettesítik a szakmai orvosi tanácsot, diagnózist vagy kezelést. Mindig kérje orvosa vagy más képzett egészségügyi szolgáltató tanácsát bármilyen egészségügyi állapottal kapcsolatos kérdéseivel.",
+        "acceptance": "Feltételek elfogadása",
+        "acceptanceDesc": "Szolgáltatásaink használatával Ön megerősíti, hogy:",
+        "accept1": "Legalább 18 éves, vagy szülői felügyelet mellett használja a szolgáltatást",
+        "accept2": "Elolvasta és megértette ezeket a Felhasználási feltételeket",
+        "accept3": "Elfogadja ezeket a feltételeket és Adatvédelmi szabályzatunkat",
+        "accept4": "Csak törvényes célokra fogja használni a szolgáltatást",
+        "useOfService": "A szolgáltatás használata",
+        "permitted": "Megengedett használat",
+        "permittedDesc": "Szolgáltatásainkat használhatja a következőkre:",
+        "perm1": "Terhességének kiszámítása és nyomon követése",
+        "perm2": "Terhességgel kapcsolatos oktatási tartalom elérése",
+        "perm3": "Terhességi eszközök használata (rúgásszámláló, összehúzódás időmérő stb.)",
+        "perm4": "Részvétel közösségi fórumokon (közösségi irányelvek betartásával)",
+        "prohibited": "Tiltott használat",
+        "prohibitedDesc": "Nem használhatja:",
+        "prohib1": "A szolgáltatást törvénytelen célra",
+        "prohib2": "Káros, sértő vagy nem megfelelő tartalom közzétételére",
+        "prohib3": "Jogosulatlan hozzáférés megszerzésére rendszereinkhez",
+        "prohib4": "A szolgáltatás zavarására vagy megszakítására",
+        "prohib5": "Tartalmunk engedély nélküli másolására, módosítására vagy terjesztésére",
+        "prohib6": "Automatizált rendszerek használatára a szolgáltatás eléréséhez",
+        "accuracy": "Információk pontossága",
+        "accuracyDesc": "Bár törekszünk pontos terhességi számítások és információk nyújtására:",
+        "acc1": "A születési időpont számítások becslések a standard terhességi időtartam alapján (40 hét)",
+        "acc2": "Minden terhesség egyedi és eltérhet számításainktól",
+        "acc3": "Az orvosi információk csak oktatási célokat szolgálnak",
+        "acc4": "Mindig erősítse meg a fontos dátumokat és információkat egészségügyi szolgáltatójával",
+        "community": "Közösségi irányelvek",
+        "communityDesc": "Fórumunk és közösségi funkcióink használatakor:",
+        "comm1": "Legyen tisztelettudó és támogató más felhasználókkal szemben",
+        "comm2": "Ne adjon orvosi tanácsot - bátorítsa szakmai segítség keresésére",
+        "comm3": "Ne ossza meg mások személyes adatait",
+        "comm4": "Jelentse a nem megfelelő tartalmat a moderátoroknak",
+        "comm5": "Ne küldjön spam vagy promóciós tartalmat",
+        "intellectual": "Szellemi tulajdon",
+        "intellectualDesc": "A Terhességi Kalkulátor minden tartalma, beleértve többek között a szöveget, grafikát, logókat, ikonokat, képeket és szoftvereket, a Terhességi Kalkulátor tulajdona, és szellemi tulajdonjogi törvények védik.",
+        "liability": "Felelősség korlátozása",
+        "liabilityDesc": "A törvény által megengedett teljes mértékben a Terhességi Kalkulátor nem vállal felelősséget:",
+        "liab1": "Közvetett, véletlen vagy következményes károkért",
+        "liab2": "Számítások vagy tartalom hibáiért vagy pontatlanságaiért",
+        "liab3": "Szolgáltatásunkból származó információkon alapuló döntésekért",
+        "liab4": "Szolgáltatás megszakításokért vagy műszaki problémákért",
+        "liab5": "Eszközén helyileg tárolt adatok elvesztéséért",
+        "changes": "Feltételek változásai",
+        "changesDesc": "Fenntartjuk a jogot ezeknek a Felhasználási feltételeknek bármikori módosítására. A változások a weboldalon való közzététel után azonnal hatályba lépnek. A szolgáltatás folyamatos használata bármilyen változás után az új feltételek elfogadását jelenti.",
+        "governing": "Irányadó jog",
+        "governingDesc": "Ezeket a Felhasználási feltételeket az alkalmazandó jogszabályok szabályozzák és értelmezik, tekintet nélkül a jogütközési elvekre.",
+        "contact": "Kapcsolat",
+        "contactDesc": "Ha kérdése van ezekkel a Felhasználási feltételekkel kapcsolatban, kérjük, lépjen kapcsolatba velünk:",
+        "contactPage": "Vagy látogassa meg"
+    },
+    "contact": {
+        "subtitle": "Örömmel hallanánk Önről. Lépjen kapcsolatba velünk!",
+        "getInTouch": "Lépjen kapcsolatba",
+        "description": "Kérdése, visszajelzése vagy javaslata van? Segítünk! Töltse ki az űrlapot, vagy lépjen kapcsolatba velünk közvetlenül az alábbi csatornákon keresztül.",
+        "email": "E-mail",
+        "responseTime": "Válaszidő",
+        "responseTimeDesc": "Általában 24-48 órán belül válaszolunk",
+        "community": "Közösség",
+        "communityDesc": "Csatlakozzon közösségi fórumunkhoz, hogy kapcsolatba lépjen más anyákkal",
+        "sendMessage": "Küldjön nekünk üzenetet",
+        "name": "Az Ön neve",
+        "emailLabel": "E-mail cím",
+        "subject": "Tárgy",
+        "selectSubject": "Válasszon tárgyat",
+        "generalInquiry": "Általános kérdés",
+        "feedback": "Visszajelzés",
+        "bugReport": "Hibajelentés",
+        "featureRequest": "Funkciókérés",
+        "partnership": "Partnerség",
+        "other": "Egyéb",
+        "message": "Az Ön üzenete",
+        "messagePlaceholder": "Mondja el, hogyan segíthetünk...",
+        "send": "Üzenet küldése",
+        "thankYou": "Köszönjük!",
+        "thankYouDesc": "Üzenetét sikeresen elküldtük. Hamarosan felvesszük Önnel a kapcsolatot!"
+    },
+    "faq": {
+        "q1": "Mennyire pontos a születési időpont kalkulátor?",
+        "a1": "Kalkulátorunk a standard Naegele-szabályt használja (utolsó menstruáció + 280 nap). Ez egy becslés, de csak a babák körülbelül 5%-a születik pontosan a várható időpontban. Egészségügyi szolgáltatója módosíthatja a születési időpontot ultrahang mérések alapján.",
+        "q2": "Biztonságban vannak az adataim?",
+        "a2": "Igen! Terhességi adatainak többsége helyileg tárolódik az eszközén a böngésző localStorage használatával. Ez azt jelenti, hogy érzékeny egészségügyi információi az eszközén maradnak, és nem kerülnek át szervereinkre.",
+        "q3": "Ez az alkalmazás helyettesíti az orvosi tanácsot?",
+        "a3": "Nem. A Terhességi Kalkulátor csak tájékoztatási célokat szolgál. Mindig konzultáljon egészségügyi szolgáltatójával terhességével kapcsolatos orvosi tanácsért, diagnózisért vagy kezelésért.",
+        "q4": "Hogyan javasolhatok új funkciót?",
+        "a4": 'Szeretjük hallani felhasználóinktól! Használja a fenti kapcsolatfelvételi űrlapot, és válassza a 'Funkciókérés' tárgyat. Minden javaslatot áttekintünk, és a felhasználói igények alapján rangsoroljuk a funkciókat.'
+    },
+    "weeks": {
+        "4": {
+            "sizeName": "Mákszem",
+            "development": [
+                "A blasztociszta beágyazódik a méh nyálkahártyájába",
+                "A placenta elkezd kialakulni",
+                "A magzatburok fejlődésnek indul",
+                "Az idegcső elkezd formálódni"
+            ],
+            "changes": [
+                "Enyhe foltosodás jelenhet meg (beágyazódási vérzés)",
+                "A mellek érzékenysége elkezdődhet",
+                "A fáradtság gyakori",
+                "Elmaradt menstruáció"
+            ],
+            "tip": "Kezdje el szedni a prenatális vitaminokat, ha még nem tette meg. Összpontosítson a megfelelő folsav bevitelre (napi 400-800 mcg)."
+        },
+        "8": {
+            "sizeName": "Málna",
+            "development": [
+                "Az arcvonások alakulnak (szemek, orr, száj)",
+                "A karok és lábak fejlődnek",
+                "A szív percenként körülbelül 150-170-szer ver",
+                "Az agy gyorsan fejlődik"
+            ],
+            "changes": [
+                "A reggeli rosszullét fokozódhat",
+                "Gyakori vizelés",
+                "Hangulatváltozások gyakoriak",
+                "Ételundor vagy étvágy jelentkezhet"
+            ],
+            "tip": "Egyen kis, gyakori étkezéseket az émelygés ellen. A gyömbér és a B6-vitamin segíthet csökkenteni a reggeli rosszullétet."
+        },
+        "12": {
+            "sizeName": "Lime",
+            "development": [
+                "A baba szopó mozdulatokat tud végezni",
+                "A körmök kialakulnak",
+                "Minden fő szerv kialakult",
+                "A baba elkezd vizeletet termelni"
+            ],
+            "changes": [
+                "Az émelygés csökkenni kezdhet",
+                "Több energia tér vissza",
+                "A méh a szeméremcsont fölé emelkedik",
+                "A vetélés kockázata csökken"
+            ],
+            "tip": "Jó idő a fogászati ellenőrzésre. Időpontot kell foglalni az első trimeszter szűrővizsgálatára, ha még nem tette meg."
+        },
+        "16": {
+            "sizeName": "Avokádó",
+            "development": [
+                "A baba hallja a hangokat",
+                "A csontok keményednek",
+                "A szemek mozognak",
+                "A keringési rendszer működik"
+            ],
+            "changes": [
+                "Elkezdhet érezni a baba mozgását",
+                "Kerek szalag fájdalom jelentkezhet",
+                "Terhességi ragyogás a fokozott véráramlástól",
+                "Az orrdugulás gyakori"
+            ],
+            "tip": "Kezdjen el oldalán aludni a jobb véráramlás érdekében a babához. Használjon párnákat támasztékként."
+        },
+        "20": {
+            "sizeName": "Banán",
+            "development": [
+                "A baba ízlelőbimbói fejlődnek",
+                "Felismeri a hangját",
+                "Haj növekszik a fején",
+                "Rendszeres alvási minták alakulnak ki"
+            ],
+            "changes": [
+                "A terhesség fele!",
+                "A hátfájás fokozódhat",
+                "Lábgörcsök kezdődhetnek",
+                "A has láthatóan nő"
+            ],
+            "tip": "Maradjon hidratált és végezzen gyengéd nyújtást. Általában ekkor készül az anatómiai ultrahang."
+        },
+        "24": {
+            "sizeName": "Kukoricacső",
+            "development": [
+                "A baba tüdeje fejlődik",
+                "Reagálhat a hangokra",
+                "Az arc teljesen kialakult",
+                "Ujj- és lábujjlenyomatok alakulnak ki"
+            ],
+            "changes": [
+                "Braxton Hicks összehúzódások kezdődhetnek",
+                "Terhességi csíkok jelenhetnek meg",
+                "Láb- és bokaödéma",
+                "A gyomorégés fokozódhat"
+            ],
+            "tip": "Végezze el a glükóz tolerancia tesztet. Figyelje a baba mozgásait - rendszeres rúgásokat kell éreznie."
+        },
+        "28": {
+            "sizeName": "Padlizsán",
+            "development": [
+                "A baba szemei nyílhatnak és csukódhatnak",
+                "Az agy gyorsan növekszik",
+                "Álmodhat alvás közben",
+                "Légzési mozdulatokat gyakorol"
+            ],
+            "changes": [
+                "Légszomj gyakori",
+                "Alvási problémák",
+                "Gyakoribb mosdóhasználat",
+                "Élénk álmok"
+            ],
+            "tip": "Kezdje el naponta számolni a rúgásokat. Ha csökkenő mozgást észlel, forduljon egészségügyi szolgáltatójához."
+        },
+        "32": {
+            "sizeName": "Kókuszdió",
+            "development": [
+                "A baba gyorsan hízik",
+                "Légzési mozdulatokat gyakorol",
+                "A csontok keményednek",
+                "A baba fejjel lefelé helyzetben lehet"
+            ],
+            "changes": [
+                "A gyakori vizelés visszatér",
+                "A gyomorégés fokozódhat",
+                "A Braxton Hicks összehúzódások észrevehetőbbé válnak",
+                "Nehéz kényelmes helyzetet találni"
+            ],
+            "tip": "Csomagolja össze a kórházi táskát. Kezdje el látogatni a szülésfelkészítő tanfolyamokat, ha még nem tette meg."
+        },
+        "36": {
+            "sizeName": "Fejes saláta",
+            "development": [
+                "A baba tüdeje majdnem érett",
+                "A fej beilleszkedhet a medencébe",
+                "Hetente körülbelül negyed kilót hízik",
+                "A lanugo (finom szőrzet) nagy része eltűnt"
+            ],
+            "changes": [
+                "Fokozott medencenyomás",
+                "Fészkelési ösztön jelentkezik",
+                'Érezheti, ahogy a baba \"lesüllyed\",
+                "Lehetséges könnyebbség (könnyebb légzés)"
+            ],
+            "tip": "Ismerje meg a szülés jeleit. Véglegesítse a szülési tervet és látogassa meg a kórházat, ha lehetséges."
+        },
+        "40": {
+            "sizeName": "Tök",
+            "development": [
+                "A baba érett!",
+                "Átlagos súly: 3,4 kg",
+                "Átlagos hossz: 51 cm",
+                "Készen áll a születésre!"
+            ],
+            "changes": [
+                "Nyákdugó elvesztése lehetséges",
+                "A magzatvíz elfolyhat",
+                "Rendszeres összehúzódások jelzik a szülést",
+                "Extrém fészkelési késztetés"
+            ],
+            "tip": "Pihenjen amennyit csak tud. Forduljon egészségügyi szolgáltatójához, ha kezdődik a szülés vagy bármilyen aggodalma van."
+        }
+    }
+}

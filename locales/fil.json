@@ -1,0 +1,468 @@
+{
+    "app": {
+        "name": "Calculator ng Pagbubuntis",
+        "description": "Subaybayan ang inyong paglalakbay sa pagbubuntis gamit ang aming komprehensibong calculator ng pagbubuntis"
+    },
+    "nav": {
+        "home": "Home",
+        "calculator": "Calculator",
+        "weeklyGuide": "Lingguhang Gabay",
+        "nutrition": "Nutrisyon",
+        "tools": "Mga Tool",
+        "forum": "Forum"
+    },
+    "hero": {
+        "title": "Subaybayan ang Inyong Paglalakbay sa Pagbubuntis",
+        "subtitle": "Kalkulahin ang inyong due date, subaybayan ang lingguhang pag-unlad, at makatanggap ng personalized na tips para sa malusog na pagbubuntis",
+        "calculateBtn": "Kalkulahin ang Due Date",
+        "weeklyBtn": "Lingguhang Gabay"
+    },
+    "quickCalc": {
+        "title": "Mabilis na Calculator ng Pagbubuntis",
+        "subtitle": "Ilagay ang petsa ng inyong huling regla",
+        "lmpLabel": "Huling Regla",
+        "calculateBtn": "Kalkulahin",
+        "enterDate": "Mangyaring ilagay ang petsa ng inyong huling regla",
+        "invalidDate": "Mangyaring maglagay ng valid na petsa"
+    },
+    "results": {
+        "dueDate": "Due Date",
+        "currentWeek": "Kasalukuyang Linggo",
+        "daysRemaining": "Natitirang Araw",
+        "trimester": "Trimester"
+    },
+    "common": {
+        "week": "Linggo",
+        "weeks": "linggo",
+        "days": "araw",
+        "day": "Araw"
+    },
+    "features": {
+        "title": "Mga Feature",
+        "calculator": {
+            "title": "Due Date Calculator",
+            "desc": "Kalkulahin ang inyong inaasahang due date batay sa inyong huling regla"
+        },
+        "weeklyGuide": {
+            "title": "Lingguhang Gabay",
+            "desc": "Subaybayan ang pag-unlad ng inyong sanggol linggo-linggo na may detalyadong impormasyon"
+        },
+        "nutrition": {
+            "title": "Mga Tip sa Nutrisyon",
+            "desc": "Makatanggap ng personalized na payo sa nutrisyon para sa bawat trimester"
+        },
+        "tools": {
+            "title": "Mga Tool sa Pagbubuntis",
+            "desc": "Contraction timer, kick counter, weight tracker at marami pang iba"
+        },
+        "forum": {
+            "title": "Community Forum",
+            "desc": "Makipag-ugnayan sa ibang mga ina at ibahagi ang inyong mga karanasan"
+        },
+        "multilang": {
+            "title": "Multi-Language",
+            "desc": "Available sa 38 wika para sa mga ina sa buong mundo"
+        }
+    },
+    "trimester": {
+        "title": "Mga Yugto ng Pagbubuntis",
+        "first": "Unang Trimester",
+        "second": "Ikalawang Trimester",
+        "third": "Ikatlong Trimester",
+        "firstDesc": "Nagsisimulang mabuo ang mga pangunahing organ ng inyong sanggol. Maaari kayong makaranas ng morning sickness at pagkapagod.",
+        "secondDesc": "Mabilis na lumalaki ang inyong sanggol at maaari ninyong maramdaman ang mga unang paggalaw. Ang antas ng enerhiya ay kadalasang bumubuti.",
+        "thirdDesc": "Naghahanda na ang inyong sanggol para sa panganganak. Habang papalapit ang inyong due date, maaari kayong makaranas ng mas maraming kakulangan sa ginhawa."
+    },
+    "download": {
+        "title": "Kunin ang Mobile App",
+        "subtitle": "Subaybayan ang inyong pagbubuntis kahit saan gamit ang aming mobile app",
+        "downloadOn": "I-download sa",
+        "getItOn": "Kunin sa"
+    },
+    "footer": {
+        "description": "Ang inyong mapagkakatiwalaang kasama sa buong paglalakbay ng pagbubuntis.",
+        "quickLinks": "Mabibilis na Link",
+        "community": "Komunidad",
+        "legal": "Legal",
+        "blog": "Blog",
+        "faq": "Mga Madalas Itanong",
+        "privacy": "Patakaran sa Privacy",
+        "terms": "Mga Tuntunin ng Serbisyo",
+        "contact": "Makipag-ugnayan",
+        "rights": "Lahat ng karapatan ay nakalaan."
+    },
+    "calculator": {
+        "title": "Calculator ng Pagbubuntis",
+        "subtitle": "Kalkulahin ang inyong due date at subaybayan ang inyong pagbubuntis",
+        "lmpMethod": "Huling Regla",
+        "conceptionMethod": "Petsa ng Conception",
+        "ivfMethod": "Petsa ng IVF Transfer",
+        "ultrasoundMethod": "Petsa ng Ultrasound",
+        "cycleLength": "Haba ng Cycle (araw)",
+        "selectMethod": "Pumili ng paraan ng pagkalkula",
+        "results": "Ang Inyong Mga Resulta",
+        "conception": "Petsa ng Conception",
+        "firstTrimesterEnd": "Katapusan ng Unang Trimester",
+        "secondTrimesterEnd": "Katapusan ng Ikalawang Trimester",
+        "weekByWeek": "Pag-unlad Linggo-linggo"
+    },
+    "weeklyGuide": {
+        "title": "Lingguhang Gabay sa Pagbubuntis",
+        "subtitle": "Alamin ang tungkol sa pag-unlad ng inyong sanggol bawat linggo",
+        "babySize": "Laki ng Sanggol",
+        "babyDevelopment": "Pag-unlad ng Sanggol",
+        "motherChanges": "Mga Pagbabago sa Inyong Katawan",
+        "tips": "Mga Tip para sa Linggong Ito",
+        "selectWeek": "Pumili ng Linggo"
+    },
+    "nutrition": {
+        "title": "Nutrisyon sa Pagbubuntis",
+        "subtitle": "Gabay sa malusog na pagkain para sa pagbubuntis",
+        "recommended": "Mga Inirerekomendang Pagkain",
+        "avoid": "Mga Pagkaing Dapat Iwasan",
+        "supplements": "Mga Supplement",
+        "mealPlan": "Pagpaplano ng Pagkain",
+        "hydration": "Manatiling Hydrated"
+    },
+    "tools": {
+        "title": "Mga Tool sa Pagbubuntis",
+        "subtitle": "Mga kapaki-pakinabang na tool para sa inyong paglalakbay sa pagbubuntis",
+        "contractionTimer": "Contraction Timer",
+        "kickCounter": "Kick Counter",
+        "weightTracker": "Weight Tracker",
+        "appointmentTracker": "Appointment Tracker",
+        "babyNames": "Mga Pangalan ng Sanggol",
+        "hospitalBag": "Checklist ng Hospital Bag"
+    },
+    "forum": {
+        "title": "Community Forum",
+        "subtitle": "Makipag-ugnayan sa ibang mga buntis na ina",
+        "categories": "Mga Kategorya",
+        "recentPosts": "Mga Kamakailang Post",
+        "newPost": "Bagong Post",
+        "replies": "mga sagot",
+        "views": "mga view",
+        "login": "Mag-login",
+        "register": "Magrehistro",
+        "postTitle": "Pamagat ng Post",
+        "postContent": "Isulat ang inyong mensahe...",
+        "submit": "Isumite",
+        "cancel": "Kanselahin",
+        "allCategories": "Lahat ng Kategorya",
+        "firstTrimester": "Unang Trimester",
+        "secondTrimester": "Ikalawang Trimester",
+        "thirdTrimester": "Ikatlong Trimester",
+        "laborDelivery": "Labor at Panganganak",
+        "babyNames": "Mga Pangalan ng Sanggol",
+        "nutrition": "Nutrisyon at Kalusugan",
+        "relationships": "Mga Relasyon",
+        "workLife": "Trabaho at Karera",
+        "general": "Pangkalahatang Talakayan"
+    },
+    "privacy": {
+        "subtitle": "Paano namin pinoprotektahan at hinahawakan ang inyong impormasyon",
+        "lastUpdated": "Huling Na-update: Disyembre 2025",
+        "intro": "Sa Pregnancy Calculator, sineseryoso namin ang inyong privacy. Ang Patakaran sa Privacy na ito ay naglalarawan kung paano namin kinokolekta, ginagamit, at pinoprotektahan ang inyong personal na impormasyon kapag ginagamit ninyo ang aming website at mga serbisyo.",
+        "infoCollect": "Impormasyong Kinokolekta Namin",
+        "personalInfo": "Personal na Impormasyon",
+        "personalInfoDesc": "Maaari kaming mangolekta ng sumusunod na impormasyon kapag ginagamit ninyo ang aming mga serbisyo:",
+        "info1": "Mga petsang nauugnay sa pagbubuntis (huling regla, due date)",
+        "info2": "Data sa pagsubaybay sa kalusugan (timbang, bilang ng sipa, kontraksiyon)",
+        "info3": "Mga kagustuhan sa wika",
+        "info4": "Mga post at komento sa forum (kung gumagamit ng mga feature ng komunidad)",
+        "autoInfo": "Awtomatikong Nakolektang Impormasyon",
+        "auto1": "Uri at bersyon ng browser",
+        "auto2": "Impormasyon ng aparato",
+        "auto3": "IP address",
+        "auto4": "Mga pahinang binisita at oras na ginugol",
+        "howUse": "Paano Namin Ginagamit ang Inyong Impormasyon",
+        "useDesc": "Ginagamit namin ang impormasyong nakolekta namin para sa:",
+        "use1": "Magbigay at mapabuti ang aming mga serbisyo sa pagsubaybay ng pagbubuntis",
+        "use2": "I-personalize ang inyong karanasan batay sa yugto ng inyong pagbubuntis",
+        "use3": "I-save ang inyong mga kagustuhan at pag-unlad nang lokal sa inyong aparato",
+        "use4": "Suriin ang mga pattern ng paggamit upang mapabuti ang aming website",
+        "use5": "Tumugon sa inyong mga katanungan at mga kahilingan sa suporta",
+        "dataStorage": "Pag-iimbak ng Data",
+        "localStorage": "Lokal na Pag-iimbak",
+        "localStorageDesc": "Karamihan sa inyong data sa pagbubuntis ay naka-imbak nang lokal sa inyong aparato gamit ang localStorage ng browser. Ibig sabihin nito na ang inyong sensitibong impormasyon sa kalusugan ay nananatili sa inyong aparato at hindi ipinapadala sa aming mga server.",
+        "security": "Seguridad ng Data",
+        "securityDesc": "Nagpapatupad kami ng naaangkop na mga hakbang sa seguridad upang protektahan ang inyong impormasyon, kabilang ang:",
+        "security1": "SSL encryption para sa lahat ng paglilipat ng data",
+        "security2": "Regular na mga audit sa seguridad",
+        "security3": "Limitadong access sa personal na data",
+        "security4": "Mga secure na gawi sa pag-iimbak ng data",
+        "cookies": "Mga Cookie",
+        "cookiesDesc": "Gumagamit kami ng mga cookie at katulad na teknolohiya para sa:",
+        "cookie1": "Tandaan ang inyong kagustuhan sa wika",
+        "cookie2": "Panatilihing naka-login kayo (kung naaangkop)",
+        "cookie3": "Suriin ang trapiko ng website",
+        "rights": "Ang Inyong Mga Karapatan",
+        "rightsDesc": "Mayroon kayong karapatang:",
+        "right1": "Ma-access ang inyong personal na data",
+        "right2": "Tanggalin ang inyong data (clear browser storage)",
+        "right3": "Mag-opt out sa analytics tracking",
+        "right4": "Humiling ng impormasyon tungkol sa data na hawak namin",
+        "children": "Privacy ng mga Bata",
+        "childrenDesc": "Ang aming mga serbisyo ay para sa mga adulto. Hindi kami sinasadyang nangongolekta ng impormasyon mula sa mga batang wala pang 13 taong gulang.",
+        "changes": "Mga Pagbabago sa Patakarang Ito",
+        "changesDesc": "Maaari naming i-update ang Patakaran sa Privacy na ito paminsan-minsan. Aabisuhan namin kayo tungkol sa anumang pagbabago sa pamamagitan ng pag-post ng bagong patakaran sa pahinang ito at pag-update ng petsang \"Huling Na-update\".",
+        "contact": "Makipag-ugnayan Sa Amin",
+        "contactDesc": "Kung mayroon kayong anumang mga tanong tungkol sa Patakaran sa Privacy na ito, mangyaring makipag-ugnayan sa amin sa:",
+        "contactPage": "O bisitahin ang aming"
+    },
+    "terms": {
+        "subtitle": "Mangyaring basahing mabuti ang mga tuntuning ito bago gamitin ang aming mga serbisyo",
+        "lastUpdated": "Huling Na-update: Disyembre 2025",
+        "intro": "Maligayang pagdating sa Pregnancy Calculator. Sa pag-access o paggamit ng aming website at mga serbisyo, sumasang-ayon kayo na sumunod sa mga Tuntunin ng Serbisyo na ito. Kung hindi kayo sumasang-ayon sa mga tuntuning ito, mangyaring huwag gamitin ang aming mga serbisyo.",
+        "medicalDisclaimer": "Medikal na Disclaimer",
+        "medicalDisclaimerDesc": "Ang impormasyong ibinibigay ng Pregnancy Calculator ay para lamang sa pangkalahatang layunin ng impormasyon at hindi inilaan bilang kapalit ng propesyonal na medikal na payo, diagnosis, o paggamot. Laging humingi ng payo mula sa inyong doktor o iba pang kwalipikadong provider ng healthcare sa anumang mga tanong na maaaring mayroon kayo tungkol sa medikal na kondisyon.",
+        "acceptance": "Pagtanggap ng mga Tuntunin",
+        "acceptanceDesc": "Sa paggamit ng aming mga serbisyo, kinukumpirma ninyo na:",
+        "accept1": "Kayo ay hindi bababa sa 18 taong gulang o gumagamit ng serbisyo sa ilalim ng pagmamanman ng magulang",
+        "accept2": "Nabasa at naintindihan ang mga Tuntunin ng Serbisyo na ito",
+        "accept3": "Sumasang-ayon na sumunod sa mga tuntuning ito at sa aming Patakaran sa Privacy",
+        "accept4": "Gagamitin lamang ang serbisyo para sa mga legal na layunin",
+        "useOfService": "Paggamit ng Serbisyo",
+        "permitted": "Pinapayagang Paggamit",
+        "permittedDesc": "Maaari ninyong gamitin ang aming mga serbisyo para sa:",
+        "perm1": "Kalkulahin at subaybayan ang pag-unlad ng inyong pagbubuntis",
+        "perm2": "I-access ang educational na content tungkol sa pagbubuntis",
+        "perm3": "Gamitin ang mga tool sa pagbubuntis (kick counter, contraction timer, atbp.)",
+        "perm4": "Makilahok sa mga forum ng komunidad (subject sa mga alituntunin ng komunidad)",
+        "prohibited": "Ipinagbabawal na Paggamit",
+        "prohibitedDesc": "Hindi ninyo maaaring:",
+        "prohib1": "Gamitin ang serbisyo para sa anumang ilegal na layunin",
+        "prohib2": "Mag-post ng nakakapinsalang, nakakasakit, o hindi naaangkop na content",
+        "prohib3": "Subukang makakuha ng walang pahintulot na access sa aming mga sistema",
+        "prohib4": "Makialam o guluhin ang serbisyo",
+        "prohib5": "Kopyahin, baguhin, o ipamahagi ang aming content nang walang pahintulot",
+        "prohib6": "Gumamit ng mga awtomatikong sistema upang ma-access ang serbisyo",
+        "accuracy": "Kawastuhan ng Impormasyon",
+        "accuracyDesc": "Bagaman nagsusumikap kaming magbigay ng tumpak na mga kalkulasyon at impormasyon sa pagbubuntis:",
+        "acc1": "Ang mga kalkulasyon ng due date ay mga pagtatantya batay sa karaniwang tagal ng pagbubuntis (40 linggo)",
+        "acc2": "Bawat pagbubuntis ay natatangi at maaaring mag-iba mula sa aming mga kalkulasyon",
+        "acc3": "Ang medikal na impormasyong ibinigay ay para lamang sa mga layunin ng edukasyon",
+        "acc4": "Laging kumpirmahin ang mga mahalagang petsa at impormasyon sa inyong healthcare provider",
+        "community": "Mga Alituntunin ng Komunidad",
+        "communityDesc": "Kapag gumagamit ng aming forum at mga feature ng komunidad:",
+        "comm1": "Maging mapagrespeto at suportado sa ibang mga user",
+        "comm2": "Huwag magbigay ng medikal na payo - hikayatin ang paghingi ng propesyonal na tulong",
+        "comm3": "Huwag ibahagi ang personal na impormasyon ng iba",
+        "comm4": "I-report ang hindi naaangkop na content sa mga moderator",
+        "comm5": "Huwag mag-spam o mag-post ng promotional na content",
+        "intellectual": "Intellectual Property",
+        "intellectualDesc": "Lahat ng content sa Pregnancy Calculator, kabilang ngunit hindi limitado sa teksto, graphics, logo, icons, mga larawan, at software, ay pag-aari ng Pregnancy Calculator at protektado ng mga batas sa intellectual property.",
+        "liability": "Limitasyon ng Pananagutan",
+        "liabilityDesc": "Sa buong lawak na pinapayagan ng batas, ang Pregnancy Calculator ay hindi magiging responsable para sa:",
+        "liab1": "Anumang indirect, incidental, o consequential na pinsala",
+        "liab2": "Mga pagkakamali o hindi kawastuhan sa mga kalkulasyon o content",
+        "liab3": "Mga desisyong ginawa batay sa impormasyon mula sa aming serbisyo",
+        "liab4": "Mga pagkaantala ng serbisyo o mga technical na isyu",
+        "liab5": "Pagkawala ng data na naka-imbak nang lokal sa inyong aparato",
+        "changes": "Mga Pagbabago sa mga Tuntunin",
+        "changesDesc": "Nakalaan namin ang karapatang baguhin ang mga Tuntunin ng Serbisyo na ito anumang oras. Ang mga pagbabago ay magiging epektibo kaagad pagkatapos i-post sa website. Ang inyong patuloy na paggamit ng serbisyo pagkatapos ng anumang pagbabago ay bumubuo ng pagtanggap sa mga bagong tuntunin.",
+        "governing": "Namamahalang Batas",
+        "governingDesc": "Ang mga Tuntunin ng Serbisyo na ito ay papamahalaan at bibigyang-kahulugan alinsunod sa naaangkop na mga batas, nang walang pagsasaalang-alang sa mga prinsipyo ng conflict of laws.",
+        "contact": "Makipag-ugnayan Sa Amin",
+        "contactDesc": "Kung mayroon kayong anumang mga tanong tungkol sa mga Tuntunin ng Serbisyo na ito, mangyaring makipag-ugnayan sa amin:",
+        "contactPage": "O bisitahin ang aming"
+    },
+    "contact": {
+        "subtitle": "Nais naming marinig mula sa inyo. Makipag-ugnayan sa amin!",
+        "getInTouch": "Makipag-ugnayan",
+        "description": "May mga tanong, feedback, o mga mungkahi? Nandito kami upang tumulong! Punan ang form o makipag-ugnayan sa amin nang direkta sa pamamagitan ng mga channel sa ibaba.",
+        "email": "Email",
+        "responseTime": "Oras ng Pagtugon",
+        "responseTimeDesc": "Karaniwang tumutugon kami sa loob ng 24-48 oras",
+        "community": "Komunidad",
+        "communityDesc": "Sumali sa aming community forum upang makipag-ugnayan sa ibang mga ina",
+        "sendMessage": "Magpadala ng Mensahe sa Amin",
+        "name": "Ang Inyong Pangalan",
+        "emailLabel": "Email Address",
+        "subject": "Paksa",
+        "selectSubject": "Pumili ng paksa",
+        "generalInquiry": "Pangkalahatang Katanungan",
+        "feedback": "Feedback",
+        "bugReport": "Bug Report",
+        "featureRequest": "Kahilingan sa Feature",
+        "partnership": "Partnership",
+        "other": "Iba Pa",
+        "message": "Ang Inyong Mensahe",
+        "messagePlaceholder": "Sabihin sa amin kung paano namin kayo matutulungan...",
+        "send": "Magpadala ng Mensahe",
+        "thankYou": "Salamat!",
+        "thankYouDesc": "Matagumpay na naipadala ang inyong mensahe. Makikipag-ugnayan kami sa inyo sa lalong madaling panahon!"
+    },
+    "faq": {
+        "q1": "Gaano katumpak ang due date calculator?",
+        "a1": "Ang aming calculator ay gumagamit ng standard na Naegele's rule (LMP + 280 araw). Nagbibigay ito ng pagtatantya, ngunit humigit-kumulang 5% lamang ng mga sanggol ang ipinanganak sa kanilang eksaktong due date. Maaaring ayusin ng inyong healthcare provider ang inyong due date batay sa mga sukatan ng ultrasound.",
+        "q2": "Ligtas ba ang aking data?",
+        "a2": "Oo! Karamihan sa inyong data sa pagbubuntis ay naka-imbak nang lokal sa inyong aparato gamit ang localStorage ng browser. Ibig sabihin nito na ang inyong sensitibong impormasyon sa kalusugan ay nananatili sa inyong aparato at hindi ipinapadala sa aming mga server.",
+        "q3": "Kapalit ba ng medikal na payo ang app na ito?",
+        "a3": "Hindi. Ang Pregnancy Calculator ay para lamang sa mga layunin ng impormasyon. Laging kumonsulta sa inyong healthcare provider para sa medikal na payo, diagnosis, o paggamot na nauugnay sa inyong pagbubuntis.",
+        "q4": "Paano ako makakamungkahi ng bagong feature?",
+        "a4": "Gusto naming marinig mula sa aming mga user! Gamitin ang contact form sa itaas at piliin ang \"Kahilingan sa Feature\" bilang paksa. Sinusuri namin ang lahat ng mga mungkahi at inuuna ang mga feature batay sa demand ng user."
+    },
+    "weeks": {
+        "4": {
+            "sizeName": "Buto ng poppy",
+            "development": [
+                "Ang blastocyst ay nagtatanim sa lining ng matres",
+                "Ang inunan ay nagsisimulang mabuo",
+                "Ang amniotic sac ay nagsisimulang lumaki",
+                "Ang neural tube ay nagsisimulang mabuo"
+            ],
+            "changes": [
+                "Maaaring maganap ang magaan na pagdurugo (implantation bleeding)",
+                "Ang pagiging malambot ng dibdib ay maaaring magsimula",
+                "Ang pagkapagod ay karaniwan",
+                "Napapalampas na regla"
+            ],
+            "tip": "Magsimulang uminom ng prenatal vitamins kung hindi ka pa nagsisimula. Tumuon sa pagkuha ng sapat na folic acid (400-800 mcg araw-araw)."
+        },
+        "8": {
+            "sizeName": "Raspberry",
+            "development": [
+                "Ang mga katangian ng mukha ay nabubuo (mata, ilong, bibig)",
+                "Ang mga braso at binti ay lumalaki",
+                "Ang puso ay tumitibok ng humigit-kumulang 150-170 beses bawat minuto",
+                "Ang utak ay mabilis na lumalaki"
+            ],
+            "changes": [
+                "Ang pagduduwal sa umaga ay maaaring lumala",
+                "Madalas na pag-ihi",
+                "Ang pagbabago ng mood ay karaniwan",
+                "Ang pagkamuhi o pag-asam sa pagkain ay maaaring magsimula"
+            ],
+            "tip": "Kumain ng maliit at madalas para tulungan ang pagduduwal. Ang luya at vitamin B6 ay maaaring makatulong na mabawasan ang morning sickness."
+        },
+        "12": {
+            "sizeName": "Dayap",
+            "development": [
+                "Ang sanggol ay makakagawa ng mga paggalaw ng pagsuso",
+                "Ang mga kuko ay nabubuo",
+                "Ang lahat ng pangunahing organ ay nabuo na",
+                "Ang sanggol ay nagsisimulang gumawa ng ihi"
+            ],
+            "changes": [
+                "Ang pagduduwal ay maaaring magsimulang bumaba",
+                "Mas maraming enerhiya ang bumabalik",
+                "Ang matres ay tumataas sa itaas ng pubic bone",
+                "Ang panganib ng pagkakunan ay bumababa"
+            ],
+            "tip": "Mabuting oras para sa dental checkup. Mag-iskedyul ng iyong first trimester screening kung hindi ka pa."
+        },
+        "16": {
+            "sizeName": "Avocado",
+            "development": [
+                "Ang sanggol ay makakarinig ng mga tunog",
+                "Ang mga buto ay tumitigas",
+                "Ang mga mata ay gumagalaw",
+                "Ang circulatory system ay gumagana"
+            ],
+            "changes": [
+                "Maaari mong simulang maramdaman ang mga paggalaw ng sanggol",
+                "Maaaring maganap ang round ligament pain",
+                "Pregnancy glow mula sa pagtaas ng daloy ng dugo",
+                "Ang baradong ilong ay karaniwan"
+            ],
+            "tip": "Magsimulang matulog sa gilid para sa mas mahusay na daloy ng dugo sa sanggol. Gumamit ng unan para sa suporta."
+        },
+        "20": {
+            "sizeName": "Saging",
+            "development": [
+                "Ang sanggol ay bumubuo ng taste buds",
+                "Makakakilala ng iyong boses",
+                "Ang buhok ay lumalaki sa ulo",
+                "Ang regular na sleep patterns ay lumalaki"
+            ],
+            "changes": [
+                "Halfway point ng pagbubuntis!",
+                "Ang sakit ng likod ay maaaring tumaas",
+                "Ang leg cramps ay maaaring magsimula",
+                "Ang tiyan ay halata nang lumalaki"
+            ],
+            "tip": "Manatiling hydrated at gumawa ng mahinang stretches. Ito ay karaniwang kapag ginagawa ang anatomy scan ultrasound."
+        },
+        "24": {
+            "sizeName": "Mais",
+            "development": [
+                "Ang baga ng sanggol ay lumalaki",
+                "Makakatugon sa mga tunog",
+                "Ang mukha ay ganap nang nabuo",
+                "Ang footprints at fingerprints ay nabubuo"
+            ],
+            "changes": [
+                "Ang Braxton Hicks contractions ay maaaring magsimula",
+                "Ang stretch marks ay maaaring lumitaw",
+                "Pamamaga sa mga paa at bukong-bukong",
+                "Ang heartburn ay maaaring tumaas"
+            ],
+            "tip": "Gawin ang iyong glucose tolerance test. Subaybayan ang mga paggalaw ng sanggol - dapat mo nang maramdaman ang regular na pagkick ngayon."
+        },
+        "28": {
+            "sizeName": "Talong",
+            "development": [
+                "Ang mata ng sanggol ay maaaring magbukas at magsara",
+                "Ang utak ay mabilis na lumalaki",
+                "Maaaring managinip habang natutulog",
+                "Nag-eensayo ng mga paggalaw sa paghinga"
+            ],
+            "changes": [
+                "Ang kapos sa hininga ay karaniwan",
+                "Hirap sa pagtulog",
+                "Mas madalas na pagbisita sa banyo",
+                "Malinaw na mga panaginip"
+            ],
+            "tip": "Magsimulang magbilang ng mga sipa araw-araw. Kung mapansin mo ang nabawasang paggalaw, makipag-ugnayan sa iyong healthcare provider."
+        },
+        "32": {
+            "sizeName": "Niyog",
+            "development": [
+                "Ang sanggol ay mabilis na tumataba",
+                "Nag-eensayo ng mga paggalaw sa paghinga",
+                "Ang mga buto ay tumitigas",
+                "Ang sanggol ay maaaring nasa head-down position"
+            ],
+            "changes": [
+                "Ang madalas na pag-ihi ay bumabalik",
+                "Ang heartburn ay maaaring tumaas",
+                "Ang Braxton Hicks ay nagiging mas kapansin-pansin",
+                "Hirap makahanap ng komportableng posisyon"
+            ],
+            "tip": "Impaketin ang iyong hospital bag. Magsimulang dumalo ng childbirth classes kung hindi ka pa."
+        },
+        "36": {
+            "sizeName": "Romaine lettuce",
+            "development": [
+                "Ang baga ng sanggol ay halos hinog na",
+                "Ang ulo ay maaaring pumasok sa pelvis",
+                "Tumataba ng humigit-kumulang kalahating libra bawat linggo",
+                "Karamihan ng lanugo (pinong buhok) ay nalaglag na"
+            ],
+            "changes": [
+                "Pagtaas ng presyon sa pelvis",
+                "Ang nesting instinct ay nagsisimula",
+                "Maaaring maramdaman ang sanggol na \"bumaba\"",
+                "Posibleng magaan (mas madaling huminga)"
+            ],
+            "tip": "Alamin ang mga tanda ng panganganak. Tapusin ang iyong birth plan at bisitahin ang ospital kung posible."
+        },
+        "40": {
+            "sizeName": "Kalabasa",
+            "development": [
+                "Ang sanggol ay full term na!",
+                "Average na timbang: 7.5 libra",
+                "Average na haba: 20 pulgada",
+                "Handa na para sa pagsilang!"
+            ],
+            "changes": [
+                "Posibleng mawala ang mucus plug",
+                "Ang tubig ay maaaring masira",
+                "Ang regular na contractions ay sumasenyales ng panganganak",
+                "Matinding pag-asam na gumawa ng pugad"
+            ],
+            "tip": "Magpahinga nang hangga't maaari. Makipag-ugnayan sa iyong healthcare provider kung magsisimula ang panganganak o kung mayroon kang anumang alalahanin."
+        }
+    }
+}

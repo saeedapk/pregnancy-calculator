@@ -1,0 +1,468 @@
+{
+    "app": {
+        "name": "Kalkulator Kehamilan",
+        "description": "Lacak perjalanan kehamilan Anda dengan kalkulator kehamilan komprehensif kami"
+    },
+    "nav": {
+        "home": "Beranda",
+        "calculator": "Kalkulator",
+        "weeklyGuide": "Panduan Mingguan",
+        "nutrition": "Nutrisi",
+        "tools": "Alat",
+        "forum": "Forum"
+    },
+    "hero": {
+        "title": "Lacak Perjalanan Kehamilan Anda",
+        "subtitle": "Hitung tanggal persalinan Anda, lacak perkembangan mingguan, dan dapatkan tips yang dipersonalisasi untuk kehamilan yang sehat",
+        "calculateBtn": "Hitung Tanggal Persalinan",
+        "weeklyBtn": "Panduan Mingguan"
+    },
+    "quickCalc": {
+        "title": "Kalkulator Kehamilan Cepat",
+        "subtitle": "Masukkan tanggal menstruasi terakhir Anda",
+        "lmpLabel": "Menstruasi Terakhir",
+        "calculateBtn": "Hitung",
+        "enterDate": "Silakan masukkan tanggal menstruasi terakhir Anda",
+        "invalidDate": "Silakan masukkan tanggal yang valid"
+    },
+    "results": {
+        "dueDate": "Tanggal Persalinan",
+        "currentWeek": "Minggu Saat Ini",
+        "daysRemaining": "Hari Tersisa",
+        "trimester": "Trimester"
+    },
+    "common": {
+        "week": "Minggu",
+        "weeks": "minggu",
+        "days": "hari",
+        "day": "Hari"
+    },
+    "features": {
+        "title": "Fitur",
+        "calculator": {
+            "title": "Kalkulator Tanggal Persalinan",
+            "desc": "Hitung tanggal persalinan yang diharapkan berdasarkan menstruasi terakhir Anda"
+        },
+        "weeklyGuide": {
+            "title": "Panduan Mingguan",
+            "desc": "Lacak perkembangan bayi Anda minggu demi minggu dengan informasi terperinci"
+        },
+        "nutrition": {
+            "title": "Tips Nutrisi",
+            "desc": "Dapatkan saran nutrisi yang dipersonalisasi untuk setiap trimester"
+        },
+        "tools": {
+            "title": "Alat Kehamilan",
+            "desc": "Pengatur waktu kontraksi, penghitung tendangan, pelacak berat badan dan banyak lagi"
+        },
+        "forum": {
+            "title": "Forum Komunitas",
+            "desc": "Terhubung dengan ibu lain dan bagikan pengalaman Anda"
+        },
+        "multilang": {
+            "title": "Multi-Bahasa",
+            "desc": "Tersedia dalam 38 bahasa untuk ibu di seluruh dunia"
+        }
+    },
+    "trimester": {
+        "title": "Tahap Kehamilan",
+        "first": "Trimester Pertama",
+        "second": "Trimester Kedua",
+        "third": "Trimester Ketiga",
+        "firstDesc": "Organ-organ utama bayi Anda mulai terbentuk. Anda mungkin mengalami mual di pagi hari dan kelelahan.",
+        "secondDesc": "Bayi Anda tumbuh pesat dan Anda mungkin merasakan gerakan pertama. Tingkat energi sering membaik.",
+        "thirdDesc": "Bayi Anda bersiap untuk lahir. Saat tanggal persalinan mendekat, Anda mungkin mengalami lebih banyak ketidaknyamanan."
+    },
+    "download": {
+        "title": "Dapatkan Aplikasi Mobile",
+        "subtitle": "Lacak kehamilan Anda saat bepergian dengan aplikasi mobile kami",
+        "downloadOn": "Unduh di",
+        "getItOn": "Dapatkan di"
+    },
+    "footer": {
+        "description": "Teman terpercaya Anda selama perjalanan kehamilan.",
+        "quickLinks": "Tautan Cepat",
+        "community": "Komunitas",
+        "legal": "Legal",
+        "blog": "Blog",
+        "faq": "FAQ",
+        "privacy": "Kebijakan Privasi",
+        "terms": "Ketentuan Layanan",
+        "contact": "Hubungi Kami",
+        "rights": "Hak cipta dilindungi."
+    },
+    "calculator": {
+        "title": "Kalkulator Kehamilan",
+        "subtitle": "Hitung tanggal persalinan Anda dan lacak kehamilan Anda",
+        "lmpMethod": "Menstruasi Terakhir",
+        "conceptionMethod": "Tanggal Pembuahan",
+        "ivfMethod": "Tanggal Transfer IVF",
+        "ultrasoundMethod": "Tanggal USG",
+        "cycleLength": "Panjang Siklus (hari)",
+        "selectMethod": "Pilih metode perhitungan",
+        "results": "Hasil Anda",
+        "conception": "Tanggal Pembuahan",
+        "firstTrimesterEnd": "Akhir Trimester Pertama",
+        "secondTrimesterEnd": "Akhir Trimester Kedua",
+        "weekByWeek": "Perkembangan Mingguan"
+    },
+    "weeklyGuide": {
+        "title": "Panduan Kehamilan Mingguan",
+        "subtitle": "Pelajari tentang perkembangan bayi Anda setiap minggu",
+        "babySize": "Ukuran Bayi",
+        "babyDevelopment": "Perkembangan Bayi",
+        "motherChanges": "Perubahan di Tubuh Anda",
+        "tips": "Tips untuk Minggu Ini",
+        "selectWeek": "Pilih Minggu"
+    },
+    "nutrition": {
+        "title": "Nutrisi Kehamilan",
+        "subtitle": "Panduan makan sehat untuk kehamilan",
+        "recommended": "Makanan yang Direkomendasikan",
+        "avoid": "Makanan yang Harus Dihindari",
+        "supplements": "Suplemen",
+        "mealPlan": "Perencanaan Makan",
+        "hydration": "Tetap Terhidrasi"
+    },
+    "tools": {
+        "title": "Alat Kehamilan",
+        "subtitle": "Alat berguna untuk perjalanan kehamilan Anda",
+        "contractionTimer": "Pengatur Waktu Kontraksi",
+        "kickCounter": "Penghitung Tendangan",
+        "weightTracker": "Pelacak Berat Badan",
+        "appointmentTracker": "Pelacak Janji",
+        "babyNames": "Nama Bayi",
+        "hospitalBag": "Daftar Periksa Tas Rumah Sakit"
+    },
+    "forum": {
+        "title": "Forum Komunitas",
+        "subtitle": "Terhubung dengan ibu hamil lainnya",
+        "categories": "Kategori",
+        "recentPosts": "Posting Terbaru",
+        "newPost": "Posting Baru",
+        "replies": "balasan",
+        "views": "tampilan",
+        "login": "Masuk",
+        "register": "Daftar",
+        "postTitle": "Judul Posting",
+        "postContent": "Tulis pesan Anda...",
+        "submit": "Kirim",
+        "cancel": "Batal",
+        "allCategories": "Semua Kategori",
+        "firstTrimester": "Trimester Pertama",
+        "secondTrimester": "Trimester Kedua",
+        "thirdTrimester": "Trimester Ketiga",
+        "laborDelivery": "Persalinan & Kelahiran",
+        "babyNames": "Nama Bayi",
+        "nutrition": "Nutrisi & Kesehatan",
+        "relationships": "Hubungan",
+        "workLife": "Pekerjaan & Karir",
+        "general": "Diskusi Umum"
+    },
+    "privacy": {
+        "subtitle": "Bagaimana kami melindungi dan menangani informasi Anda",
+        "lastUpdated": "Terakhir Diperbarui: Desember 2025",
+        "intro": "Di Kalkulator Kehamilan, kami menganggap serius privasi Anda. Kebijakan Privasi ini menjelaskan bagaimana kami mengumpulkan, menggunakan, dan melindungi informasi pribadi Anda saat Anda menggunakan situs web dan layanan kami.",
+        "infoCollect": "Informasi yang Kami Kumpulkan",
+        "personalInfo": "Informasi Pribadi",
+        "personalInfoDesc": "Kami mungkin mengumpulkan informasi berikut saat Anda menggunakan layanan kami:",
+        "info1": "Tanggal terkait kehamilan (menstruasi terakhir, tanggal persalinan)",
+        "info2": "Data pelacakan kesehatan (berat badan, jumlah tendangan, kontraksi)",
+        "info3": "Preferensi bahasa",
+        "info4": "Posting dan komentar forum (jika menggunakan fitur komunitas)",
+        "autoInfo": "Informasi yang Dikumpulkan Secara Otomatis",
+        "auto1": "Jenis dan versi browser",
+        "auto2": "Informasi perangkat",
+        "auto3": "Alamat IP",
+        "auto4": "Halaman yang dikunjungi dan waktu yang dihabiskan",
+        "howUse": "Bagaimana Kami Menggunakan Informasi Anda",
+        "useDesc": "Kami menggunakan informasi yang kami kumpulkan untuk:",
+        "use1": "Menyediakan dan meningkatkan layanan pelacakan kehamilan kami",
+        "use2": "Mempersonalisasi pengalaman Anda berdasarkan tahap kehamilan Anda",
+        "use3": "Menyimpan preferensi dan kemajuan Anda secara lokal di perangkat Anda",
+        "use4": "Menganalisis pola penggunaan untuk meningkatkan situs web kami",
+        "use5": "Menanggapi pertanyaan dan permintaan dukungan Anda",
+        "dataStorage": "Penyimpanan Data",
+        "localStorage": "Penyimpanan Lokal",
+        "localStorageDesc": "Sebagian besar data kehamilan Anda disimpan secara lokal di perangkat Anda menggunakan localStorage browser. Ini berarti informasi kesehatan sensitif Anda tetap di perangkat Anda dan tidak dikirimkan ke server kami.",
+        "security": "Keamanan Data",
+        "securityDesc": "Kami menerapkan langkah-langkah keamanan yang tepat untuk melindungi informasi Anda, termasuk:",
+        "security1": "Enkripsi SSL untuk semua transmisi data",
+        "security2": "Audit keamanan reguler",
+        "security3": "Akses terbatas ke data pribadi",
+        "security4": "Praktik penyimpanan data yang aman",
+        "cookies": "Cookie",
+        "cookiesDesc": "Kami menggunakan cookie dan teknologi serupa untuk:",
+        "cookie1": "Mengingat preferensi bahasa Anda",
+        "cookie2": "Membuat Anda tetap masuk (jika berlaku)",
+        "cookie3": "Menganalisis lalu lintas situs web",
+        "rights": "Hak Anda",
+        "rightsDesc": "Anda berhak untuk:",
+        "right1": "Mengakses data pribadi Anda",
+        "right2": "Menghapus data Anda (hapus penyimpanan browser)",
+        "right3": "Memilih keluar dari pelacakan analitik",
+        "right4": "Meminta informasi tentang data yang kami pegang",
+        "children": "Privasi Anak",
+        "childrenDesc": "Layanan kami ditujukan untuk orang dewasa. Kami tidak dengan sengaja mengumpulkan informasi dari anak-anak di bawah usia 13 tahun.",
+        "changes": "Perubahan pada Kebijakan Ini",
+        "changesDesc": "Kami dapat memperbarui Kebijakan Privasi ini dari waktu ke waktu. Kami akan memberi tahu Anda tentang perubahan apa pun dengan memposting kebijakan baru di halaman ini dan memperbarui tanggal \"Terakhir Diperbarui\".",
+        "contact": "Hubungi Kami",
+        "contactDesc": "Jika Anda memiliki pertanyaan tentang Kebijakan Privasi ini, silakan hubungi kami di:",
+        "contactPage": "Atau kunjungi"
+    },
+    "terms": {
+        "subtitle": "Harap baca syarat ini dengan cermat sebelum menggunakan layanan kami",
+        "lastUpdated": "Terakhir Diperbarui: Desember 2025",
+        "intro": "Selamat datang di Kalkulator Kehamilan. Dengan mengakses atau menggunakan situs web dan layanan kami, Anda setuju untuk terikat oleh Ketentuan Layanan ini. Jika Anda tidak setuju dengan ketentuan ini, mohon jangan gunakan layanan kami.",
+        "medicalDisclaimer": "Penafian Medis",
+        "medicalDisclaimerDesc": "Informasi yang disediakan oleh Kalkulator Kehamilan hanya untuk tujuan informasi umum dan tidak dimaksudkan sebagai pengganti nasihat medis profesional, diagnosis, atau perawatan. Selalu cari nasihat dari dokter Anda atau penyedia layanan kesehatan berkualifikasi lainnya dengan pertanyaan apa pun yang mungkin Anda miliki terkait kondisi medis.",
+        "acceptance": "Penerimaan Ketentuan",
+        "acceptanceDesc": "Dengan menggunakan layanan kami, Anda menegaskan bahwa:",
+        "accept1": "Anda berusia minimal 18 tahun atau menggunakan layanan di bawah pengawasan orang tua",
+        "accept2": "Telah membaca dan memahami Ketentuan Layanan ini",
+        "accept3": "Setuju untuk terikat oleh ketentuan ini dan Kebijakan Privasi kami",
+        "accept4": "Akan menggunakan layanan hanya untuk tujuan yang sah",
+        "useOfService": "Penggunaan Layanan",
+        "permitted": "Penggunaan yang Diizinkan",
+        "permittedDesc": "Anda dapat menggunakan layanan kami untuk:",
+        "perm1": "Menghitung dan melacak kemajuan kehamilan Anda",
+        "perm2": "Mengakses konten pendidikan tentang kehamilan",
+        "perm3": "Menggunakan alat kehamilan (penghitung tendangan, pengatur waktu kontraksi, dll.)",
+        "perm4": "Berpartisipasi dalam forum komunitas (tunduk pada pedoman komunitas)",
+        "prohibited": "Penggunaan yang Dilarang",
+        "prohibitedDesc": "Anda tidak boleh:",
+        "prohib1": "Menggunakan layanan untuk tujuan ilegal apa pun",
+        "prohib2": "Memposting konten yang berbahaya, menyinggung, atau tidak pantas",
+        "prohib3": "Mencoba mendapatkan akses tidak sah ke sistem kami",
+        "prohib4": "Mengganggu atau mengganggu layanan",
+        "prohib5": "Menyalin, memodifikasi, atau mendistribusikan konten kami tanpa izin",
+        "prohib6": "Menggunakan sistem otomatis untuk mengakses layanan",
+        "accuracy": "Keakuratan Informasi",
+        "accuracyDesc": "Meskipun kami berusaha untuk memberikan perhitungan dan informasi kehamilan yang akurat:",
+        "acc1": "Perhitungan tanggal persalinan adalah perkiraan berdasarkan durasi kehamilan standar (40 minggu)",
+        "acc2": "Setiap kehamilan adalah unik dan mungkin berbeda dari perhitungan kami",
+        "acc3": "Informasi medis yang diberikan hanya untuk tujuan pendidikan",
+        "acc4": "Selalu konfirmasikan tanggal dan informasi penting dengan penyedia layanan kesehatan Anda",
+        "community": "Pedoman Komunitas",
+        "communityDesc": "Saat menggunakan forum dan fitur komunitas kami:",
+        "comm1": "Bersikaplah hormat dan mendukung pengguna lain",
+        "comm2": "Jangan memberikan nasihat medis - dorong mencari bantuan profesional",
+        "comm3": "Jangan bagikan informasi pribadi orang lain",
+        "comm4": "Laporkan konten yang tidak pantas kepada moderator",
+        "comm5": "Jangan spam atau memposting konten promosi",
+        "intellectual": "Kekayaan Intelektual",
+        "intellectualDesc": "Semua konten di Kalkulator Kehamilan, termasuk namun tidak terbatas pada teks, grafik, logo, ikon, gambar, dan perangkat lunak, adalah milik Kalkulator Kehamilan dan dilindungi oleh undang-undang kekayaan intelektual.",
+        "liability": "Batasan Tanggung Jawab",
+        "liabilityDesc": "Sejauh yang diizinkan oleh hukum, Kalkulator Kehamilan tidak akan bertanggung jawab atas:",
+        "liab1": "Kerusakan tidak langsung, insidental, atau konsekuensial apa pun",
+        "liab2": "Kesalahan atau ketidakakuratan dalam perhitungan atau konten",
+        "liab3": "Keputusan yang dibuat berdasarkan informasi dari layanan kami",
+        "liab4": "Gangguan layanan atau masalah teknis",
+        "liab5": "Kehilangan data yang disimpan secara lokal di perangkat Anda",
+        "changes": "Perubahan pada Ketentuan",
+        "changesDesc": "Kami berhak untuk memodifikasi Ketentuan Layanan ini kapan saja. Perubahan akan berlaku segera setelah diposting ke situs web. Penggunaan layanan Anda yang berkelanjutan setelah perubahan apa pun merupakan penerimaan ketentuan baru.",
+        "governing": "Hukum yang Mengatur",
+        "governingDesc": "Ketentuan Layanan ini akan diatur oleh dan ditafsirkan sesuai dengan hukum yang berlaku, tanpa memperhatikan prinsip konflik hukum.",
+        "contact": "Hubungi Kami",
+        "contactDesc": "Jika Anda memiliki pertanyaan tentang Ketentuan Layanan ini, silakan hubungi kami:",
+        "contactPage": "Atau kunjungi"
+    },
+    "contact": {
+        "subtitle": "Kami ingin mendengar dari Anda. Hubungi kami!",
+        "getInTouch": "Hubungi Kami",
+        "description": "Punya pertanyaan, masukan, atau saran? Kami di sini untuk membantu! Isi formulir atau hubungi kami langsung melalui saluran di bawah ini.",
+        "email": "Email",
+        "responseTime": "Waktu Respons",
+        "responseTimeDesc": "Kami biasanya merespons dalam 24-48 jam",
+        "community": "Komunitas",
+        "communityDesc": "Bergabunglah dengan forum komunitas kami untuk terhubung dengan ibu lainnya",
+        "sendMessage": "Kirim Pesan kepada Kami",
+        "name": "Nama Anda",
+        "emailLabel": "Alamat Email",
+        "subject": "Subjek",
+        "selectSubject": "Pilih subjek",
+        "generalInquiry": "Pertanyaan Umum",
+        "feedback": "Masukan",
+        "bugReport": "Laporan Bug",
+        "featureRequest": "Permintaan Fitur",
+        "partnership": "Kemitraan",
+        "other": "Lainnya",
+        "message": "Pesan Anda",
+        "messagePlaceholder": "Beri tahu kami bagaimana kami dapat membantu Anda...",
+        "send": "Kirim Pesan",
+        "thankYou": "Terima Kasih!",
+        "thankYouDesc": "Pesan Anda telah berhasil dikirim. Kami akan segera menghubungi Anda!"
+    },
+    "faq": {
+        "q1": "Seberapa akurat kalkulator tanggal persalinan?",
+        "a1": "Kalkulator kami menggunakan aturan Naegele standar (LMP + 280 hari). Ini memberikan perkiraan, tetapi hanya sekitar 5% bayi yang lahir pada tanggal persalinan yang tepat. Penyedia layanan kesehatan Anda mungkin menyesuaikan tanggal persalinan Anda berdasarkan pengukuran USG.",
+        "q2": "Apakah data saya aman?",
+        "a2": "Ya! Sebagian besar data kehamilan Anda disimpan secara lokal di perangkat Anda menggunakan localStorage browser. Ini berarti informasi kesehatan sensitif Anda tetap di perangkat Anda dan tidak dikirimkan ke server kami.",
+        "q3": "Apakah aplikasi ini pengganti nasihat medis?",
+        "a3": "Tidak. Kalkulator Kehamilan hanya untuk tujuan informasi. Selalu konsultasikan dengan penyedia layanan kesehatan Anda untuk nasihat medis, diagnosis, atau perawatan terkait kehamilan Anda.",
+        "q4": "Bagaimana saya bisa menyarankan fitur baru?",
+        "a4": "Kami senang mendengar dari pengguna kami! Gunakan formulir kontak di atas dan pilih \"Permintaan Fitur\" sebagai subjek. Kami meninjau semua saran dan memprioritaskan fitur berdasarkan permintaan pengguna."
+    },
+    "weeks": {
+        "4": {
+            "sizeName": "Biji poppy",
+            "development": [
+                "Blastokista tertanam di lapisan rahim",
+                "Plasenta mulai terbentuk",
+                "Kantung ketuban mulai berkembang",
+                "Tabung saraf mulai terbentuk"
+            ],
+            "changes": [
+                "Bercak ringan mungkin terjadi (pendarahan implantasi)",
+                "Nyeri payudara mungkin dimulai",
+                "Kelelahan adalah hal yang umum",
+                "Periode yang terlewat"
+            ],
+            "tip": "Mulai minum vitamin prenatal jika Anda belum melakukannya. Fokus pada asupan asam folat yang cukup (400-800 mcg sehari)."
+        },
+        "8": {
+            "sizeName": "Raspberry",
+            "development": [
+                "Fitur wajah sedang terbentuk (mata, hidung, mulut)",
+                "Lengan dan kaki sedang berkembang",
+                "Jantung berdetak sekitar 150-170 denyut per menit",
+                "Otak berkembang dengan cepat"
+            ],
+            "changes": [
+                "Mual di pagi hari mungkin meningkat",
+                "Sering buang air kecil",
+                "Perubahan suasana hati adalah hal yang umum",
+                "Penolakan atau mengidam makanan mungkin dimulai"
+            ],
+            "tip": "Makan porsi kecil dan sering untuk membantu mengatasi mual. Jahe dan vitamin B6 dapat membantu mengurangi mual di pagi hari."
+        },
+        "12": {
+            "sizeName": "Jeruk nipis",
+            "development": [
+                "Bayi dapat membuat gerakan mengisap",
+                "Kuku jari sedang terbentuk",
+                "Semua organ utama telah terbentuk",
+                "Bayi mulai memproduksi urin"
+            ],
+            "changes": [
+                "Mual mungkin mulai berkurang",
+                "Energi lebih banyak kembali",
+                "Rahim naik di atas tulang kemaluan",
+                "Risiko keguguran berkurang"
+            ],
+            "tip": "Waktu yang baik untuk pemeriksaan gigi. Jadwalkan skrining trimester pertama Anda jika belum dilakukan."
+        },
+        "16": {
+            "sizeName": "Alpukat",
+            "development": [
+                "Bayi dapat mendengar suara",
+                "Tulang mengeras",
+                "Mata bergerak",
+                "Sistem peredaran darah bekerja"
+            ],
+            "changes": [
+                "Anda mungkin mulai merasakan gerakan bayi",
+                "Nyeri ligamen bundar mungkin terjadi",
+                "Kilau kehamilan dari aliran darah yang meningkat",
+                "Hidung tersumbat adalah hal yang umum"
+            ],
+            "tip": "Mulai tidur miring untuk aliran darah yang lebih baik ke bayi. Gunakan bantal untuk dukungan."
+        },
+        "20": {
+            "sizeName": "Pisang",
+            "development": [
+                "Bayi sedang mengembangkan indra perasa",
+                "Dapat mengenali suara Anda",
+                "Rambut tumbuh di kepala",
+                "Pola tidur reguler sedang berkembang"
+            ],
+            "changes": [
+                "Titik tengah kehamilan!",
+                "Sakit punggung mungkin meningkat",
+                "Kram kaki mungkin dimulai",
+                "Perut tumbuh dengan jelas"
+            ],
+            "tip": "Tetap terhidrasi dan lakukan peregangan lembut. Ini biasanya ketika pemindaian anatomi USG dilakukan."
+        },
+        "24": {
+            "sizeName": "Jagung",
+            "development": [
+                "Paru-paru bayi sedang berkembang",
+                "Dapat merespons suara",
+                "Wajah terbentuk sepenuhnya",
+                "Jejak kaki dan sidik jari sedang terbentuk"
+            ],
+            "changes": [
+                "Kontraksi Braxton Hicks mungkin dimulai",
+                "Stretch mark mungkin muncul",
+                "Pembengkakan di kaki dan pergelangan kaki",
+                "Mulas mungkin meningkat"
+            ],
+            "tip": "Lakukan tes toleransi glukosa Anda. Pantau gerakan bayi - Anda seharusnya merasakan tendangan teratur sekarang."
+        },
+        "28": {
+            "sizeName": "Terong",
+            "development": [
+                "Mata bayi dapat membuka dan menutup",
+                "Otak tumbuh dengan cepat",
+                "Dapat bermimpi selama tidur",
+                "Berlatih gerakan bernapas"
+            ],
+            "changes": [
+                "Sesak napas adalah hal yang umum",
+                "Kesulitan tidur",
+                "Kunjungan ke kamar mandi lebih sering",
+                "Mimpi yang jelas"
+            ],
+            "tip": "Mulai menghitung tendangan setiap hari. Jika Anda melihat gerakan berkurang, hubungi penyedia layanan kesehatan Anda."
+        },
+        "32": {
+            "sizeName": "Kelapa",
+            "development": [
+                "Bayi bertambah berat dengan cepat",
+                "Berlatih gerakan bernapas",
+                "Tulang mengeras",
+                "Bayi mungkin dalam posisi kepala di bawah"
+            ],
+            "changes": [
+                "Sering buang air kecil kembali",
+                "Mulas mungkin meningkat",
+                "Braxton Hicks menjadi lebih terlihat",
+                "Sulit menemukan posisi yang nyaman"
+            ],
+            "tip": "Kemas tas rumah sakit Anda. Mulai menghadiri kelas persalinan jika belum."
+        },
+        "36": {
+            "sizeName": "Selada romaine",
+            "development": [
+                "Paru-paru bayi hampir matang",
+                "Kepala mungkin masuk ke panggul",
+                "Bertambah sekitar setengah pon per minggu",
+                "Sebagian besar lanugo (rambut halus) telah rontok"
+            ],
+            "changes": [
+                "Tekanan panggul meningkat",
+                "Insting bersarang dimulai",
+                "Mungkin merasakan bayi \"turun\"",
+                "Kemungkinan merasa lebih ringan (bernapas lebih mudah)"
+            ],
+            "tip": "Ketahui tanda-tanda persalinan. Finalisasi rencana kelahiran Anda dan kunjungi rumah sakit jika memungkinkan."
+        },
+        "40": {
+            "sizeName": "Labu",
+            "development": [
+                "Bayi cukup bulan!",
+                "Berat rata-rata: 7.5 pon",
+                "Panjang rata-rata: 20 inci",
+                "Siap untuk lahir!"
+            ],
+            "changes": [
+                "Kemungkinan kehilangan sumbat lendir",
+                "Air mungkin pecah",
+                "Kontraksi teratur menandakan persalinan",
+                "Dorongan bersarang yang ekstrem"
+            ],
+            "tip": "Istirahat sebanyak mungkin. Hubungi penyedia layanan kesehatan Anda jika persalinan dimulai atau jika Anda memiliki kekhawatiran."
+        }
+    }
+}
